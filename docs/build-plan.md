@@ -99,7 +99,7 @@ have their final types and reject with "... is not built yet." until tasks 3 to 
 `play(round, questions, choice): AnswerResult & { position: number; firstTry: boolean }`, using the
 `Round` and `AnswerResult` types from task 2.
 
-- [ ] Tests: a miss goes to the end and repeats until right; `rightFirstTry` counts first tries only;
+- [x] Tests: a miss goes to the end and repeats until right; `rightFirstTry` counts first tries only;
       `next` is `null` after the last question; no questions gives `null`; a choice that does not
       exist is refused; playing the same round twice gives the same result.
 
