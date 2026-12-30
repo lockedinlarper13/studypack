@@ -71,11 +71,11 @@ have their final types and reject with "... is not built yet." until tasks 3 to 
 
 **Produces:** `getLibrary(): Promise<LibraryEntry[]>`, `downloadPack(e: LibraryEntry): Promise<StoredPack>`.
 
-- [ ] `buildPacks(files, { release }): { packs, index }`, a plain function the script calls. Tests: over
+- [x] `buildPacks(files, { release }): { packs, index, skipped }`, a plain function the script calls. Tests: over
       50 KB fails and names the file; a repeated id fails; release drops unreviewed questions and skips
       a pack with none left; each pack it writes opens with `decodePack`; `size` and `sha256` match.
-- [ ] `npm run dev` builds packs with unreviewed questions. `npm run build` builds the release ones.
-- [ ] Browser tests: the list shows offline; downloading offline says "You need internet to download
+- [x] `npm run dev` builds packs with unreviewed questions. `npm run build` builds the release ones.
+- [x] Browser tests: the list shows offline; downloading offline says "You need internet to download
       this pack."; a changed file says "This pack has changed. Update the app, then try again."; a
       reply over the cap stops early.
 

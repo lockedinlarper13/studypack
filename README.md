@@ -38,7 +38,7 @@ which phone sends and do 10 more.
 
 ## Work on it
 `npm install`, then `npm run dev`. `npm test` runs the fast tests.
-`npm run test:browser` runs the storage test and the simulated phone test (needs
+`npm run test:browser` runs the storage, engine and library tests and the simulated phone test (needs
 ffmpeg and `npx playwright install chromium`).
 
 Two people work on this with different AI tools. `AGENTS.md` has the shared rules and says who owns
