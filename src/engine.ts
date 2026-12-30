@@ -1,9 +1,10 @@
 // The one file the screens use. How to use each call: docs/for-the-front-end.md
 // If a call fails, it throws an Error whose message can be shown to the student.
+import { fetchList, fetchPack, type LibraryEntry } from './packs/library';
 import { encodePack, PackSchema, type Pack } from './packs/pack';
 import { BLOCKED, db, readPack, savePack as store, type StoredPack } from './storage/db';
 
-export type { Pack, StoredPack };
+export type { LibraryEntry, Pack, StoredPack };
 export { makeFrames, playlist, Receiver, type Outgoing } from './share/transfer';
 
 // ---- Packs on this phone ----
@@ -59,6 +60,17 @@ export async function getPackFile(id: string): Promise<{ bytes: Uint8Array; file
   return { bytes: (await find(id)).bytes, fileName: `${plainId(id)}.studypack` };
 }
 
+// ---- Library ----
+
+// Works offline: the list is saved with the app. Downloading a pack needs internet.
+export function getLibrary(): Promise<LibraryEntry[]> {
+  return fetchList();
+}
+
+export async function downloadPack(entry: LibraryEntry): Promise<StoredPack> {
+  return store(await fetchPack(entry));
+}
+
 // ---- For development ----
 
 export async function addSamplePack(): Promise<StoredPack> {
@@ -69,10 +81,6 @@ export async function addSamplePack(): Promise<StoredPack> {
 
 // ---- Not built yet: the types are final, the calls are not ----
 
-export interface LibraryEntry {
-  id: string; title: string; language: string; subject: string; level: string; edition: number;
-  questions: number; size: number; sha256: string;
-}
 export interface Round {
   packId: string;
   question: { prompt: string; choices: string[] };
@@ -87,8 +95,6 @@ export interface Meter { downloaded: number; byCamera: number; asFile: number } 
 
 const notYet = (what: string) => Promise.reject(new Error(`${what} is not built yet.`));
 
-export function getLibrary(): Promise<LibraryEntry[]> { return notYet('The library'); }
-export function downloadPack(_entry: LibraryEntry): Promise<StoredPack> { return notYet('The library'); }
 // Null when there is nothing to ask.
 export function startRound(_packId: string, _which: 'all' | 'due'): Promise<Round | null> { return notYet('The quiz'); }
 export function answer(_round: Round, _choice: number): Promise<AnswerResult> { return notYet('The quiz'); }

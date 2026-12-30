@@ -82,7 +82,7 @@ try {
   r = await run(async (e) => typeof await e.storageIsSafe());
   check(r === 'boolean', 'says whether the phone may clear packs');
 
-  r = await run(async (e, make, problem) => [await problem(e.getLibrary()), await problem(e.downloadPack({})), await problem(e.startRound('x', 'all')), await problem(e.answer({}, 0)), await problem(e.getMeter())]);
+  r = await run(async (e, make, problem) => [await problem(e.startRound('x', 'all')), await problem(e.answer({}, 0)), await problem(e.getMeter())]);
   check(r.every((m) => m.endsWith('is not built yet.')), `calls that are not built say so: ${JSON.stringify(r)}`);
 
   const count = async (e, make) => { const { id } = await e.savePack(make('Mine')); return [(await e.listPacks())[0].questions, (await e.openPack(id)).questions.map((q) => q.prompt)]; };

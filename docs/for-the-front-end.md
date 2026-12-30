@@ -36,7 +36,7 @@ Need something new from `src/engine.ts`? Ask, so its shape is agreed before eith
 | `listPacks` `openPack` `savePack` `deletePack` `storageIsSafe` | Works |
 | `getPackFile` `makeFrames` `playlist` `Receiver` | Works |
 | `addSamplePack` | Works, in development only |
-| `getLibrary` `downloadPack` | Not built yet |
+| `getLibrary` `downloadPack` | Works |
 | `startRound` `answer` | Not built yet |
 | `getMeter` | Not built yet |
 
@@ -49,8 +49,8 @@ Every call returns a promise. If one fails, show `error.message` to the student 
 
 ```tsx
 import { useEffect, useState } from 'react';
-import { addSamplePack, answer, deletePack, getPackFile, listPacks, openPack, savePack, startRound } from './engine';
-import type { AnswerResult, Pack, PackSummary, Round } from './engine';
+import { addSamplePack, answer, deletePack, downloadPack, getLibrary, getPackFile, listPacks, openPack, savePack, startRound } from './engine';
+import type { AnswerResult, LibraryEntry, Pack, PackSummary, Round } from './engine';
 
 // The list of packs, newest first
 export function PackList({ onOpen }: { onOpen: (id: string) => void }) {
@@ -67,6 +67,27 @@ export function PackList({ onOpen }: { onOpen: (id: string) => void }) {
       <button onClick={() => void deletePack(p.id).then(load)}>Delete</button>
     </li>)}</ul>
     <button onClick={() => void addSamplePack().then(load)}>Add the sample pack</button>
+  </>;
+}
+
+// The library. The list opens offline. Downloading needs internet.
+export function Library() {
+  const [list, setList] = useState<LibraryEntry[]>();
+  const [busy, setBusy] = useState(false);
+  const [message, setMessage] = useState('');
+  useEffect(() => { void getLibrary().then(setList, (e: Error) => setMessage(e.message)); }, []);
+  const download = async (entry: LibraryEntry) => {
+    setBusy(true); setMessage(`Downloading ${entry.title}…`);
+    await downloadPack(entry).then((p) => setMessage(`${p.title} is saved on this phone.`), (e: Error) => setMessage(e.message));
+    setBusy(false);
+  };
+  return <>
+    <p role="status">{message}</p>
+    {list?.length === 0 && <p>No packs here yet.</p>}
+    <ul>{list?.map((p) => <li key={p.id} lang={p.language}>
+      {p.title}, {p.subject}, {p.level}, {p.questions} questions, {(p.size / 1024).toFixed(1)} KB
+      <button disabled={busy} onClick={() => void download(p)}>Download</button>
+    </li>)}</ul>
   </>;
 }
 
@@ -120,3 +141,6 @@ export async function quizExample(id: string) {
 - With `npm run dev` the header always says "Saving for offline…". To test offline mode, run
   `npm run build`, then `npm run preview`.
 - The sample pack is simple sums, written for testing. The release leaves it out.
+- `npm run dev` makes the library from the files in `content/`. Restart it after changing one.
+- With `npm run build` the library is empty until a person has checked some questions, so the screen needs
+  an "empty" message.
