@@ -130,6 +130,7 @@ export function Quiz({ id, language, which }: { id: string; language: string; wh
       <div role="status">
         <strong>{result.correct ? 'Correct' : <>The answer is <bdi>{round.question.choices[result.rightChoice]}</bdi></>}</strong>
         <p lang={language} dir="auto">{result.explanation}</p>
+        {result.notSaved && <p>{result.notSaved}</p>}
       </div>
       {result.next
         ? <button onClick={() => { setRound(result.next); setResult(undefined); }}>Next question</button>
@@ -169,6 +170,8 @@ export function DataMeter() {
 - A missed question comes back after 1 day, then 3, then 7. `due` in `listPacks` says how many are ready.
 - A double tap is safe: the first tap wins. Keep showing the result until the student presses "Next
   question", or the second tap could land on a new question.
+- Give `answer` the round exactly as you received it. A copy, such as `{ ...round }`, loses that protection.
+- On a full phone an answer is still marked, and `result.notSaved` holds a message to show with it.
 
 ## Rules for every screen
 

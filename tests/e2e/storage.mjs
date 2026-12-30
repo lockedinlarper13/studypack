@@ -188,6 +188,47 @@ try {
   check(same(r, { messages: ['That is not one of the choices.', 'That pack is no longer on this phone.', 'That pack is no longer on this phone.'], retry: false, due: [0] }),
     `an answer that failed can be tried again: ${JSON.stringify(r)}`);
 
+  // A full phone, imitated: the browser refuses to write missed questions.
+  r = await reopening(async ({ s, pack, DAY, now }) => {
+    const { startRound, answer } = await import('/src/quiz/session.ts');
+    const { id } = await s.savePack(pack('Mine', 2)), round = await startRound(id, 'all');
+    Date.now = () => now;
+    const real = IDBObjectStore.prototype.put;
+    IDBObjectStore.prototype.put = function (...a) { if (this.name === 'progress') throw new DOMException('full', 'QuotaExceededError'); return real.apply(this, a); };
+    const full = await answer(round, 0).catch((e) => ({ refused: e.message }));
+    IDBObjectStore.prototype.put = real;
+    const later = full.next && await answer(full.next, 0);
+    return { full: [full.refused, full.correct, full.rightChoice, full.explanation, full.notSaved], later: later && [later.correct, later.notSaved ?? 'saved'], due: await s.duePositions(id, now + DAY) };
+  });
+  check(same(r, { full: [null, false, 1, 'Why 0', 'Could not save. The phone may be out of space.'], later: [false, 'saved'], due: [1] }),
+    `on a full phone a wrong answer is still marked, and says it was not saved: ${JSON.stringify(r)}`);
+
+  r = await reopening(async ({ s, pack, miss, DAY, now }) => {
+    const { startRound } = await import('/src/quiz/session.ts');
+    const mine = await s.savePack(pack('Mine', 3));
+    await s.saveAnswer(mine.id, { position: 2, ...miss }, now);
+    await s.savePack(pack('Mine', 3)); // the same pack again must keep its missed questions
+    const kept = await s.duePositions(mine.id, now + DAY);
+    await s.db.packs.delete(mine.id);  // removed some other way than deletePack
+    const other = await s.savePack(pack('Other', 1));
+    Date.now = () => now + DAY;
+    return { kept, sameId: other.id === mine.id, left: await s.duePositions(other.id, now + DAY), round: await startRound(other.id, 'due').catch((e) => e.message) };
+  });
+  check(same(r, { kept: [2], sameId: true, left: [], round: null }), `a new pack never inherits missed questions, and the same pack keeps its own: ${JSON.stringify(r)}`);
+
+  r = await reopening(async ({ s, pack, now, DAY }) => {
+    const { startRound, answer } = await import('/src/quiz/session.ts');
+    const { encodePack, decodePack } = await import('/src/packs/pack.ts');
+    const { id } = await s.savePack(pack('Mine', 1)), round = await startRound(id, 'all');
+    const p = decodePack(pack('Other', 1));
+    p.questions[0] = { ...p.questions[0], choices: ['yes', 'no'], answer: 0, explanation: 'Why other' };
+    await s.deletePack(id);
+    const other = await s.savePack(encodePack(p));
+    Date.now = () => now;
+    return { sameId: other.id === id, result: await answer(round, 1).then((a) => a.explanation, (e) => e.message), due: await s.duePositions(id, now + DAY) };
+  });
+  check(same(r, { sameId: true, result: 'That pack is no longer on this phone.', due: [] }), `an old round is never marked against a different pack: ${JSON.stringify(r)}`);
+
   r = await reopening(async ({ s, pack }) => {
     const { startRound } = await import('/src/quiz/session.ts');
     const { id } = await s.savePack(pack('No questions'));

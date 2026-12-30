@@ -82,6 +82,7 @@ export interface Round {
 export interface AnswerResult {
   correct: boolean; rightChoice: number; explanation: string; rightFirstTry: number;
   next: Round | null; // null when the round is finished
+  notSaved?: string;  // a message to show: it was marked, but the phone could not save it
 }
 
 // ---- Data meter ----

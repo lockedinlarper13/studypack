@@ -33,11 +33,12 @@ export const db = new DB();
 const BLOCKED = 'This browser is blocking storage. Turn off private browsing, then try again.';
 const isBlocked = (e: unknown) => ['OpenFailedError', 'MissingAPIError', 'DatabaseClosedError', 'SecurityError'].includes((e as Error).name);
 export const reading = <T>(work: PromiseLike<T>) => Promise.resolve(work).catch(() => { throw new Error(BLOCKED); });
+export class NotSaved extends Error {}
 const saving = <T>(work: PromiseLike<T>) => Promise.resolve(work).catch((e: unknown) => {
-  throw new Error(isBlocked(e) ? BLOCKED : 'Could not save. The phone may be out of space.');
+  throw new NotSaved(isBlocked(e) ? BLOCKED : 'Could not save. The phone may be out of space.');
 });
 
-const GONE = 'That pack is no longer on this phone.';
+export const GONE = 'That pack is no longer on this phone.';
 export async function findPack(id: string): Promise<StoredPack> {
   const row = await reading(db.packs.get(id));
   if (!row) throw new Error(GONE);
@@ -62,13 +63,15 @@ export async function savePack(bytes: Uint8Array, way?: Way): Promise<StoredPack
   const hash = [...await sha256(bytes)].map((b) => b.toString(16).padStart(2, '0')).join('');
   const beside = `${p.id}~${hash}`;
   // One transaction, so two packs arriving together cannot take the same id.
-  const row = await saving(db.transaction('rw', db.packs, db.meter, async () => {
+  const row = await saving(db.transaction('rw', db.packs, db.progress, db.meter, async () => {
     const [plain, copy] = await db.packs.bulkGet([p.id, beside]);
     const id = copy || (plain && !sameBytes(plain.bytes, bytes)) ? beside : p.id;
     const r: StoredPack = {
       id, title: p.title, subject: p.subject, language: p.language, level: p.level, edition: p.edition,
       questions: p.questions.length, bytes, savedAt: Date.now(),
     };
+    // A pack that is new here starts fresh, even if an old pack with its id left something behind.
+    if (!(id === beside ? copy : plain)) await db.progress.where('packId').equals(id).delete();
     await db.packs.put(r);
     if (way) await db.meter.put({ way, hash, size: bytes.length });
     return r;
