@@ -1,23 +1,20 @@
 import tiger from './tiger.webp';
 
-
 type Reaction = 'welcome' | 'study' | 'correct' | 'retry' | 'complete';
 
-// Each 512px cell is aligned to the same floor before the jump is animated.
 export function Mascot({ reaction }: { reaction: Reaction }) {
   if (reaction === 'study') return <Studying />;
   return <span key={reaction} className={`tiger ${reaction}`} aria-hidden="true">
     <span className="actor">
-      {reaction === 'welcome' ? <>
+      {reaction === 'welcome' ? (
         <span className="pose greeting" />
-        <span className="pose paw" />
-      </> : reaction === 'retry' ? <>
-        <span className="pose surprised" />
+      ) : reaction === 'retry' ? (
         <span className="pose sad" />
-      </> : <>
+      ) : <>
         <span className="pose crouch" />
         <span className="pose leap" />
         <span className="pose landing" />
+        <span className="pose standing" />
       </>}
     </span>
     <span className="ground" />
