@@ -26,6 +26,12 @@ Skills are instruction files in `.claude/skills/`. Claude finds them by itself. 
 | Words on screens and in lessons | `plain-language-design` |
 | Offline loading, storage, moving QR codes, phone tests | `offline-pack-sharing` |
 | Designing a screen | `frontend-design`, then check it with `web-design-guidelines` |
+| Polishing a screen that already works | `better-ui` |
+| Adding movement to a screen | `animate`, in plain CSS, because a motion library is a new package |
+| Planning a new feature with your person | `interview`, but save the plan in `docs/` |
+| Explaining something technical | `ste` |
+| Handing a job to Codex, or getting its review | `codex`, only when your person asks |
+| Marking up a screen with comments | `agentation`, only if your person agrees to its package (it is written for Next.js, and we use Vite) |
 | Tests in a real browser | `playwright-best-practices` (our tests are plain scripts in `tests/e2e/`, not its test runner) |
 | Tests for anything that packs and unpacks data | `property-based-testing` (ask before adding its library) |
 | New code or a bug | `test-driven-development`, `systematic-debugging` |
