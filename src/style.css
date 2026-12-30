@@ -246,12 +246,12 @@ main[tabindex="-1"]:focus { outline: none }
   transform-origin: 50% 92%;
 }
 .pose { background: url('./screens/reactions.webp') no-repeat; background-size: 300% 200% }
-.greeting, .standing {
+.greeting {
   background-image: url("./screens/tiger-poses.webp");
   background-size: 200% 100%;
 }
 .greeting { background-position: left center }
-.standing { background-position: right center; transform: translateY(-3%) }
+
 .sad { background-position: 50% 100%; transform: translateY(6%) }
 .retry .ground { inset: 92% 19% 2% }
 .ground {
@@ -273,19 +273,30 @@ main[tabindex="-1"]:focus { outline: none }
   :is(.correct,.complete) .ground { animation: shadow var(--duration) both }
   .crouch { animation: prepare var(--duration) both }
   .leap { animation: punch var(--duration) both }
-  .landing { animation: land var(--duration) both }
-  .standing { animation: stand var(--duration) both }
+  .recovery { animation: land var(--duration) both }
+  .torso { animation: rise var(--duration) both }
+  .knee { animation: straighten var(--duration) both }
+  .near-arm, .far-arm { animation: lower-paws var(--duration) both }
 }
 .crouch { background-position: 0 0; opacity: 0 }
 .leap { background-position: 50% 0; transform: translateY(8%); opacity: 0 }
-.landing { background-position: 100% 0; opacity: 0 }
-
-/* Align the standing sprite’s feet with the landing at maximum compression. */
-@keyframes stand {
-  0%, 76% { opacity: 0; transform: translateY(-2.5%) scale(1.1,.8) }
-  80% { opacity: 1 }
-  95% { transform: translateY(-3%) scale(.99,1.015) }
-  100% { opacity: 1; transform: translateY(-3%) }
+.recovery { width: 100%; display: block; overflow: visible }
+.knee { transform-origin: 37% 86% }
+.near-arm { transform-origin: 36% 54%; --spread: 64deg }
+.far-arm { transform-origin: 56% 54%; --spread: -64deg }
+@keyframes rise {
+  0%, 69% { transform: translateY(8%) }
+  76% { transform: translateY(11%) }
+  97%, 100% { transform: translateY(0) }
+}
+@keyframes straighten {
+  0%, 69% { transform: scale(1.08,.76) skewX(9deg) }
+  76% { transform: scale(1.16,.65) skewX(16deg) }
+  97%, 100% { transform: none }
+}
+@keyframes lower-paws {
+  0%, 76% { transform: rotate(var(--spread)) }
+  99%, 100% { transform: rotate(0) }
 }
 @keyframes spring {
   0% { transform: scale(.86); animation-timing-function: ease-in }
@@ -294,7 +305,7 @@ main[tabindex="-1"]:focus { outline: none }
   49% { transform: translateY(-20%) scale(.78) rotate(-5deg); animation-timing-function: ease-in }
   69% { transform: scale(.8,.86) }
   76% { transform: scale(.97,.72) }
-  87% { transform: scale(1) }
+  96% { transform: scale(1) }
   100% { transform: none }
 }
 @keyframes prepare {
@@ -308,8 +319,8 @@ main[tabindex="-1"]:focus { outline: none }
 }
 @keyframes land {
   0%, 67% { opacity: 0 }
-  69%, 76% { opacity: 1 }
-  80%, 100% { opacity: 0 }
+  69%, 100% { opacity: 1 }
+
 }
 @keyframes shadow {
   0%, 17%, 72%, 100% { transform: scaleX(1); opacity: 1 }
@@ -322,4 +333,25 @@ main[tabindex="-1"]:focus { outline: none }
 @keyframes blink {
   0%, 14%, 18%, 100% { opacity: 0 }
   15%, 17% { opacity: 1 }
+}
+
+.starter {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--card);
+  margin-block: 12px;
+}
+.starter svg { color: var(--mark); padding: 12px; background: var(--soft); border-radius: 14px; box-sizing: content-box }
+.starter div { flex: 1 1 220px }
+.starter strong { font-size: 1.16rem; color: var(--mark) }
+.starter p { color: var(--muted); font-size: .9rem; margin: 4px 0 0 }
+.starter .main { width: auto; flex: 0 1 auto }
+@media (max-width: 640px) {
+  .starter .main { width: 100% }
+  .starter svg { display: none }
 }
