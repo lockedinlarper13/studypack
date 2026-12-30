@@ -30,7 +30,7 @@ class DB extends Dexie {
 }
 export const db = new DB();
 
-export const BLOCKED = 'This browser is blocking storage. Turn off private browsing, then try again.';
+const BLOCKED = 'This browser is blocking storage. Turn off private browsing, then try again.';
 const isBlocked = (e: unknown) => ['OpenFailedError', 'MissingAPIError', 'DatabaseClosedError', 'SecurityError'].includes((e as Error).name);
 export const reading = <T>(work: PromiseLike<T>) => Promise.resolve(work).catch(() => { throw new Error(BLOCKED); });
 const saving = <T>(work: PromiseLike<T>) => Promise.resolve(work).catch((e: unknown) => {

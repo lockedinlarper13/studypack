@@ -17,11 +17,19 @@ await server.listen();
 const released = await preview({ configFile: false, logLevel: 'error', build: { outDir: OUT }, preview: { port: 5197, strictPort: true } });
 const browser = await chromium.launch(exe);
 
-// Runs `steps` in an empty browser with the engine and a pack maker.
+// Runs `steps` in an empty browser with the engine and a pack maker. A list of steps closes and
+// reopens the page before each one, and returns what the last one returns.
 async function run(steps, { release = false, blocked = false } = {}) {
   const page = await (await browser.newContext()).newPage();
   if (blocked) await page.addInitScript(() => { IDBFactory.prototype.open = () => { throw new DOMException('blocked', 'SecurityError'); }; });
-  await page.goto(release ? `${RELEASE}icon-192.png` : `${DEV}icon-192.png`);
+  let result;
+  for (const step of [steps].flat()) {
+    await page.goto(release ? `${RELEASE}icon-192.png` : `${DEV}icon-192.png`);
+    result = await runStep(page, step, release);
+  }
+  return result;
+}
+function runStep(page, steps, release) {
   const [engine, pack] = release ? ['/engine.js', '/pack.js'] : ['/src/engine.ts', '/src/packs/pack.ts'];
   return page.evaluate(async ([source, engine, pack]) => {
     const e = await import(engine), { encodePack } = await import(pack);
@@ -82,8 +90,60 @@ try {
   r = await run(async (e) => typeof await e.storageIsSafe());
   check(r === 'boolean', 'says whether the phone may clear packs');
 
-  r = await run(async (e, make, problem) => [await problem(e.startRound('x', 'all')), await problem(e.answer({}, 0)), await problem(e.getMeter())]);
-  check(r.every((m) => m.endsWith('is not built yet.')), `calls that are not built say so: ${JSON.stringify(r)}`);
+  // The quiz. In every question, choice 0 is right.
+  r = await run([
+    async (e, make) => {
+      const { id } = await e.savePack(make('Mine')), first = await e.startRound(id, 'all');
+      const a = await e.answer(first, 1), b = await e.answer(a.next, 0);
+      return void await e.answer(b.next, 0);
+    },
+    async (e) => {
+      const today = [(await e.listPacks())[0].due, await e.startRound('algebra-1', 'due')];
+      const now = Date.now(); Date.now = () => now + 86_400_000;
+      const round = await e.startRound('algebra-1', 'due');
+      return { today, tomorrow: [(await e.listPacks())[0].due, round.question.prompt, round.total] };
+    }]);
+  check(same(r, { today: [0, null], tomorrow: [1, 'Checked', 1] }), `a miss survives closing the app and is due a day later: ${JSON.stringify(r)}`);
+
+  r = await run(async (e, make) => {
+    const { id } = await e.savePack(make('Mine')), round = await e.startRound(id, 'all');
+    const taps = await Promise.all([e.answer(round, 0), e.answer(round, 1)]);
+    const now = Date.now(); Date.now = () => now + 86_400_000;
+    return { correct: taps.map((t) => t.correct), score: taps[1].rightFirstTry, due: (await e.listPacks())[0].due };
+  });
+  check(same(r, { correct: [true, true], score: 1, due: 0 }), `a double tap counts once: ${JSON.stringify(r)}`);
+
+  r = await run(async (e, make) => {
+    const mine = await e.savePack(make('Mine')), other = await e.savePack(make('Other'));
+    for (const { id } of [mine, other]) await e.answer(await e.startRound(id, 'all'), 1);
+    const now = Date.now(); Date.now = () => now + 86_400_000;
+    const due = async () => Object.fromEntries((await e.listPacks()).map((p) => [p.title, p.due]).sort());
+    const before = await due();
+    await e.deletePack(mine.id); await e.savePack(make('Mine'));
+    return { before, after: await due() };
+  });
+  check(same(r, { before: { Mine: 1, Other: 1 }, after: { Mine: 0, Other: 1 } }), `a deleted pack starts fresh if it comes back, and others keep theirs: ${JSON.stringify(r)}`);
+
+  // The data meter
+  r = await run([
+    async (e, make) => {
+      const start = await e.getMeter(), a = make('Mine');
+      if (JSON.stringify(start) !== '{"downloaded":0,"byCamera":0,"asFile":0}') throw new Error('did not start at zero');
+      await e.savePack(a, 'camera'); await e.savePack(a, 'camera'); await e.savePack(make('A longer title'), 'file');
+      await e.savePack(make('Did not say how')); await e.addSamplePack();
+    },
+    async (e, make) => ({ got: await e.getMeter(), want: { downloaded: 0, byCamera: make('Mine').length, asFile: make('A longer title').length } })]);
+  check(same(r.got, r.want), `the meter counts camera and file arrivals once each: ${JSON.stringify(r.got)}`);
+
+  r = await run(async (e, make, problem) => [await problem(e.startRound('x', 'all')), await problem(e.getMeter())], { blocked: true });
+  check(r.every((m) => m === 'This browser is blocking storage. Turn off private browsing, then try again.'), `blocked storage says so for the quiz and meter: ${JSON.stringify(r)}`);
+
+  r = await run(async (e, make) => {
+    const { id } = await e.savePack(make('Mine')), round = await e.startRound(id, 'all');
+    const none = await e.savePack(make('None checked', { id: 'none', questions: [{ prompt: 'x', choices: ['a', 'b'], answer: 0, explanation: 'x', reviewed: false }] }));
+    return { asks: round.question.prompt, total: round.total, none: await e.startRound(none.id, 'all') };
+  }, { release: true });
+  check(same(r, { asks: 'Checked', total: 1, none: null }), `the release never asks an unchecked question: ${JSON.stringify(r)}`);
 
   const count = async (e, make) => { const { id } = await e.savePack(make('Mine')); return [(await e.listPacks())[0].questions, (await e.openPack(id)).questions.map((q) => q.prompt)]; };
   r = [await run(count), await run(count, { release: true })];

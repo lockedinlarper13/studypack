@@ -37,11 +37,8 @@ Need something new from `src/engine.ts`? Ask, so its shape is agreed before eith
 | `getPackFile` `makeFrames` `playlist` `Receiver` | Works |
 | `addSamplePack` | Works, in development only |
 | `getLibrary` `downloadPack` | Works |
-| `startRound` `answer` | Not built yet |
-| `getMeter` | Not built yet |
-
-Calls that are not built throw "... is not built yet." Their types are final, so you can build those
-screens now with made-up values and swap the real call in later.
+| `startRound` `answer` | Works |
+| `getMeter` | Works |
 
 ## How to use it
 
@@ -49,8 +46,8 @@ Every call returns a promise. If one fails, show `error.message` to the student 
 
 ```tsx
 import { useEffect, useState } from 'react';
-import { addSamplePack, answer, deletePack, downloadPack, getLibrary, getPackFile, listPacks, openPack, savePack, startRound } from './engine';
-import type { AnswerResult, LibraryEntry, Pack, PackSummary, Round } from './engine';
+import { addSamplePack, answer, deletePack, downloadPack, getLibrary, getMeter, getPackFile, listPacks, openPack, savePack, startRound } from './engine';
+import type { AnswerResult, LibraryEntry, Meter, Pack, PackSummary, Round } from './engine';
 
 // The list of packs, newest first
 export function PackList({ onOpen }: { onOpen: (id: string) => void }) {
@@ -109,14 +106,50 @@ export const saveFromFile = (bytes: Uint8Array) => savePack(bytes, 'file');
 // Sending: the list has no file data, so ask for it
 export const fileToSend = (id: string) => getPackFile(id); // { bytes, fileName }
 
-// A quiz (not built yet, but this is its final shape)
-export async function quizExample(id: string) {
-  const round: Round | null = await startRound(id, 'all'); // 'due' asks only missed questions that are ready
-  if (!round) return;                                      // nothing to ask
-  console.log(round.question.prompt, round.question.choices, `${round.done} of ${round.total}`);
-  const result: AnswerResult = await answer(round, 0);     // 0 is the first choice
-  console.log(result.correct, result.rightChoice, result.explanation);
-  // Show result.next, or the final score (result.rightFirstTry) when it is null
+// A quiz. `id` is the one from listPacks. Do not use pack.id: two different packs can share that one.
+// 'all' asks every question. 'due' asks only missed questions that are ready to try again.
+export function Quiz({ id, language, which }: { id: string; language: string; which: 'all' | 'due' }) {
+  const [round, setRound] = useState<Round | null>(); // undefined: opening. null: nothing to ask
+  const [result, setResult] = useState<AnswerResult>();
+  const [error, setError] = useState('');
+  const fail = (e: Error) => setError(e.message);
+  useEffect(() => { void startRound(id, which).then(setRound, fail); }, [id, which]);
+  const choose = (choice: number) => {
+    if (round && !result) void answer(round, choice).then((r) => { setError(''); setResult(r); }, fail);
+  };
+  return <>
+    {error && <p role="alert">{error}</p>}
+    {round === null && <p role="status">Nothing to ask right now.</p>}
+    {round && <>
+      <p>{round.done} of {round.total} done</p>
+      <h1 lang={language} dir="auto">{round.question.prompt}</h1>
+      {round.question.choices.map((text, i) =>
+        <button key={i} lang={language} dir="auto" aria-disabled={!!result} onClick={() => choose(i)}>{text}</button>)}
+    </>}
+    {round && result && <>
+      <div role="status">
+        <strong>{result.correct ? 'Correct' : <>The answer is <bdi>{round.question.choices[result.rightChoice]}</bdi></>}</strong>
+        <p lang={language} dir="auto">{result.explanation}</p>
+      </div>
+      {result.next
+        ? <button onClick={() => { setRound(result.next); setResult(undefined); }}>Next question</button>
+        : <p role="status">{result.rightFirstTry} of {round.total} right on the first try</p>}
+    </>}
+  </>;
+}
+
+// The data meter. Only camera packs surely saved data: sending a file may have used some.
+export function DataMeter() {
+  const [meter, setMeter] = useState<Meter>();
+  const [error, setError] = useState('');
+  useEffect(() => { void getMeter().then(setMeter, (e: Error) => setError(e.message)); }, []);
+  const kb = (bytes: number) => `${(bytes / 1024).toFixed(1)} KB`;
+  if (error) return <p role="alert">{error}</p>;
+  return meter ? <dl>
+    <dt>Data used by downloads</dt><dd>{kb(meter.downloaded)}</dd>
+    <dt>Data saved by camera sharing</dt><dd>{kb(meter.byCamera)}</dd>
+    <dt>Opened from files</dt><dd>{kb(meter.asFile)}</dd>
+  </dl> : null;
 }
 ```
 
@@ -127,6 +160,15 @@ export async function quizExample(id: string) {
 - **`Send.tsx`** needs `getPackFile(id)`, because the list no longer carries the file itself.
 - **`Receive.tsx`** should call `savePack(bytes, 'camera')` or `savePack(bytes, 'file')`.
 - If `storageIsSafe()` is false, suggest adding the app to the Home Screen.
+
+## How the quiz behaves
+
+- A missed question goes to the end of the round and repeats until it is right. `done` only goes up for a
+  right answer, and the score counts first tries only.
+- Each answer is saved at once. Closing the app loses the place in the round, not the missed questions.
+- A missed question comes back after 1 day, then 3, then 7. `due` in `listPacks` says how many are ready.
+- A double tap is safe: the first tap wins. Keep showing the result until the student presses "Next
+  question", or the second tap could land on a new question.
 
 ## Rules for every screen
 

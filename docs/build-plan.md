@@ -105,14 +105,15 @@ have their final types and reject with "... is not built yet." until tasks 3 to 
 
 ### Task 6: Saved progress and the data meter
 
-**Files:** change `src/storage/db.ts` (version 3: `progress` keyed by pack and position, and `meter`),
-`src/engine.ts`, `tests/e2e/engine.mjs`.
+**Files:** create `src/quiz/session.ts`. Change `src/storage/db.ts` (version 3: `progress` keyed by pack
+and position, and `meter`), `src/engine.ts`, `tests/e2e/engine.mjs`, `tests/e2e/storage.mjs`,
+`tests/e2e/library.mjs`.
 
 **Produces:** working `startRound`, `answer`, `getMeter`, and a real `due` in `listPacks`.
 
-- [ ] Browser tests: a miss survives closing the app; `due` counts it a day later; a double tap counts
+- [x] Browser tests: a miss survives closing the app; `due` counts it a day later; a double tap counts
       once; deleting a pack deletes its progress and nobody else's; packs from version 2 survive.
-- [ ] Meter tests: each way of arriving adds to its own total; the same pack twice by the same way adds
+- [x] Meter tests: each way of arriving adds to its own total; the same pack twice by the same way adds
       once; a pack saved without saying how adds nothing.
 
 ### Task 7: Whole journey, offline
