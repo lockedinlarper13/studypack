@@ -246,12 +246,12 @@ main[tabindex="-1"]:focus { outline: none }
   transform-origin: 50% 92%;
 }
 .pose { background: url('./screens/reactions.webp') no-repeat; background-size: 300% 200% }
-.greeting, .standing {
+.greeting {
   background-image: url("./screens/tiger-poses.webp");
   background-size: 200% 100%;
 }
 .greeting { background-position: left center }
-.standing { background-position: right center; transform: translateY(-3%) }
+
 
 .sad { background-position: 50% 100%; transform: translateY(6%) }
 .retry .ground { inset: 92% 19% 2% }
@@ -268,42 +268,38 @@ main[tabindex="-1"]:focus { outline: none }
 
   .study .arm { animation: tap-page .9s ease-in-out }
   .study .blink { animation: blink 4.8s infinite }
-  .correct, .complete { --duration: 1.65s }
-  .complete { --duration: 2s }
+  .correct, .complete { --duration: .81s }
+  .complete { --duration: .98s }
   :is(.correct,.complete) .actor { animation: spring var(--duration) both }
   :is(.correct,.complete) .ground { animation: shadow var(--duration) both }
   .crouch { animation: prepare var(--duration) both }
   .leap { animation: punch var(--duration) both }
-  .standing { animation: land var(--duration) both }
+
 }
 .crouch { background-position: 0 0; opacity: 0 }
 .leap { background-position: 50% 0; transform: translateY(8%); opacity: 0 }
 @keyframes spring {
   0% { transform: scale(.86); animation-timing-function: ease-in }
-  16% { transform: scale(.94,.7); animation-timing-function: ease-out }
-  28% { transform: translateY(-6%) scale(.73,.84); animation-timing-function: ease-out }
-  49% { transform: translateY(-20%) scale(.78) rotate(-5deg); animation-timing-function: ease-in }
-  63% { transform: translateY(-10%) scale(.78); animation-timing-function: ease-in }
-  72%, 100% { transform: translateY(-1.5%) scale(.78) }
+  33% { transform: scale(.94,.7); animation-timing-function: ease-out }
+  57% { transform: translateY(-6%) scale(.73,.84); animation-timing-function: ease-out }
+  100% { transform: translateY(-20%) scale(.78) rotate(-5deg) }
 }
 @keyframes prepare {
-  0%, 22% { opacity: 1 }
-  24%, 100% { opacity: 0 }
+  0%, 45% { opacity: 1 }
+  49%, 100% { opacity: 0 }
 }
 @keyframes punch {
-  0%, 22% { opacity: 0; transform: translateY(8%) }
-  24%, 49% { opacity: 1; transform: translateY(8%) }
-  62% { opacity: 1; transform: translateY(2%); animation-timing-function: step-end }
-  63%, 100% { opacity: 0; transform: translateY(2%) }
-}
-/* Switch to feet-down in the air. Keep the same scale through contact and rest. */
-@keyframes land {
-  0%, 62% { opacity: 0; animation-timing-function: step-end }
-  63%, 100% { opacity: 1 }
+  0%, 45% { opacity: 0 }
+  49%, 100% { opacity: 1 }
 }
 @keyframes shadow {
-  0%, 17%, 72%, 100% { transform: scaleX(1); opacity: 1 }
-  49% { transform: scaleX(.52); opacity: .35 }
+  0%, 35% { transform: scaleX(1); opacity: 1 }
+  100% { transform: scaleX(.52); opacity: .35 }
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(.correct,.complete) .actor { transform: translateY(-20%) scale(.78) rotate(-5deg) }
+  :is(.correct,.complete) .ground { transform: scaleX(.52); opacity: .35 }
+  .leap { opacity: 1 }
 }
 @keyframes tap-page {
   20%, 60% { transform: rotate(94deg) scale(.71) }
