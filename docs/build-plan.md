@@ -87,7 +87,7 @@ have their final types and reject with "... is not built yet." until tasks 3 to 
 `afterAnswer(prev: Missed | null, right: boolean, now: number): Missed | null`,
 `isDue(m: Missed, now: number): boolean`. `null` means nothing to bring back.
 
-- [ ] Tests: a miss is due in 1 day; right when due moves to 3, then 7, then `null`; right before it is
+- [x] Tests: a miss is due in 1 day; right when due moves to 3, then 7, then `null`; right before it is
       due changes nothing; a miss at any stage returns to 1 day; right with no earlier miss stays
       `null`; a due time over 7 days ahead counts as due.
 
