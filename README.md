@@ -30,8 +30,11 @@ Pass mark: 9 of 10. If it struggles, try the Slow speed and note that.
 
 ## Work on it
 `npm install`, then `npm run dev`. `npm test` runs the fast tests.
-`npm run test:browser` runs the simulated phone test (needs ffmpeg and
-`npx playwright install chromium`).
+`npm run test:browser` runs the storage test and the simulated phone test (needs
+ffmpeg and `npx playwright install chromium`).
+
+Two people work on this with different AI tools. `AGENTS.md` has the shared rules and says who owns
+what. Building screens? Start with `docs/for-the-front-end.md`.
 
 ## How a transfer works
 The pack is compressed and cut into pieces. Each piece becomes a QR code in a shuffled loop.

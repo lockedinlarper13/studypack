@@ -1,0 +1,122 @@
+# Guide for the front end
+
+You build the screens. Everything behind them is in one file: `src/engine.ts`. Import from there and
+nowhere else, and you never need to read the back-end code.
+
+## Set up once
+
+1. Accept the invitation to the GitHub repository.
+2. Copy it to your computer with [GitHub Desktop](https://desktop.github.com): File > Clone repository.
+3. Install [Node.js](https://nodejs.org), version 22 or newer.
+4. In the ChatGPT desktop app, open Codex and choose the folder you just copied. It reads `AGENTS.md`
+   by itself, so it already knows the team's rules.
+5. In a terminal in that folder, run `npm install`, then `npm run dev`. Open the address it prints.
+
+## Each time you work
+
+1. In GitHub Desktop, switch to `main` and press **Pull** to get the newest version.
+2. Make a new branch named after the job, such as `screens-lesson`.
+3. Work, then run `npm test` and `npm run build`. Both must pass.
+4. Commit, push, and open a pull request. Merge it when the check turns green.
+
+Keep each branch small and merge it the same day if you can. Whatever is on `main` is the live website.
+
+## Who owns what
+
+| Front end | Back end |
+|---|---|
+| `src/App.tsx`, `src/screens/`, `src/style.css` | `src/engine.ts`, `src/packs/`, `src/storage/`, `src/quiz/`, `src/share/`, `content/`, `scripts/`, `tests/` |
+
+Need something new from `src/engine.ts`? Ask, so its shape is agreed before either side builds on it.
+
+## What works today
+
+| Call | Today |
+|---|---|
+| `listPacks` `openPack` `savePack` `deletePack` `storageIsSafe` | Works |
+| `getPackFile` `makeFrames` `playlist` `Receiver` | Works |
+| `addSamplePack` | Works, in development only |
+| `getLibrary` `downloadPack` | Not built yet |
+| `startRound` `answer` | Not built yet |
+| `getMeter` | Not built yet |
+
+Calls that are not built throw "... is not built yet." Their types are final, so you can build those
+screens now with made-up values and swap the real call in later.
+
+## How to use it
+
+Every call returns a promise. If one fails, show `error.message` to the student as it is.
+
+```tsx
+import { useEffect, useState } from 'react';
+import { addSamplePack, answer, deletePack, getPackFile, listPacks, openPack, savePack, startRound } from './engine';
+import type { AnswerResult, Pack, PackSummary, Round } from './engine';
+
+// The list of packs, newest first
+export function PackList({ onOpen }: { onOpen: (id: string) => void }) {
+  const [packs, setPacks] = useState<PackSummary[]>([]);
+  const [error, setError] = useState('');
+  const load = () => listPacks().then(setPacks, (e: Error) => setError(e.message));
+  useEffect(() => { void load(); }, []);
+  return <>
+    {error && <p role="alert">{error}</p>}
+    <ul>{packs.map((p) => <li key={p.id}>
+      <button onClick={() => onOpen(p.id)}>{p.title}</button>
+      {p.subject}, {p.level}, {p.questions} questions, {(p.size / 1024).toFixed(1)} KB
+      {p.sameIdAsAnother && <small>Edition {p.edition}, saved {new Date(p.savedAt).toLocaleString()}</small>}
+      <button onClick={() => void deletePack(p.id).then(load)}>Delete</button>
+    </li>)}</ul>
+    <button onClick={() => void addSamplePack().then(load)}>Add the sample pack</button>
+  </>;
+}
+
+// A lesson. lang and dir make Arabic, Chinese and others read correctly.
+export function Lesson({ id }: { id: string }) {
+  const [pack, setPack] = useState<Pack | null>(null);
+  useEffect(() => { void openPack(id).then(setPack); }, [id]);
+  if (!pack) return null;
+  return <article lang={pack.language} dir="auto">
+    <h1>{pack.title}</h1>
+    {pack.lesson.map((s, i) => <section key={i}><h2>{s.heading}</h2><p style={{ whiteSpace: 'pre-line' }}>{s.body}</p></section>)}
+  </article>;
+}
+
+// Saving: say how the pack arrived, or the data meter cannot count it
+export const saveFromCamera = (bytes: Uint8Array) => savePack(bytes, 'camera');
+export const saveFromFile = (bytes: Uint8Array) => savePack(bytes, 'file');
+
+// Sending: the list has no file data, so ask for it
+export const fileToSend = (id: string) => getPackFile(id); // { bytes, fileName }
+
+// A quiz (not built yet, but this is its final shape)
+export async function quizExample(id: string) {
+  const round: Round | null = await startRound(id, 'all'); // 'due' asks only missed questions that are ready
+  if (!round) return;                                      // nothing to ask
+  console.log(round.question.prompt, round.question.choices, `${round.done} of ${round.total}`);
+  const result: AnswerResult = await answer(round, 0);     // 0 is the first choice
+  console.log(result.correct, result.rightChoice, result.explanation);
+  // Show result.next, or the final score (result.rightFirstTry) when it is null
+}
+```
+
+## Changes the current screens need
+
+- **`App.tsx`** uses the database directly. Switch it to `listPacks` and `deletePack`. Before deleting, say
+  that the pack's list of missed questions goes too.
+- **`Send.tsx`** needs `getPackFile(id)`, because the list no longer carries the file itself.
+- **`Receive.tsx`** should call `savePack(bytes, 'camera')` or `savePack(bytes, 'file')`.
+- If `storageIsSafe()` is false, suggest adding the app to the Home Screen.
+
+## Rules for every screen
+
+- Packs come from strangers. Show their text as plain text only. Never use `dangerouslySetInnerHTML`, and
+  never turn pack text into links.
+- No fonts, scripts or images from other websites. The app has to work with no internet.
+- It must fit a screen 320 pixels wide, and work by keyboard and with a screen reader.
+- Moving QR codes flash. Keep the warning, the pause button and "Send as a file".
+
+## Good to know
+
+- With `npm run dev` the header always says "Saving for offline…". To test offline mode, run
+  `npm run build`, then `npm run preview`.
+- The sample pack is simple sums, written for testing. The release leaves it out.

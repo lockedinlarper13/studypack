@@ -57,10 +57,10 @@ Never invent facts, sources or test results. Mark AI-drafted questions
 Only a human changes that flag.
 
 ## How to work with us
+- Two people share this repository. AGENTS.md says who owns which files. Stay in your half.
 - Plan first for anything touching more than one file. Keep changes small.
 - Add tests for logic. Run type check and tests before saying something is done.
 - Say plainly what was not tested, especially on real phones.
 - After each feature, explain it in plain language, then ask us two questions a
   judge might ask. We must be able to explain all of this code.
-- Remind us to add a line to AI_USE.md: date, feature, what AI did, what we did.
 - Do not commit or push unless asked.
