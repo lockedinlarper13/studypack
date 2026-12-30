@@ -1,0 +1,16 @@
+/* Exercise-book look: pale blue paper, ink text, highlighter for the one main action. */
+:root{--ink:#14213d;--paper:#eaf0f6;--card:#fff;--line:#a9bccf;--mark:#ffd60a;--red:#9b1c1c;--green:#0b6b3a;color:var(--ink);background:var(--paper);font:17px/1.5 "Trebuchet MS","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0}
+header{background:var(--ink);color:#fff;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:56px;padding:calc(6px + env(safe-area-inset-top)) 16px 6px}
+.name{font-weight:700}.state{font-size:.85rem;color:#c9d6e6}.state.ready{color:var(--mark)}
+main{max-width:520px;margin:auto;padding:20px 16px calc(40px + env(safe-area-inset-bottom))}
+h1{font-size:clamp(1.7rem,8vw,2.4rem);line-height:1.1;margin:8px 0 20px;overflow-wrap:anywhere}h2{font-size:1.1rem;margin:32px 0 8px}
+button{font:inherit;color:inherit;min-height:46px;padding:8px 14px;border:2px solid var(--ink);border-radius:6px;background:var(--card);cursor:pointer}
+button.main{width:100%;min-height:60px;background:var(--mark);font-weight:700;font-size:1.1rem}button:disabled{opacity:.5}
+.back{background:none;border-color:#fff}:focus-visible{outline:3px solid #0057d9;outline-offset:3px}header :focus-visible{outline-color:var(--mark)}
+ul{list-style:none;padding:0;margin:0 0 16px}li{background:var(--card);border-bottom:1px solid var(--line);padding:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+li span{flex:1 1 150px}small{display:block}.warn,.ok{background:var(--card);border:2px solid var(--ink);border-radius:6px;padding:12px;margin:0 0 16px}.ok{border-color:var(--green)}
+.bad{color:var(--red);font-weight:700}.fine{font-size:.88rem}code{display:block;overflow-wrap:anywhere;font-size:.8rem}
+.code{display:block;width:100%;aspect-ratio:1;background:#fff;image-rendering:pixelated;margin-bottom:12px}
+.view{aspect-ratio:1;background:#000;overflow:hidden}.view video{width:100%;height:100%;object-fit:cover}
+progress{width:100%;height:20px;margin-top:12px;accent-color:var(--green)}fieldset{border:1px solid var(--line);border-radius:6px;margin:16px 0}label{display:block;min-height:36px}.file{margin-top:24px}.file input{display:block;margin-top:8px;max-width:100%;font:inherit}
