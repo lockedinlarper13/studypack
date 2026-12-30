@@ -5,6 +5,7 @@ Two people work on this project with different AI tools, so everyone follows the
 1. Read `CLAUDE.md` first. Its rules apply to every tool, not only Claude.
 2. Read `docs/for-the-front-end.md` before touching a screen, and `docs/backend-design.md` before
    touching anything else.
+3. Read `docs/decisions.md`. It holds the newest team decisions, and wins over older pages.
 
 ## Who owns what
 
