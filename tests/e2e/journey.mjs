@@ -76,10 +76,28 @@ const limit = async (phone, page, spare) => {
   await storage.send('Storage.overrideQuotaForOrigin', { origin: SITE, quotaSize: usage + spare });
   return () => storage.send('Storage.overrideQuotaForOrigin', { origin: SITE }); // back to normal
 };
-const listed = (page, title) => page.locator('li strong', { hasText: title }).waitFor();
+const listed = (page, title) => page.locator('li strong', { hasText: title }).waitFor({ timeout: 5000 });
 
 let phone, page;
 try {
+  // A phone that is already full the first time it opens the app. The limit has to be there before the app is.
+  const full = await chromium.launch(exe), visit = await (await full.newContext()).newPage();
+  await visit.goto(`${SITE}icon-192.png`);
+  const space = await visit.context().newCDPSession(visit);
+  await space.send('Storage.overrideQuotaForOrigin', { origin: SITE, quotaSize: 1 });
+  await visit.goto(SITE);
+  await visit.getByRole('button', { name: 'Receive a pack' }).waitFor();
+  await visit.waitForTimeout(500);
+  const said = await visit.getByRole('alert').allInnerTexts();
+  await openFile(visit, testFile());
+  said.push(await visit.getByRole('alert').innerText({ timeout: 5000 }).catch(() => 'no message'));
+  await space.send('Storage.overrideQuotaForOrigin', { origin: SITE });
+  await visit.getByRole('button', { name: '← Packs' }).click();
+  await openFile(visit, testFile());
+  const kept = await listed(visit, '10 KB transfer test').then(() => true, () => false);
+  check(same([said, kept], [[FULL], true]), `a phone that is full on its first visit gets the right message, and can save once there is room: ${said}, ${kept}`);
+  await full.close();
+
   ({ phone, page } = await openApp());
   await page.evaluate(async (entry) => { await (await import('/engine.js')).downloadPack(entry); }, made.index.find((e) => e.id === 'cells'));
   await openFile(page, received);

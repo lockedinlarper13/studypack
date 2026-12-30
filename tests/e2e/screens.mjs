@@ -3,6 +3,7 @@
 // Not in "npm run test:browser" yet: it passes only once the new screens use the real engine.
 import { chromium } from 'playwright';
 import { cpSync, readdirSync, readFileSync, rmSync } from 'node:fs';
+import { gzipSync } from 'node:zlib';
 import { build, preview } from 'vite';
 import { buildPacks, writeLibrary } from '../../scripts/build-packs.ts';
 import { testFile } from './test-file.mjs';
@@ -18,6 +19,12 @@ const pack = (id, title, extra) => ({ name: `${id}.json`, text: JSON.stringify({
   lesson: [{ heading: 'Start', body: 'Zebras have stripes.' }],
   questions: [q('First zebra question?', ['Wrong one', 'Right one'], 'Because of zebras.'), q('Second zebra question?', ['Wrong two', 'Right two'], 'Zebras again.')], ...extra }) });
 const made = buildPacks([pack('zebras', 'Zebra facts'), pack('arabic', 'جمع الأعداد', { language: 'ar', lesson: [{ heading: 'البداية', body: 'نجمع الأعداد معا.' }] })], { release: true });
+// Labels: one pack with unchecked questions, one with no questions at all, and one a student made.
+const AI = 'Written with AI. Not checked by a teacher yet.', STUDENT = 'Made by a student';
+const unchecked = { ...q('Whale question?', ['No', 'Yes'], 'Whales.'), reviewed: false };
+const labelled = buildPacks([pack('whales', 'Whale facts', { questions: [q('Checked?', ['No', 'Yes'], 'x'), unchecked] }), pack('notes', 'Seal notes', { questions: [] })], { release: true });
+made.packs.push(...labelled.packs); made.index.push(...labelled.index);
+const byStudent = { name: 'mine.studypack', mimeType: 'application/gzip', buffer: Buffer.from(gzipSync(JSON.stringify({ ...JSON.parse(pack('mine', 'Otter notes', { questions: [unchecked] }).text), madeBy: 'student' }))) };
 const file = (id) => ({ name: `${id}.studypack`, mimeType: 'application/gzip', buffer: Buffer.from(made.packs.find((p) => p.id === id).bytes) });
 const sizeOf = (id) => made.index.find((e) => e.id === id).size, kb = (bytes) => `${(bytes / 1024).toFixed(1)} KB`;
 
@@ -52,6 +59,8 @@ const home = async () => { if (await page.getByRole('button', { name: '← Packs
 // What really arrived, to compare with the data meter.
 let downloaded = 0, asFile = 0;
 const openFile = async (f) => { await tap('Receive a pack'); await page.getByLabel('Or open a pack file').setInputFiles(f); asFile += f.buffer.length; };
+const row = (title) => page.locator('li', { hasText: title });
+const retry = (title) => row(title).getByRole('button', { name: /^(practi[cs]e|try|review)\b.*(missed|due|again)/i });
 const saved = (title) => page.locator('li', { hasText: title }).getByRole('button', { name: 'Pass on' });
 const appears = (what) => what.waitFor().then(() => true, () => false);
 // One missing button must not hide what the later steps would find.
@@ -61,6 +70,9 @@ const step = async (name, work) => {
   const shown = await text().catch(() => '');
   const fake = MADE_UP.filter((x) => shown.includes(x));
   if (fake.length) check(false, `${name}: the screen shows made-up content: ${fake.join(', ')}`);
+  // A pack from another phone can claim anything, so no screen may vouch for one.
+  const promise = /\b(is|has been|already|was) (checked|verified|approved)\b|(?<!not )\bchecked by\b|\bverified\b/i.exec(shown);
+  if (promise) check(false, `${name}: the screen says a pack was checked: ${promise[0]}`);
   const width = await page.evaluate(() => document.documentElement.scrollWidth);
   if (width > 320) check(false, `${name}: too wide for a 320 px screen: ${width}`);
 };
@@ -111,12 +123,50 @@ try {
     return missing.length && `${missing.join(' and ')} should be shown: ${shown.replace(/\s+/g, ' ')}`;
   });
 
+  await home();
+  await step('the library says which packs AI wrote, even one with no questions', async () => {
+    await tap('Pack library'); await appears(page.getByText('Whale facts'));
+    const shown = await Promise.all(['Whale facts', 'Seal notes', 'Zebra facts'].map(async (t) => (await row(t).innerText()).includes(AI)));
+    return shown.join() !== 'true,true,false' && `Whale facts, Seal notes and Zebra facts show it: ${shown}`;
+  });
+  await home();
+  await step('My packs and the lesson show the same label', async () => {
+    for (const f of [file('whales'), file('notes'), byStudent]) await openFile(f);
+    const missing = [];
+    for (const [title, label] of [['Whale facts', AI], ['Seal notes', AI], ['Otter notes', STUDENT]]) {
+      await saved(title).waitFor();
+      if (!(await row(title).innerText()).includes(label)) missing.push(`${title} in the list`);
+      await tap(new RegExp(`${title}.*Read lesson`, 's')); await page.locator('article').waitFor();
+      if (!(await text()).includes(label)) missing.push(`${title} in the lesson`);
+      await home();
+    }
+    return missing.length && `no label on ${missing.join(', ')}`;
+  });
+
   await phone.close(); await server.close(); // a day later, with no internet
   ({ phone, page } = await openApp(1));
   await step('a day later, offline, the list says a missed question is ready', async () => {
     if (!await appears(saved('Zebra facts'))) return 'the pack is gone';
-    const row = (await page.locator('li', { hasText: 'Zebra facts' }).innerText()).replace(/\s+/g, ' ');
-    return !/\b1\b[^·]*\b(due|ready|again|missed|review)/i.test(row) && row;
+    const shown = (await row('Zebra facts').innerText()).replace(/\s+/g, ' ');
+    return !/\b1\b[^·]*\b(due|ready|again|missed|review)/i.test(shown) && shown;
+  });
+  await step('on a full phone, an answer is marked and the screen says it was not saved', async () => {
+    const storage = await phone.newCDPSession(page);
+    const { usage } = await storage.send('Storage.getUsageAndQuota', { origin: SITE });
+    await storage.send('Storage.overrideQuotaForOrigin', { origin: SITE, quotaSize: usage - 500_000 });
+    try {
+      await retry('Zebra facts').click(); await tap('Right one');
+      return !await appears(page.getByText('Could not save. The phone may be out of space.')) && 'no message';
+    } finally { await storage.send('Storage.overrideQuotaForOrigin', { origin: SITE }); await home(); }
+  });
+  await step('one button asks only the missed question, and then it is no longer ready', async () => {
+    await retry('Zebra facts').click();
+    if (!await appears(page.getByText('First zebra question?'))) return 'it asked something else';
+    await tap('Right one'); await tap(/next|continue|score|finish/i);
+    if (!/1 (of|out of|\/) ?1/.test(await text())) return `no score of 1 of 1: ${(await text()).replace(/\s+/g, ' ')}`;
+    await home(); await saved('Zebra facts').waitFor();
+    // The list shows its old numbers for a moment while it reloads.
+    return !await retry('Zebra facts').waitFor({ state: 'detached' }).then(() => true, () => false) && 'it is still offered';
   });
   await step('deleting a pack here also forgets its missed questions', async () => {
     const missed = () => page.evaluate(() => new Promise((done) => {
