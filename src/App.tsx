@@ -44,6 +44,7 @@ export function App() {
   const [error, setError] = useState('');
 
   const [safe, setSafe] = useState(true);
+  const [storageNoticeHidden, setStorageNoticeHidden] = useState(false);
   const [adding, setAdding] = useState(false);
   const [loading, setLoading] = useState(true);
   const fail = (e: Error) => setError(e.message);
@@ -106,7 +107,11 @@ export function App() {
           <button onClick={() => setScreen('meter')}><Icon name="meter" />Data meter</button>
         </nav>
         {iPhone && !standalone && <p className="warn"><strong>On iPhone, install first.</strong> Tap Share, then Add to Home Screen, and open it once from there. Packs saved in Safari don’t carry over.</p>}
-        {!safe && !(iPhone && !standalone) && <p className="warn">This browser may clear packs when space runs low. {standalone ? 'Keep a file copy.' : 'Try adding Study Pack to your Home Screen.'}</p>}
+        {!safe && !storageNoticeHidden && !(iPhone && !standalone) &&
+          <div className="warn storage-notice">
+            <span>This browser may clear packs when space runs low. {standalone ? 'Keep a file copy.' : 'Try adding Study Pack to your Home Screen.'}</span>
+            <button aria-label="Dismiss storage warning" onClick={() => setStorageNoticeHidden(true)}>×</button>
+          </div>}
         <h2>On this device</h2>
         {loading ? <p role="status">Checking saved packs…</p> : !packs.length && !error && !showSample && <div className="empty"><Icon name="book" /><strong>No packs yet</strong><p>Scan a QR code or open a file with “Receive a pack”.</p></div>}
         {!packs.length && sampleCard}
