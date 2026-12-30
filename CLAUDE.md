@@ -53,8 +53,9 @@ If real-phone success is below 9 in 10 on January 8, switch to file sharing.
 
 ## Content
 Never invent facts, sources or test results. Mark AI-drafted questions
-`"reviewed": false`. The release build must exclude unreviewed questions.
-Only a human changes that flag.
+`"reviewed": false`. Only a human changes that flag.
+The release includes unreviewed questions, and labels the pack "Written with AI.
+Not checked by a teacher yet." Changed December 30, 2026: see docs/decisions.md.
 
 ## How to work with us
 - Two people share this repository. AGENTS.md says who owns which files. Stay in your half.
