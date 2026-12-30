@@ -5,6 +5,7 @@ import { execFileSync } from 'node:child_process';
 import { mkdirSync, rmSync, writeFileSync } from 'node:fs';
 import { chromium } from 'playwright';
 import { preview } from 'vite';
+import { testFile } from './test-file.mjs';
 
 const tmp = '.tmp'; rmSync(tmp, { recursive: true, force: true }); mkdirSync(tmp);
 const server = await preview({ preview: { port: 4173, strictPort: true } });
@@ -23,12 +24,14 @@ try {
   await ctx.setOffline(true);
   await server.close(); // no network at all: the server is really gone
   await s.reload();
-  check(await s.getByRole('heading', { name: 'One download.' }).isVisible(), 'opens with the server gone');
-  await s.getByRole('button', { name: 'Add the 10 KB test file' }).click();
+  const receive = s.getByRole('button', { name: 'Receive a pack' });
+  check(await receive.waitFor({ timeout: 5000 }).then(() => true, () => false), 'opens with the server gone');
+  await receive.click();
+  await s.getByLabel('Or open a pack file').setInputFiles(testFile());
   await s.getByRole('button', { name: 'Pass on' }).waitFor(); // listed only once it is saved
   await s.reload();
   await s.getByRole('button', { name: 'Pass on' }).waitFor();
-  check(true, 'saved pack survives a reload');
+  check(true, 'a pack opened from a file is saved and survives a reload');
   await s.screenshot({ path: `${tmp}/home.png` });
   await s.getByRole('button', { name: 'Pass on' }).click();
   await s.screenshot({ path: `${tmp}/send-warning.png` });
