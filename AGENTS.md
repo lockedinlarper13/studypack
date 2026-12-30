@@ -14,6 +14,25 @@ Two people work on this project with different AI tools, so everyone follows the
 Stay inside the half your person owns. If the job needs a change in the other half, stop and tell them
 what to ask their teammate for. Screens import from `src/engine.ts` only.
 
+## Skills
+
+Skills are instruction files in `.claude/skills/`. Claude finds them by itself. In any other tool, open
+`.claude/skills/<name>/SKILL.md` and read it before starting that kind of job. If a skill disagrees with
+`CLAUDE.md` or this page, the skill loses.
+
+| Job | Skill |
+|---|---|
+| Lessons, questions, translations | `study-pack-writing` |
+| Words on screens and in lessons | `plain-language-design` |
+| Offline loading, storage, moving QR codes, phone tests | `offline-pack-sharing` |
+| Designing a screen | `frontend-design`, then check it with `web-design-guidelines` |
+| Tests in a real browser | `playwright-best-practices` (our tests are plain scripts in `tests/e2e/`, not its test runner) |
+| Tests for anything that packs and unpacks data | `property-based-testing` (ask before adding its library) |
+| New code or a bug | `test-driven-development`, `systematic-debugging` |
+| Before saying a job is done | `verification-before-completion` |
+| Scoring, judge questions, demo video, submission | `hackathon-judge` |
+| Turning the website into a phone app | `capacitor-app-creation`, only after the website is finished |
+
 ## Working in Git
 
 - Start from the newest `main`, on a new branch named after the job. Never commit straight to `main`.
