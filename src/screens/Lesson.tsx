@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { openPack, type Pack } from '../engine';
+import { openPack, TEST_PACK, type Pack } from '../engine';
 import { Mascot } from './Mascot';
 import { Quiz } from './Quiz';
 
@@ -18,7 +18,8 @@ export function Lesson({ id }: { id: string }) {
   }, [quiz]);
   if (error) return <p role="alert">{error}</p>;
   if (!pack) return <p role="status">Opening lesson…</p>;
-  if (import.meta.env.DEV && quiz) return <Quiz pack={pack} back={() => setQuiz(false)} />;
+  const canQuiz = import.meta.env.DEV || pack.id === TEST_PACK;
+  if (canQuiz && quiz) return <Quiz pack={pack} back={() => setQuiz(false)} />;
   return <>
     <article lang={pack.language} dir="auto">
       <Mascot reaction="study" />
@@ -28,7 +29,7 @@ export function Lesson({ id }: { id: string }) {
         <h2>{s.heading}</h2><p>{s.body}</p>
       </section>)}
     </article>
-    {import.meta.env.DEV && pack.questions.length > 0 &&
+    {canQuiz && pack.questions.length > 0 &&
       <button className="main" onClick={() => setQuiz(true)}>Try quiz preview</button>}
   </>;
 }

@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import { registerSW } from 'virtual:pwa-register';
-import { addSamplePack, deletePack, listPacks, storageIsSafe, type PackSummary } from './engine';
+import { addSamplePack, deletePack, listPacks, storageIsSafe, TEST_PACK, type PackSummary } from './engine';
 import { Receive } from './screens/Receive';
 import { Send } from './screens/Send';
 import { Lesson } from './screens/Lesson';
@@ -26,6 +26,15 @@ type Screen = 'home' | 'receive' | 'library' | 'meter' | { view: 'lesson' | 'sen
 const standalone = matchMedia('(display-mode: standalone)').matches || (navigator as { standalone?: boolean }).standalone === true;
 const iPhone = /iPhone|iPad/.test(navigator.userAgent);
 
+// Puts the test pack on the list once. If someone deletes it, it stays deleted, and a button brings it back.
+async function addTestPackOnce() {
+  try {
+    if (localStorage.getItem('test-pack')) return;
+    await addSamplePack();
+    localStorage.setItem('test-pack', 'added');
+  } catch { /* no storage: the list below says so */ }
+}
+
 export function App() {
   const [screen, setScreen] = useState<Screen>('home');
   const [packs, setPacks] = useState<PackSummary[]>([]);
@@ -38,7 +47,7 @@ export function App() {
   const fail = (e: Error) => setError(e.message);
   const load = useCallback(async () => {
     setError('');
-    try { setPacks(await listPacks()); setSafe(await storageIsSafe()); }
+    try { await addTestPackOnce(); setPacks(await listPacks()); setSafe(await storageIsSafe()); }
     catch (e) { fail(e as Error); }
     finally { setLoading(false); }
   }, []);
@@ -79,7 +88,7 @@ export function App() {
         <ul>{packs.map(p => <li key={p.id}>
           <button className="open" aria-label={`Open ${p.title}`} onClick={() => setScreen({view:'lesson', pack:p})}>
             <strong lang={p.language} dir="auto">{p.title}</strong>
-            <small>{p.subject} · {p.level} · {p.questions} questions · {(p.size/1024).toFixed(1)} KB</small>
+            <small>{p.id === TEST_PACK && 'Test pack · '}{p.subject} · {p.level} · {p.questions} questions · {(p.size/1024).toFixed(1)} KB</small>
             {p.sameIdAsAnother && <small>Edition {p.edition} · Saved {new Date(p.savedAt).toLocaleString()}</small>}
           </button>
           <button onClick={() => setScreen({view:'send', pack:p})}>Pass on</button>
@@ -88,8 +97,8 @@ export function App() {
               void deletePack(p.id).then(load, fail);
           }}>Delete</button>
         </li>)}</ul>
-        {import.meta.env.DEV && !packs.some(p => p.id === 'sample-sums') &&
-          <button className="sample" onClick={() => void addSamplePack().then(load, fail)}>Add the sample pack</button>}
+        {!loading && !packs.some(p => p.id === TEST_PACK) &&
+          <button className="sample" onClick={() => void addSamplePack().then(load, fail)}>Add the test pack</button>}
         {error && <p role="alert" className="bad">{error}</p>}
       </section>}
       {screen === 'receive' && <Receive onHome={() => setScreen('home')} />}

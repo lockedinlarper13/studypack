@@ -21,6 +21,12 @@ try {
   const errors = []; s.on('pageerror', (e) => errors.push(e.message));
   await s.goto(url);
   await s.getByText('Works offline').waitFor();
+  const test = s.locator('li', { hasText: 'Adding by making ten' });
+  await test.waitFor();
+  await test.locator('.open').click(); await s.getByRole('button', { name: 'Try quiz preview' }).waitFor(); await s.getByRole('button', { name: '← Packs' }).click();
+  s.once('dialog', (d) => d.accept()); await test.getByRole('button', { name: /^Delete/ }).click(); await s.getByRole('button', { name: 'Add the test pack' }).waitFor();
+  await s.reload(); await s.getByRole('button', { name: 'Add the test pack' }).click(); await test.waitFor();
+  check(await test.count() === 1, 'the test pack is on the list, opens with its quiz, stays deleted, and can be added again');
   await ctx.setOffline(true);
   await server.close(); // no network at all: the server is really gone
   await s.reload();

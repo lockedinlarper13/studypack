@@ -24,6 +24,9 @@ export const PackSchema = z.object({
 export type Pack = z.infer<typeof PackSchema>;
 
 // The release leaves out questions that no person has checked yet.
+// Simple sums for trying the app. For now it is on every phone, with its questions, until the real library is online.
+export const TEST_PACK = 'sample-sums';
+
 export function forRelease(p: Pack): Pack {
   return { ...p, questions: p.questions.filter((q) => q.reviewed) };
 }
