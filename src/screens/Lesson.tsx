@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { openPack, type Pack } from '../engine';
+import { Mascot } from './Mascot';
 import { Quiz } from './Quiz';
 
 export function Lesson({ id }: { id: string }) {
@@ -20,6 +21,7 @@ export function Lesson({ id }: { id: string }) {
   if (import.meta.env.DEV && quiz) return <Quiz pack={pack} back={() => setQuiz(false)} />;
   return <>
     <article lang={pack.language} dir="auto">
+      <Mascot reaction="study" />
       <span className="tag">{pack.subject} · {pack.level}</span>
       <h1>{pack.title}</h1>
       {pack.lesson.map((s, i) => <section key={i}>
