@@ -123,4 +123,4 @@ before publishing.
 
 - [ ] One test, built app, network off after the first visit: open a downloaded pack, miss a question,
       get it right, close, reopen, move the clock on a day, see it due.
-- [ ] Full-storage test: saving fails with a clear message and the packs already there still open.
+- [x] Full-storage test: saving fails with a clear message and the packs already there still open.
