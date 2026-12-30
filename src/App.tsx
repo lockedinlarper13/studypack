@@ -10,14 +10,14 @@ import { Mascot } from './screens/Mascot';
 
 function Icon({ name }: { name: 'library' | 'meter' | 'receive' | 'book' }) {
   const paths = {
-    library: 'M4 4v16M9 4v16M14 5l5 15M20 4v16',
-    meter: 'M4 20v-6M12 20V4M20 20V9',
+    library: 'M3 4h4v16H3z M3 8h4 M10 4h4v16h-4z M10 16h4 M17 4h4v16h-4z M17 8h4',
+    meter: 'M6 19v-6M12 19V5M18 19V9',
     receive: 'M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4',
     book: 'M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14',
   };
   return <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none"
     stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
-    <path d={paths[name]} />
+    <path d={paths[name]} strokeWidth={name === 'meter' ? 3.5 : 1.9} />
   </svg>;
 }
 
@@ -77,11 +77,10 @@ export function App() {
         <h2>On this device</h2>
         {loading ? <p role="status">Checking saved packs…</p> : !packs.length && !error && <div className="empty"><Icon name="book" /><strong>No packs yet</strong><p>Scan a QR code or open a file with “Receive a pack”.</p></div>}
         <ul>{packs.map(p => <li key={p.id}>
-          <button className="open" onClick={() => setScreen({view:'lesson', pack:p})}>
+          <button className="open" aria-label={`Open ${p.title}`} onClick={() => setScreen({view:'lesson', pack:p})}>
             <strong lang={p.language} dir="auto">{p.title}</strong>
             <small>{p.subject} · {p.level} · {p.questions} questions · {(p.size/1024).toFixed(1)} KB</small>
             {p.sameIdAsAnother && <small>Edition {p.edition} · Saved {new Date(p.savedAt).toLocaleString()}</small>}
-            <b>Read lesson →</b>
           </button>
           <button onClick={() => setScreen({view:'send', pack:p})}>Pass on</button>
           <button className="delete" aria-label={`Delete ${p.title}`} onClick={() => {
