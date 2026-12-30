@@ -112,7 +112,7 @@ li span { flex: 1 1 160px }
 .open, .choice { width: 100%; text-align: start; display: block }
 .open { padding: 0 0 16px; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; color: var(--mark) }
 .open:enabled:hover { background: white }
-.open:enabled:hover strong { text-decoration: underline; text-underline-offset: 3px }
+.open:enabled:hover strong:not(:has(.pack-title)) { text-decoration: underline; text-underline-offset: 3px }
 li strong { display: block; font-size: 1.2rem; letter-spacing: -.025em }
 small, .fine, code { display: block; font-size: .9rem; font-weight: 400; color: var(--muted); margin-top: 6px }
 .home .open strong { font-size: 1.16rem; font-weight: 650; line-height: 1.3; letter-spacing: -.012em }
@@ -246,11 +246,12 @@ main[tabindex="-1"]:focus { outline: none }
   transform-origin: 50% 92%;
 }
 .pose { background: url('./screens/reactions.webp') no-repeat; background-size: 300% 200% }
-.greeting {
+.greeting, .standing {
   background-image: url("./screens/tiger-poses.webp");
   background-size: 200% 100%;
 }
 .greeting { background-position: left center }
+.standing { background-position: right center; transform: translateY(-3%) }
 
 .sad { background-position: 50% 100%; transform: translateY(6%) }
 .retry .ground { inset: 92% 19% 2% }
@@ -273,40 +274,17 @@ main[tabindex="-1"]:focus { outline: none }
   :is(.correct,.complete) .ground { animation: shadow var(--duration) both }
   .crouch { animation: prepare var(--duration) both }
   .leap { animation: punch var(--duration) both }
-  .recovery { animation: land var(--duration) both }
-  .torso { animation: rise var(--duration) both }
-  .knee { animation: straighten var(--duration) both }
-  .near-arm, .far-arm { animation: lower-paws var(--duration) both }
+  .standing { animation: land var(--duration) both }
 }
 .crouch { background-position: 0 0; opacity: 0 }
 .leap { background-position: 50% 0; transform: translateY(8%); opacity: 0 }
-.recovery { width: 100%; display: block; overflow: visible }
-.knee { transform-origin: 37% 86% }
-.near-arm { transform-origin: 36% 54%; --spread: 64deg }
-.far-arm { transform-origin: 56% 54%; --spread: -64deg }
-@keyframes rise {
-  0%, 69% { transform: translateY(8%) }
-  76% { transform: translateY(11%) }
-  97%, 100% { transform: translateY(0) }
-}
-@keyframes straighten {
-  0%, 69% { transform: scale(1.08,.76) skewX(9deg) }
-  76% { transform: scale(1.16,.65) skewX(16deg) }
-  97%, 100% { transform: none }
-}
-@keyframes lower-paws {
-  0%, 76% { transform: rotate(var(--spread)) }
-  99%, 100% { transform: rotate(0) }
-}
 @keyframes spring {
   0% { transform: scale(.86); animation-timing-function: ease-in }
   16% { transform: scale(.94,.7); animation-timing-function: ease-out }
   28% { transform: translateY(-6%) scale(.73,.84); animation-timing-function: ease-out }
   49% { transform: translateY(-20%) scale(.78) rotate(-5deg); animation-timing-function: ease-in }
-  69% { transform: scale(.8,.86) }
-  76% { transform: scale(.97,.72) }
-  96% { transform: scale(1) }
-  100% { transform: none }
+  63% { transform: translateY(-10%) scale(.78); animation-timing-function: ease-in }
+  72%, 100% { transform: translateY(-1.5%) scale(.78) }
 }
 @keyframes prepare {
   0%, 22% { opacity: 1 }
@@ -314,13 +292,14 @@ main[tabindex="-1"]:focus { outline: none }
 }
 @keyframes punch {
   0%, 22% { opacity: 0; transform: translateY(8%) }
-  24%, 67% { opacity: 1; transform: translateY(8%) }
-  69%, 100% { opacity: 0; transform: translateY(8%) }
+  24%, 49% { opacity: 1; transform: translateY(8%) }
+  62% { opacity: 1; transform: translateY(2%); animation-timing-function: step-end }
+  63%, 100% { opacity: 0; transform: translateY(2%) }
 }
+/* Switch to feet-down in the air. Keep the same scale through contact and rest. */
 @keyframes land {
-  0%, 67% { opacity: 0 }
-  69%, 100% { opacity: 1 }
-
+  0%, 62% { opacity: 0; animation-timing-function: step-end }
+  63%, 100% { opacity: 1 }
 }
 @keyframes shadow {
   0%, 17%, 72%, 100% { transform: scaleX(1); opacity: 1 }
@@ -355,3 +334,71 @@ main[tabindex="-1"]:focus { outline: none }
   .starter .main { width: 100% }
   .starter svg { display: none }
 }
+
+/* Device-only pack controls */
+.home h3 { margin: 16px 0 8px; font-size: 1rem; color: var(--muted) }
+.home li { position: relative; --tools: 96px }
+.home li:has(.grip) { --tools: 144px }
+.pack-tools { position: absolute; top: 14px; right: 14px; display: flex; align-items: center; gap: 4px }
+@media (max-width: 390px) {
+  .pack-tools { top: 6px; right: 6px }
+}
+.pack-tools button, .grip {
+  display: grid;
+  place-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border-color: transparent;
+  color: var(--muted);
+}
+.pack-tools .rename { margin-inline-start: auto }
+.star[aria-pressed=true] { color: #945800; background: #fff6db }
+.grip { cursor: grab; touch-action: none; user-select: none; font-size: 1.65rem; flex: none }
+.home li[data-favorite] { border-color: #cbc0eb }
+.home li.dragging {
+  z-index: 3;
+  pointer-events: none;
+  box-shadow: 0 12px 32px #25154833;
+  opacity: .85;
+}
+.home li:has(.grip:active) { cursor: grabbing }
+.home .open strong { overflow-wrap: anywhere; width: calc(100% - var(--tools)); min-height: 27px }
+.pack-title { display: inline-grid; max-width: 100%; vertical-align: top }
+.pack-title span { grid-area: 1 / 1; min-width: 0; width: fit-content }
+.pack-title span:last-child { opacity: 0; pointer-events: none }
+.open:focus-visible .pack-title span:first-child { opacity: 0 }
+.open:focus-visible .pack-title span:last-child { opacity: 1 }
+@media (prefers-reduced-motion: no-preference) {
+  .pack-title span { transition: opacity 95ms ease-out }
+  .pack-title span:first-child { transition-delay: 85ms }
+  .open:focus-visible .pack-title span:first-child { transition-delay: 0ms }
+  .open:focus-visible .pack-title span:last-child { transition-delay: 85ms }
+  @media (hover: hover) {
+    .pack-title span:first-child:hover { transition-delay: 0ms }
+    .pack-title span:first-child:hover + span { transition-delay: 85ms }
+  }
+}
+@media (hover: hover) {
+  .pack-title span:first-child:hover { opacity: 0 }
+  .pack-title span:first-child:hover + span { opacity: 1 }
+}
+.home dialog {
+  width: min(420px, 92vw);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  color: var(--ink);
+  padding: 24px;
+}
+.home dialog::backdrop { background: #1d103c66 }
+.home dialog h2 { margin-top: 0 }
+.home dialog input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font: inherit;
+  margin-block: 8px;
+}
+.home dialog p { font-size: .92rem; color: var(--muted) }
+.home dialog button { width: 100%; margin-top: 8px }

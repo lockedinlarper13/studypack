@@ -1,5 +1,4 @@
 import tiger from './tiger.webp';
-import poses from './tiger-poses.webp';
 
 type Reaction = 'welcome' | 'study' | 'correct' | 'retry' | 'complete';
 
@@ -14,46 +13,11 @@ export function Mascot({ reaction }: { reaction: Reaction }) {
       ) : <>
         <span className="pose crouch" />
         <span className="pose leap" />
-        <Recovery />
+        <span className="pose standing" />
       </>}
     </span>
     <span className="ground" />
   </span>;
-}
-
-// Local coordinates match a 500px standing sprite. The feet never move after impact.
-function Recovery() {
-  const art = <image href={poses} x="-500" width="1000" height="500" />;
-  return <svg className="recovery" viewBox="0 0 500 500">
-    <g stroke="#391606" strokeWidth="7" strokeLinejoin="round" fill="#ff8900">
-      {[false, true].map(right => <g key={String(right)} transform={right ? 'translate(460 0) scale(-1 1)' : undefined}>
-        <g className="knee">
-          <path d="M165 338Q146 338 157 437H217L228 344Q195 327 165 338Z" />
-          <path fill="#58220b" stroke="none" d="M155 392Q220 409 158 413Z" />
-        </g>
-        <svg x="129" y="418" width="100" height="60" viewBox="129 418 100 60" overflow="hidden">
-          {art}
-        </svg>
-      </g>)}
-      <g className="torso">
-        <path d="M166 340C112 380 105 322 111 302C116 266 94 270 83 282C57 306 43 252 85 241Q142 227 148 302L174 315Z" />
-        <path d="M186 230Q142 266 158 354Q230 378 302 354Q315 269 275 230Z" />
-        <ellipse cx="230" cy="307" rx="45" ry="62" fill="#ffe3c5" stroke="none" />
-        <g className="near-arm">
-          <g clipPath="url(#left-sleeve)">{art}</g>
-        </g>
-        <g className="far-arm">
-          <g clipPath="url(#right-sleeve)">{art}</g>
-        </g>
-        <g clipPath="url(#tiger-head)">{art}</g>
-      </g>
-    </g>
-    <defs>
-      <clipPath id="left-sleeve"><path d="M115 354L150 284L180 249L197 264L166 340Q189 390 116 387Z" /></clipPath>
-      <clipPath id="right-sleeve"><path d="M264 264L283 249L337 309L356 379L293 386L296 342Z" /></clipPath>
-      <clipPath id="tiger-head"><polygon points="95 12 430 12 430 194 340 208 287 250 253 261 193 261 160 242 95 203" /></clipPath>
-    </defs>
-  </svg>;
 }
 
 function Studying() {
