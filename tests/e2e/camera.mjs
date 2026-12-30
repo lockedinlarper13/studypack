@@ -28,12 +28,13 @@ try {
   check(await receive.waitFor({ timeout: 5000 }).then(() => true, () => false), 'opens with the server gone');
   await receive.click();
   await s.getByLabel('Or open a pack file').setInputFiles(testFile());
-  await s.getByRole('button', { name: 'Pass on' }).waitFor(); // listed only once it is saved
+  const passOn = s.locator('li', { hasText: '10 KB transfer test' }).getByRole('button', { name: 'Pass on' });
+  await passOn.waitFor(); // listed only once it is saved
   await s.reload();
-  await s.getByRole('button', { name: 'Pass on' }).waitFor();
+  await passOn.waitFor();
   check(true, 'a pack opened from a file is saved and survives a reload');
   await s.screenshot({ path: `${tmp}/home.png` });
-  await s.getByRole('button', { name: 'Pass on' }).click();
+  await passOn.click();
   await s.screenshot({ path: `${tmp}/send-warning.png` });
   await s.getByRole('button', { name: 'Start showing the code' }).click();
   await s.waitForTimeout(300);

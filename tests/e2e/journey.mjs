@@ -51,7 +51,9 @@ async function openFile(page, file) {
   await page.getByRole('button', { name: 'Receive a pack' }).click();
   await page.getByLabel('Or open a pack file').setInputFiles(file);
 }
-const titles = (page) => page.locator('li strong').allInnerTexts();
+// The packs this test added. A new phone also has the starter pack, which engine.mjs checks.
+const STARTER = 'Working with percentages';
+const titles = async (page) => (await page.locator('li strong').allInnerTexts()).filter((t) => t !== STARTER);
 const read = (page, id) => page.evaluate(async (id) => (await (await import('/engine.js')).openPack(id)).lesson, id).catch((e) => e.message);
 
 // Plays a round with these choices. 0 is always the right one. Returns what the student sees after each tap.
