@@ -25,6 +25,7 @@ try {
   await s.reload();
   check(await s.getByRole('heading', { name: 'One download.' }).isVisible(), 'opens with the server gone');
   await s.getByRole('button', { name: 'Add the 10 KB test file' }).click();
+  await s.getByRole('button', { name: 'Pass on' }).waitFor(); // listed only once it is saved
   await s.reload();
   await s.getByRole('button', { name: 'Pass on' }).waitFor();
   check(true, 'saved pack survives a reload');

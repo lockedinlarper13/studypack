@@ -1,0 +1,61 @@
+{
+  "formatVersion": 2,
+  "id": "sample-sums",
+  "title": "Adding by making ten",
+  "language": "en",
+  "subject": "Maths",
+  "level": "Ages 6 to 8",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "Why ten is useful",
+      "body": "Adding to ten is easy. 10 + 3 is 13. 10 + 6 is 16. You can turn a harder sum into one of these."
+    },
+    {
+      "heading": "How to do it",
+      "body": "Look at 8 + 5.\n\n8 needs 2 more to make 10. Take 2 from the 5. That leaves 3.\n\nNow the sum is 10 + 3, which is 13. So 8 + 5 is 13."
+    },
+    {
+      "heading": "One more",
+      "body": "Look at 9 + 6.\n\n9 needs 1 more to make 10. Take 1 from the 6. That leaves 5.\n\nNow the sum is 10 + 5, which is 15."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "What does 8 need to make 10?",
+      "choices": ["1", "2", "3"],
+      "answer": 1,
+      "explanation": "8 + 2 is 10.",
+      "reviewed": false
+    },
+    {
+      "prompt": "What is 9 + 4?",
+      "choices": ["12", "13", "14", "15"],
+      "answer": 1,
+      "explanation": "Take 1 from the 4 to make 10. That leaves 3, and 10 + 3 is 13.",
+      "reviewed": false
+    },
+    {
+      "prompt": "What is 7 + 5?",
+      "choices": ["12", "11", "13", "10"],
+      "answer": 0,
+      "explanation": "Take 3 from the 5 to make 10. That leaves 2, and 10 + 2 is 12.",
+      "reviewed": false
+    },
+    {
+      "prompt": "8 + 6 is the same as 10 + 4.",
+      "choices": ["True", "False"],
+      "answer": 0,
+      "explanation": "Move 2 from the 6 to the 8. That gives 10 + 4, and both are 14.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Sam has 9 pencils and finds 8 more. How many pencils does Sam have now?",
+      "choices": ["16", "18", "17", "19"],
+      "answer": 2,
+      "explanation": "Take 1 from the 8 to make 10. That leaves 7, and 10 + 7 is 17.",
+      "reviewed": false
+    }
+  ],
+  "sources": ["Written to test the app. Not a real lesson."]
+}

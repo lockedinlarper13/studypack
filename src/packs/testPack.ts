@@ -10,7 +10,7 @@ export function makeTestPack(): Pack {
     s += letters[seed >>> 26];
   }
   return {
-    formatVersion: 1, id: 'transfer-test-10kb', title: '10 KB transfer test', language: 'en',
-    subject: 'Testing', lesson: s, questions: [], sources: ['Generated filler, not study content'],
+    formatVersion: 2, id: 'transfer-test-10kb', title: '10 KB transfer test', language: 'en',
+    subject: 'Testing', level: 'For testing', edition: 1, lesson: [{ heading: 'Filler', body: s }], questions: [], sources: ['Generated filler, not study content'],
   };
 }

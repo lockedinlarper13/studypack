@@ -4,12 +4,14 @@ import { z } from 'zod';
 const text = (max: number) => z.string().min(1).max(max);
 
 export const PackSchema = z.object({
-  formatVersion: z.literal(1),
+  formatVersion: z.literal(2),
   id: z.string().regex(/^[a-z0-9-]{1,64}$/),
   title: text(120),
-  language: text(20),
+  language: z.string().max(35).regex(/^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$/), // such as en, pt-BR, ar
   subject: text(60),
-  lesson: text(60_000),
+  level: text(40), // such as "Ages 14 to 16"
+  edition: z.number().int().min(1).max(999), // only shown, never trusted
+  lesson: z.array(z.object({ heading: text(120), body: text(20_000) })).min(1).max(40),
   questions: z.array(z.object({
     prompt: text(1000),
     choices: z.array(text(400)).min(2).max(6),
@@ -20,6 +22,11 @@ export const PackSchema = z.object({
   sources: z.array(text(500)).max(30),
 });
 export type Pack = z.infer<typeof PackSchema>;
+
+// The release leaves out questions that no person has checked yet.
+export function forRelease(p: Pack): Pack {
+  return { ...p, questions: p.questions.filter((q) => q.reviewed) };
+}
 
 export const MAX_UNPACKED_BYTES = 1_000_000;
 
