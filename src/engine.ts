@@ -1,12 +1,13 @@
 // The one file the screens use. How to use each call: docs/for-the-front-end.md
 // If a call fails, it throws an Error whose message can be shown to the student.
 import { fetchList, fetchPack, type LibraryEntry } from './packs/library';
-import { encodePack, PackSchema, type Pack } from './packs/pack';
+import { encodePack, PackSchema, TEST_PACK, type Pack } from './packs/pack';
 import {
   db, deletePack as remove, dueCounts, findPack, meterTotals, reading, readPack, savePack as store, type StoredPack,
 } from './storage/db';
 
 export type { LibraryEntry, Pack, StoredPack };
+export { TEST_PACK };
 export { makeFrames, playlist, Receiver, type Outgoing } from './share/transfer';
 export { answer, startRound } from './quiz/session';
 
@@ -95,10 +96,9 @@ export async function getMeter(): Promise<Meter> {
   return { downloaded: download, byCamera: camera, asFile: file };
 }
 
-// ---- For development ----
+// ---- For testing ----
 
 export async function addSamplePack(): Promise<StoredPack> {
-  if (!import.meta.env.DEV) throw new Error('The sample pack is only for development.');
   const sample = await import('../content/sample-sums.json');
   return store(encodePack(PackSchema.parse(sample.default)));
 }

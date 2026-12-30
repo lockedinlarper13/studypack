@@ -8,7 +8,7 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'prompt', // never reload someone mid-lesson
-      workbox: { globPatterns: ['**/*.{js,css,html,png,json}'] },
+      workbox: { globPatterns: ['**/*.{js,css,html,png,webp,json}'] },
       manifest: {
         name: 'Study Pack', short_name: 'Study Pack',
         description: 'Pass study packs phone to phone with no internet.',

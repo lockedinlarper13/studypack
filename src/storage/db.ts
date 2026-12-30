@@ -1,5 +1,5 @@
 import Dexie, { type Table } from 'dexie';
-import { decodePack, forRelease, type Pack } from '../packs/pack';
+import { decodePack, forRelease, TEST_PACK, type Pack } from '../packs/pack';
 import { afterAnswer, isDue, type Missed } from '../quiz/schedule';
 import { sha256 } from '../share/transfer';
 
@@ -45,10 +45,10 @@ export async function findPack(id: string): Promise<StoredPack> {
   return row;
 }
 
-// A pack as a student sees it: only the development version shows unchecked questions.
+// A pack as a student sees it: only the development version shows unchecked questions, except in the test pack.
 export function readPack(bytes: Uint8Array): Pack {
   const p = decodePack(bytes);
-  return import.meta.env.DEV ? p : forRelease(p);
+  return import.meta.env.DEV || p.id === TEST_PACK ? p : forRelease(p);
 }
 
 const sameBytes = (a: Uint8Array, b: Uint8Array) => a.length === b.length && a.every((x, i) => x === b[i]);

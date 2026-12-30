@@ -149,7 +149,7 @@ try {
   r = [await run(count), await run(count, { release: true })];
   check(same(r, [[2, ['Checked', 'Not checked']], [1, ['Checked']]]), `the release leaves out unchecked questions: ${JSON.stringify(r)}`);
 
-  r = await run(async (e, make, problem) => problem(e.addSamplePack()), { release: true });
-  check(r === 'The sample pack is only for development.', 'the release has no sample pack');
+  r = await run(async (e) => { const { id } = await e.addSamplePack(), p = await e.openPack(id); return [p.title, p.questions.length, (await e.listPacks())[0].questions]; }, { release: true });
+  check(same(r, ['Adding by making ten', 5, 5]), `the test pack works in the release too, with its questions: ${JSON.stringify(r)}`);
 } finally { await browser.close(); await server.close(); await released.close(); }
 process.exit(process.exitCode ?? 0);

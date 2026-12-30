@@ -35,7 +35,7 @@ Need something new from `src/engine.ts`? Ask, so its shape is agreed before eith
 |---|---|
 | `listPacks` `openPack` `savePack` `deletePack` `storageIsSafe` | Works |
 | `getPackFile` `makeFrames` `playlist` `Receiver` | Works |
-| `addSamplePack` | Works, in development only |
+| `addSamplePack` | Works |
 | `getLibrary` `downloadPack` | Works |
 | `startRound` `answer` | Works |
 | `getMeter` | Works |
@@ -185,7 +185,7 @@ export function DataMeter() {
 
 - With `npm run dev` the header always says "Saving for offline…". To test offline mode, run
   `npm run build`, then `npm run preview`.
-- The sample pack is simple sums, written for testing. The release leaves it out.
+- The sample pack is simple sums, written for testing. For now every phone has it. It comes out when the real library goes online.
 - `npm run dev` makes the library from the files in `content/`. Restart it after changing one.
 - With `npm run build` the library is empty until a person has checked some questions, so the screen needs
   an "empty" message.
