@@ -13,7 +13,6 @@ export function Mascot({ reaction }: { reaction: Reaction }) {
       ) : <>
         <span className="pose crouch" />
         <span className="pose leap" />
-        <span className="pose landing" />
         <span className="pose standing" />
       </>}
     </span>

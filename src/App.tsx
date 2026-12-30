@@ -6,6 +6,7 @@ import { Send } from './screens/Send';
 import { Lesson } from './screens/Lesson';
 import { Library, MeterPreview } from './screens/Previews';
 
+import { SavedPacks } from './screens/SavedPacks';
 import { Mascot } from './screens/Mascot';
 
 function Icon({ name }: { name: 'library' | 'meter' | 'receive' | 'book' }) {
@@ -43,6 +44,7 @@ export function App() {
   const [error, setError] = useState('');
 
   const [safe, setSafe] = useState(true);
+  const [adding, setAdding] = useState(false);
   const [loading, setLoading] = useState(true);
   const fail = (e: Error) => setError(e.message);
   const load = useCallback(async () => {
@@ -51,6 +53,26 @@ export function App() {
     catch (e) { fail(e as Error); }
     finally { setLoading(false); }
   }, []);
+  const showSample = !loading && !packs.some(p => p.id === TEST_PACK);
+  const sampleCard = showSample && <div className="starter">
+    <Icon name="book" />
+    <div>
+      <strong>Adding by making ten</strong>
+      <p>Sample pack · Maths · 5 practice questions</p>
+    </div>
+    <button className="main" disabled={adding} onClick={async () => {
+      setAdding(true);
+      try {
+        await addSamplePack();
+        await load();
+      } catch (e) {
+        fail(e as Error);
+      } finally {
+        setAdding(false);
+      }
+    }}>{adding ? 'Saving…' : 'Add the test pack'}</button>
+  </div>;
+
   useEffect(() => {
     if (screen === 'home') void load();
     document.querySelector('main')?.focus();
@@ -84,21 +106,16 @@ export function App() {
         {iPhone && !standalone && <p className="warn"><strong>On iPhone, install first.</strong> Tap Share, then Add to Home Screen, and open it once from there. Packs saved in Safari don’t carry over.</p>}
         {!safe && !(iPhone && !standalone) && <p className="warn">This browser may clear packs when space runs low. {standalone ? 'Keep a file copy.' : 'Try adding Study Pack to your Home Screen.'}</p>}
         <h2>On this device</h2>
-        {loading ? <p role="status">Checking saved packs…</p> : !packs.length && !error && <div className="empty"><Icon name="book" /><strong>No packs yet</strong><p>Scan a QR code or open a file with “Receive a pack”.</p></div>}
-        <ul>{packs.map(p => <li key={p.id}>
-          <button className="open" aria-label={`Open ${p.title}`} onClick={() => setScreen({view:'lesson', pack:p})}>
-            <strong lang={p.language} dir="auto">{p.title}</strong>
-            <small>{p.id === TEST_PACK && 'Test pack · '}{p.subject} · {p.level} · {p.questions} questions · {(p.size/1024).toFixed(1)} KB</small>
-            {p.sameIdAsAnother && <small>Edition {p.edition} · Saved {new Date(p.savedAt).toLocaleString()}</small>}
-          </button>
-          <button onClick={() => setScreen({view:'send', pack:p})}>Pass on</button>
-          <button className="delete" aria-label={`Delete ${p.title}`} onClick={() => {
-            if (confirm(`Delete “${p.title}” and its list of missed questions from this device?`))
-              void deletePack(p.id).then(load, fail);
-          }}>Delete</button>
-        </li>)}</ul>
-        {!loading && !packs.some(p => p.id === TEST_PACK) &&
-          <button className="sample" onClick={() => void addSamplePack().then(load, fail)}>Add the test pack</button>}
+        {loading ? <p role="status">Checking saved packs…</p> : !packs.length && !error && !showSample && <div className="empty"><Icon name="book" /><strong>No packs yet</strong><p>Scan a QR code or open a file with “Receive a pack”.</p></div>}
+        {!packs.length && sampleCard}
+        <SavedPacks packs={packs}
+          onRead={pack => setScreen({view:'lesson', pack})}
+          onSend={pack => setScreen({view:'send', pack})}
+          onDelete={async id => {
+            await deletePack(id);
+            await load();
+          }} onError={fail} />
+        {packs.length > 0 && sampleCard}
         {error && <p role="alert" className="bad">{error}</p>}
       </section>}
       {screen === 'receive' && <Receive onHome={() => setScreen('home')} />}
