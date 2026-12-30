@@ -1,7 +1,7 @@
 // Checks the pack library in a real browser, using the built app and its offline copy.
 // The packs are made here, and the server can be told to answer badly.
 import { chromium } from 'playwright';
-import { cpSync, readFileSync, rmSync } from 'node:fs';
+import { cpSync, readdirSync, readFileSync, rmSync } from 'node:fs';
 import { build, preview } from 'vite';
 import { buildPacks, writeLibrary } from '../../scripts/build-packs.ts';
 
@@ -84,6 +84,8 @@ try {
   check(same(r, made.index), `the list shows every pack, with sizes: ${count(r)}`);
   const saved = readFileSync(`${OUT}/sw.js`, 'utf8');
   check(saved.includes('packs/index.json') && !saved.includes('.studypack'), 'the first visit saves the list but not the packs, which would use data');
+  const left = readdirSync(`${OUT}/assets`).filter((file) => !saved.includes(file));
+  check(!left.length, `the first visit saves every picture, style and script for offline use${left.length ? `, but not ${left.join(', ')}` : ''}`);
 
   await context.setOffline(true);
   await page.reload();
