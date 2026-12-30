@@ -20,14 +20,37 @@ These win over older pages where they disagree.
 ## Making a pack
 - A student types or pastes their own lesson and questions, and gets a pack on their phone. No internet, account
   or AI is needed. They share it like any other pack, by moving QR code or as a file.
-- There is still no server, so there is no public upload. A pack made by a student reaches others from phone to phone.
+- A pack made by a student reaches others from phone to phone. Public upload is planned: see "The public library".
 - Packs made by students are labelled as made by a student. Store no names.
 
 ## Testing
 - One iPhone and a laptop for now. The two-phone test, due January 8, still needs a second phone.
 - Testers: classmates first, then a few students with poor internet.
 
+## The public library (decided later on December 30)
+What the team wants:
+- One public library, organised by curriculum, for students in many countries: AP, IB, and the ones used in India,
+  Spain, Italy and more. A student finds their course, downloads its packs once while online, then studies offline.
+- We cover the common courses. For anything more unusual, people upload their own pack.
+- Supabase and Neon are both being connected as tools for building this.
+
+How we are building it (ours to change):
+- **The library stays ordinary files on the website.** Downloading needs no account, and it keeps working if a
+  database is asleep. A catalogue lists curriculum, course and packs, so one pack can serve several courses.
+- **One database, in Supabase, only for uploads.** Two live copies would drift apart, so Neon is for trying things.
+- **Nothing a stranger uploads is public until one of us approves it.** No student accounts, no names stored.
+- Studying, making a pack and passing it on still never need the internet.
+- Use a curriculum's name only to say what a pack fits. Never copy its text or exam questions, and never suggest
+  that its owner approved the pack.
+
+## Practice and the tutor (decided later on December 30)
+- An **active recall** mode: the student answers from memory before seeing any choices.
+- A **game** mode. No leaderboards or accounts.
+- A **tutor that works offline**: the student types an answer, and the app says how close it is and what to go over
+  next. First test whether simple matching is good enough, or whether a small model on the phone is worth its
+  download. This replaces "no live AI" in `CLAUDE.md` for a model that runs on the phone and sends nothing away.
+- Every mode must work without the model, because many students cannot spare the data.
+
 ## Later
-- **Offline study helper.** Bring this up with the team once everything above works. First idea: answers
-  written in advance and matched to a student's question. Bigger idea to test: a small AI model that runs
-  with no internet. It would need its own decision, because `CLAUDE.md` rules out live AI today.
+- **A tutor you can chat with.** Bigger than checking an answer, and a much bigger download. Look at it once
+  everything above works.
