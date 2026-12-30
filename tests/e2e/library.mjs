@@ -4,6 +4,7 @@ import { chromium } from 'playwright';
 import { cpSync, readdirSync, readFileSync, rmSync } from 'node:fs';
 import { build, preview } from 'vite';
 import { buildPacks, writeLibrary } from '../../scripts/build-packs.ts';
+import { noTestPack } from './no-test-pack.mjs';
 
 const exe = process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {};
 const check = (ok, name) => { console.log(`${ok ? 'PASS' : 'FAIL'}  ${name}`); if (!ok) process.exitCode = 1; };
@@ -63,7 +64,7 @@ const browser = await chromium.launch(exe);
 
 // A phone that has opened the app once, so its offline copy is ready.
 async function phone(options) {
-  const context = await browser.newContext(options), page = await context.newPage();
+  const context = await noTestPack(await browser.newContext(options)), page = await context.newPage();
   await page.goto(SITE);
   if (options?.serviceWorkers !== 'block') { await page.evaluate(() => navigator.serviceWorker.ready.then(() => {})); await page.reload(); }
   return { context, page };

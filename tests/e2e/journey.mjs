@@ -5,6 +5,7 @@ import { cpSync, rmSync } from 'node:fs';
 import { build, preview } from 'vite';
 import { buildPacks, writeLibrary } from '../../scripts/build-packs.ts';
 import { testFile } from './test-file.mjs';
+import { noTestPack } from './no-test-pack.mjs';
 
 const exe = process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {};
 const check = (ok, name) => { console.log(`${ok ? 'PASS' : 'FAIL'}  ${name}`); if (!ok) process.exitCode = 1; };
@@ -40,7 +41,7 @@ const server = await preview({ configFile: false, logLevel: 'error', build: { ou
 
 // Keeps its data in a folder, like a phone does, so the browser can really be closed and opened again.
 async function openApp(daysLater = 0) {
-  const phone = await chromium.launchPersistentContext(`${FOLDER}/phone`, { ...exe, viewport: { width: 390, height: 844 } });
+  const phone = await noTestPack(await chromium.launchPersistentContext(`${FOLDER}/phone`, { ...exe, viewport: { width: 390, height: 844 } }));
   const page = await phone.newPage();
   if (daysLater) await page.clock.setFixedTime(Date.now() + daysLater * DAY + 60_000);
   await page.goto(SITE);
@@ -81,7 +82,7 @@ const listed = (page, title) => page.locator('li strong', { hasText: title }).wa
 let phone, page;
 try {
   // A phone that is already full the first time it opens the app. The limit has to be there before the app is.
-  const full = await chromium.launch(exe), visit = await (await full.newContext()).newPage();
+  const full = await chromium.launch(exe), visit = await (await noTestPack(await full.newContext())).newPage();
   await visit.goto(`${SITE}icon-192.png`);
   const space = await visit.context().newCDPSession(visit);
   await space.send('Storage.overrideQuotaForOrigin', { origin: SITE, quotaSize: 1 });

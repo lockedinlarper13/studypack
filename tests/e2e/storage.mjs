@@ -2,6 +2,7 @@
 // Needs a Playwright Chromium, or set CHROME_PATH to use an installed Chrome.
 import { chromium } from 'playwright';
 import { createServer } from 'vite';
+import { noTestPack } from './no-test-pack.mjs';
 
 const exe = process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {};
 const check = (ok, name) => { console.log(`${ok ? 'PASS' : 'FAIL'}  ${name}`); if (!ok) process.exitCode = 1; };
@@ -11,7 +12,7 @@ const browser = await chromium.launch(exe);
 
 // Runs `steps` in a fresh, empty browser and returns the titles left in storage.
 async function titlesAfter(steps) {
-  const page = await (await browser.newContext()).newPage();
+  const page = await (await noTestPack(await browser.newContext())).newPage();
   await page.goto('http://localhost:5199/');
   const titles = await page.evaluate(async (source) => {
     const { encodePack } = await import('/src/packs/pack.ts');
@@ -29,7 +30,7 @@ const same = (got, want) => JSON.stringify(got) === JSON.stringify(want);
 // Runs each step on a freshly opened page of one browser, so later steps see only what was saved.
 // The app itself is not running. Returns what the last step returns.
 async function reopening(...steps) {
-  const page = await (await browser.newContext()).newPage();
+  const page = await (await noTestPack(await browser.newContext())).newPage();
   let result;
   for (const step of steps) {
     await page.goto('http://localhost:5199/icon-192.png');
@@ -69,7 +70,7 @@ try {
   check(same(r.titles, ['Mine', 'Other', 'Third']), `packs saved at the same moment are all kept: ${r.titles}`);
 
   // A phone that used the first test version: its database holds a pack in format 1.
-  const page = await (await browser.newContext()).newPage();
+  const page = await (await noTestPack(await browser.newContext())).newPage();
   await page.goto('http://localhost:5199/icon-192.png'); // same site, but the app is not running
   await page.evaluate(() => new Promise((done, fail) => {
     const open = indexedDB.open('studypack', 10); // Dexie stores its version 1 as 10
