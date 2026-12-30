@@ -1,0 +1,97 @@
+{
+  "formatVersion": 2,
+  "id": "how-to-study",
+  "title": "How to study so you remember",
+  "language": "en",
+  "subject": "Study skills",
+  "level": "Ages 13 and up",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "Reading again is not enough",
+      "body": "Many students study by reading their notes again and again. It is easy to do, and the page soon looks familiar.\n\nBut looking familiar is not the same as remembering. What you gain from reading again may not last.\n\nMarking sentences with a coloured pen has the same problem. It can be a start, but you need to do more.\n\nExample: Kofi reads a page three times and feels ready. Then he closes the book. He cannot explain the main idea."
+    },
+    {
+      "heading": "Test yourself from memory",
+      "body": "Close your notes and try to remember what they say. This is called self-testing.\n\nBringing an answer back from memory helps you remember it later.\n\nSelf-testing works best when you produce the answer yourself. If a quiz gives you choices, try to answer before you look at them.\n\nExample: Mei is learning the parts of a flower. She covers her notes. She writes down every part she can remember. Then she uncovers her notes and compares."
+    },
+    {
+      "heading": "Check your answers",
+      "body": "Always check your answers after you test yourself. If you do not, a mistake can stay in your memory.\n\nA wrong answer is useful. It shows you what to study next.\n\nExample: Mei makes 10 small cards. Each card has a question on the front and the answer on the back.\n\n1. She reads the question and says the answer.\n2. She turns the card over to check.\n3. If she is right, she puts the card to one side.\n4. If she is wrong, she puts it at the bottom of the pile.\n\nShe keeps going until she has answered every card correctly. She does it again on another day."
+    },
+    {
+      "heading": "Spread your study over several days",
+      "body": "Studying everything in one long session is called cramming. Studying in shorter sessions on different days is called spacing.\n\nSpacing helps you remember for longer, even if the total time is the same.\n\nExample: Yara has 2 hours to study for an exam.\n\nCramming: 2 hours the night before.\nSpacing: 30 minutes on each of 4 days.\n\nBoth plans take 2 hours. Spacing will help her remember for longer."
+    },
+    {
+      "heading": "Forgetting a little is normal",
+      "body": "When you come back to a topic after some days, you will have forgotten part of it. This can feel bad, but it does not mean you failed.\n\nLearning something again is easier than learning it the first time. After that, you forget it more slowly.\n\nCramming feels easier because your notes are still fresh. That feeling often does not last.\n\nExample: On Monday, Kofi learns 10 new words. On Friday, he remembers only 6. He checks the other 4 and learns them again."
+    },
+    {
+      "heading": "Make a simple plan",
+      "body": "Start early, and do two things each time you study. Test yourself on old topics. Then learn something new.\n\nExample: Yara has an exam on day 10. This is one plan she could use.\n\nDay 1: Learn topic A.\nDay 3: Test herself on A. Learn topic B.\nDay 6: Test herself on A and B. Learn topic C.\nDay 9: Test herself on A, B and C. Study what she got wrong.\n\nDo you need to remember something for longer than the exam? Test yourself again after a few weeks, and again after a few months."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Kofi has read his notes three times, and they look familiar. How can he find out if he really knows them?",
+      "choices": ["Read the notes one more time", "Close the notes and explain them", "Mark the most important sentences"],
+      "answer": 1,
+      "explanation": "Notes can look familiar even when you cannot remember them. Kofi will only know if he closes them and tries to explain the ideas from memory.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Which of these is self-testing?",
+      "choices": ["Copying your notes onto clean paper", "Reading your notes aloud to a friend", "Writing what you remember, notes closed"],
+      "answer": 2,
+      "explanation": "Self-testing means bringing answers back from memory. When you copy notes or read them aloud, the answers are in front of you, so you do not have to remember them.",
+      "reviewed": false
+    },
+    {
+      "prompt": "You test yourself and get an answer wrong. What should you do next?",
+      "choices": ["Learn the right answer, then test again", "Skip it and practise what you know well", "Stop testing and only read your notes"],
+      "answer": 0,
+      "explanation": "A wrong answer shows you what to study. Check the right answer so the mistake does not stay in your memory. Then test yourself on it again.",
+      "reviewed": false
+    },
+    {
+      "prompt": "You answer all your cards correctly today. What will help you remember them for longer?",
+      "choices": ["Read every card again right away", "Test yourself again on another day", "Leave the cards until exam morning"],
+      "answer": 1,
+      "explanation": "Getting an answer right once is a good start. Coming back on another day and testing yourself again helps the memory last.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Yara has 2 hours in total to study. Which plan will help her remember for longest?",
+      "choices": ["2 hours on the night before the exam", "2 hours in one session a week before", "30 minutes on each of 4 different days"],
+      "answer": 2,
+      "explanation": "All three plans take 2 hours. Spreading the time over several days helps you remember for longer than using it all in one session.",
+      "reviewed": false
+    },
+    {
+      "prompt": "You go back to a topic after a week and find you have forgotten part of it. What does this mean?",
+      "choices": ["The first session was a waste of time", "This is normal, so learn that part again", "It is better to study it all in one day"],
+      "answer": 1,
+      "explanation": "Everyone forgets some of what they learn. Learning it again is easier than the first time, and afterwards you forget it more slowly.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Why can cramming feel like it is working?",
+      "choices": ["One long session makes memories last", "It shows you what you have forgotten", "Your notes soon start to feel familiar"],
+      "answer": 2,
+      "explanation": "In one long session, your notes soon feel familiar and easy. That feeling often does not last. Spacing can feel harder, but it helps you remember for longer.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Your exam is on day 10. You learned topic A on day 1. What is a good plan for day 3?",
+      "choices": ["Test yourself on A, then learn topic B", "Learn topic B, and do not go back to A", "Read topic A again, and do nothing else"],
+      "answer": 0,
+      "explanation": "Each time you study, test yourself on old topics and then learn something new. This spreads your practice over several days and shows you what to study again.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "John Dunlosky, Strengthening the Student Toolbox: Study Strategies to Boost Learning, American Educator, Fall 2013. aft.org/ae/fall2013/dunlosky",
+    "Pashler and others, Organizing Instruction and Study to Improve Student Learning, US Department of Education, 2007, recommendations 1, 5b and 6b. ies.ed.gov/ncee/wwc/Docs/PracticeGuide/20072004.pdf"
+  ]
+}
