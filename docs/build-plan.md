@@ -121,6 +121,6 @@ and position, and `meter`), `src/engine.ts`, `tests/e2e/engine.mjs`, `tests/e2e/
 **Files:** create `tests/e2e/journey.mjs`. Change `.github/workflows/deploy.yml` to run the browser tests
 before publishing.
 
-- [ ] One test, built app, network off after the first visit: open a downloaded pack, miss a question,
+- [x] One test, built app, network off after the first visit: open a downloaded pack, miss a question,
       get it right, close, reopen, move the clock on a day, see it due.
 - [x] Full-storage test: saving fails with a clear message and the packs already there still open.

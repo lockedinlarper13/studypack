@@ -15,7 +15,9 @@ jobs:
         with: { node-version: 22, cache: npm }
       - run: npm ci
       - run: npm test
-      - run: npm run build
+      - run: sudo apt-get update -q && sudo apt-get install -yq ffmpeg # the simulated camera needs it
+      - run: npm run test:browser # builds the app first, and that build is what gets published
+        env: { CHROME_PATH: /usr/bin/google-chrome }
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with: { path: dist }

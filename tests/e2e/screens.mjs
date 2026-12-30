@@ -2,7 +2,7 @@
 // Any made-up pack or number left on a screen fails here.
 // Not in "npm run test:browser" yet: it passes only once the new screens use the real engine.
 import { chromium } from 'playwright';
-import { cpSync, rmSync } from 'node:fs';
+import { cpSync, readdirSync, readFileSync, rmSync } from 'node:fs';
 import { build, preview } from 'vite';
 import { buildPacks, writeLibrary } from '../../scripts/build-packs.ts';
 import { testFile } from './test-file.mjs';
@@ -20,6 +20,11 @@ const pack = (id, title, extra) => ({ name: `${id}.json`, text: JSON.stringify({
 const made = buildPacks([pack('zebras', 'Zebra facts'), pack('arabic', 'جمع الأعداد', { language: 'ar', lesson: [{ heading: 'البداية', body: 'نجمع الأعداد معا.' }] })], { release: true });
 const file = (id) => ({ name: `${id}.studypack`, mimeType: 'application/gzip', buffer: Buffer.from(made.packs.find((p) => p.id === id).bytes) });
 const sizeOf = (id) => made.index.find((e) => e.id === id).size, kb = (bytes) => `${(bytes / 1024).toFixed(1)} KB`;
+
+// Going around the engine once left a deleted pack's missed questions behind.
+const around = ['src/App.tsx', ...readdirSync('src/screens').map((f) => `src/screens/${f}`)].flatMap((f) =>
+  [...readFileSync(f, 'utf8').matchAll(/from '(\.{1,2}\/(?:packs|storage|quiz|share)\/[^']+)'/g)].map((m) => `${f} uses ${m[1]}`));
+check(!around.length, `the screens use only the engine ${around.join(', ')}`);
 
 rmSync(FOLDER, { recursive: true, force: true });
 cpSync('public', PUBLIC, { recursive: true });
@@ -112,6 +117,17 @@ try {
     if (!await appears(saved('Zebra facts'))) return 'the pack is gone';
     const row = (await page.locator('li', { hasText: 'Zebra facts' }).innerText()).replace(/\s+/g, ' ');
     return !/\b1\b[^·]*\b(due|ready|again|missed|review)/i.test(row) && row;
+  });
+  await step('deleting a pack here also forgets its missed questions', async () => {
+    const missed = () => page.evaluate(() => new Promise((done) => {
+      const open = indexedDB.open('studypack');
+      open.onsuccess = () => { const all = open.result.transaction('progress').objectStore('progress').getAll(); all.onsuccess = () => { open.result.close(); done(all.result.length); }; };
+    }));
+    if (!await missed()) return 'the quiz saved nothing, so there is nothing to forget';
+    await page.getByRole('button', { name: 'Delete Zebra facts' }).click();
+    await saved('Zebra facts').waitFor({ state: 'detached' });
+    const left = await missed();
+    return left && `${left} left behind`;
   });
   await step('the library list still opens offline', async () => {
     await tap('Pack library');

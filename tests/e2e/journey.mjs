@@ -117,21 +117,18 @@ try {
 
   // Study, close the app, and come back a day later. Still no internet.
   r = await play(page, 'all', [1, 0, 0]);
-  if (r === 'The quiz is not built yet.') console.log('WAIT  the quiz steps start once the quiz is in this version');
-  else {
-    check(same(r, ['Primera wrong, Primera: a', 'Segunda right', 'Primera right', '1 of 2 first time']), `a missed question explains itself and comes back until it is right: ${r}`);
-    r = [await due(page), await play(page, 'due', [0])];
-    check(same(r, [0, 'nothing to ask']), `it is not due again the same day: ${r}`);
-    await phone.close();
-    ({ phone, page } = await openApp(1));
-    r = await due(page);
-    check(r === 1, `a day later, after closing the app, it is due: ${r}`);
-    makeRoom = await limit(phone, page, -500_000);
-    r = [await play(page, 'due', [0]), await due(page)];
-    check(same(r, [[`Primera right, ${FULL}`, '1 of 1 first time'], 1]), `on a full phone, an answer is still marked, says it was not saved, and stays due: ${r}`);
-    await makeRoom();
-    r = [await play(page, 'due', [0]), await due(page)];
-    check(same(r, [['Primera right', '1 of 1 first time'], 0]), `only the missed question is asked, and then nothing is due: ${r}`);
-  }
+  check(same(r, ['Primera wrong, Primera: a', 'Segunda right', 'Primera right', '1 of 2 first time']), `a missed question explains itself and comes back until it is right: ${r}`);
+  r = [await due(page), await play(page, 'due', [0])];
+  check(same(r, [0, 'nothing to ask']), `it is not due again the same day: ${r}`);
+  await phone.close();
+  ({ phone, page } = await openApp(1));
+  r = await due(page);
+  check(r === 1, `a day later, after closing the app, it is due: ${r}`);
+  makeRoom = await limit(phone, page, -500_000);
+  r = [await play(page, 'due', [0]), await due(page)];
+  check(same(r, [[`Primera right, ${FULL}`, '1 of 1 first time'], 1]), `on a full phone, an answer is still marked, says it was not saved, and stays due: ${r}`);
+  await makeRoom();
+  r = [await play(page, 'due', [0]), await due(page)];
+  check(same(r, [['Primera right', '1 of 1 first time'], 0]), `only the missed question is asked, and then nothing is due: ${r}`);
 } finally { await phone?.close(); await server.close().catch(() => {}); }
 process.exit(process.exitCode ?? 0);
