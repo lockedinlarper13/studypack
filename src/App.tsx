@@ -80,7 +80,7 @@ export function App() {
       {screen === 'receive' && <Receive onHome={() => setScreen('home')} />}
       {typeof screen === 'object' && (screen.view === 'send' ? <Send pack={screen.pack} /> : <Lesson id={screen.pack.id} />)}
       {screen === 'library' && <Library />}
-      {screen === 'meter' && <MeterPreview />}
+      {screen === 'meter' && <MeterPreview />} 
     </main>
   </>;
 }
