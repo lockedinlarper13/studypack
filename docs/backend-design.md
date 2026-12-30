@@ -84,7 +84,8 @@ At normal speed a 50 KB pack needs at least 18 seconds with no missed codes; 15 
 - **Done December 29:** a pack can no longer replace a different pack that has the same id. Both are
   kept. The same pack received twice is kept once.
 - A new `progress` table holds one row per missed question: pack, question, stage, due time.
-- A new `meter` table holds the three totals in part 5.
+- A new `meter` table holds one row for each pack and way it arrived, so the three totals in part 5 never
+  count a pack twice.
 - The upgrade removes packs saved in the old format. Only the 10 KB test file exists in it today.
   From version 2 on, saved packs must survive every upgrade.
 - Deleting a pack deletes its list of missed questions, so the screen must say so first.

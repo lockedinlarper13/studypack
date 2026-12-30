@@ -1,0 +1,104 @@
+{
+  "formatVersion": 2,
+  "id": "percentages",
+  "title": "Working with percentages",
+  "language": "en",
+  "subject": "Maths",
+  "level": "Ages 12 to 14",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "Percent means out of 100",
+      "body": "Percent means \"out of every 100\". The sign for it is %.\n\nA box holds 100 pens. 8 of them are red. So 8% of the pens are red.\n\n100% is the whole amount.\n50% is half, because 50 is half of 100.\n25% is a quarter, because 25 is a quarter of 100."
+    },
+    {
+      "heading": "Write a part as a percentage",
+      "body": "Use this when you know the part and the whole.\n\n1. Multiply the part by 100.\n2. Divide by the whole.\n\nExample: Amina answers 14 of 20 questions correctly. The part is 14. The whole is 20.\n\n14 × 100 = 1400\n1400 ÷ 20 = 70\n\nAmina got 70% of the questions right."
+    },
+    {
+      "heading": "Find a percentage of an amount",
+      "body": "Start with 10% or 1%, because both are easy to find.\n\nTo find 10%, divide by 10.\nTo find 1%, divide by 100.\n\nExample: What is 30% of 250 litres?\n\n10% of 250 is 25.\n30% is 3 times as much.\n3 × 25 = 75\n\nSo 30% of 250 litres is 75 litres.\n\nExample: What is 7% of 300 grams?\n\n1% of 300 is 3.\n7% is 7 times as much.\n7 × 3 = 21\n\nSo 7% of 300 grams is 21 grams."
+    },
+    {
+      "heading": "Increase or decrease by a percentage",
+      "body": "An increase makes an amount bigger. A decrease makes it smaller.\n\n1. Find the percentage of the starting amount.\n2. Add it for an increase. Take it away for a decrease.\n\nExample: A farm has 400 trees. A storm knocks down 15% of them. How many are still standing?\n\n10% of 400 is 40.\n5% is half of that, which is 20.\n40 + 20 = 60\nSo 15% of 400 is 60.\n\n400 − 60 = 340\n\n340 trees are still standing.\n\nCheck it another way. If 15% fell, then 85% are standing. 85% of 400 is also 340."
+    },
+    {
+      "heading": "Find the percentage change",
+      "body": "Percentage change compares a change with the starting amount.\n\n1. Find how much the amount changed.\n2. Multiply the change by 100.\n3. Divide by the starting amount.\n\nExample: A plant was 50 cm tall. Now it is 60 cm tall.\n\n60 − 50 = 10\n10 × 100 = 1000\n1000 ÷ 50 = 20\n\nThe plant grew by 20%.\n\nAlways divide by the starting amount, not the new amount."
+    },
+    {
+      "heading": "Up 10% then down 10% does not cancel out",
+      "body": "10% of a bigger number is a bigger amount.\n\nExample: A school has 200 students. The number goes up by 10%.\n\n10% of 200 is 20.\n200 + 20 = 220\n\nThe next year, the number goes down by 10%. Now you need 10% of 220, not 10% of 200.\n\n10% of 220 is 22.\n220 − 22 = 198\n\nThe school ends with 198 students, not 200."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "What does 40% mean?",
+      "choices": ["1 out of every 40", "40 out of every 100", "100 out of every 40"],
+      "answer": 1,
+      "explanation": "Percent means out of every 100. So 40% means 40 out of every 100.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Diego answers 18 of 25 questions correctly. What percentage did he get right?",
+      "choices": ["18%", "28%", "72%"],
+      "answer": 2,
+      "explanation": "Multiply the part by 100, then divide by the whole. 18 × 100 = 1800, and 1800 ÷ 25 = 72. So he got 72% right. The other 28% is what he got wrong.",
+      "reviewed": false
+    },
+    {
+      "prompt": "What is 30% of 90 kg?",
+      "choices": ["27 kg", "60 kg", "3 kg"],
+      "answer": 0,
+      "explanation": "10% of 90 is 9. 30% is 3 times as much, and 3 × 9 = 27. If you chose 60 kg, you took 30 away from 90 instead of finding 30%.",
+      "reviewed": false
+    },
+    {
+      "prompt": "What is 6% of 200 metres?",
+      "choices": ["120 metres", "12 metres", "6 metres"],
+      "answer": 1,
+      "explanation": "1% of 200 is 2, and 6 × 2 = 12. If you chose 120 metres, you found 60% instead of 6%.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A tank holds 500 litres of water. People use 20% of it. How much water is left?",
+      "choices": ["100 litres", "480 litres", "400 litres"],
+      "answer": 2,
+      "explanation": "10% of 500 is 50, so 20% is 100. That is the water people used. Take it away to find what is left: 500 − 100 = 400.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A library has 300 books. The number goes up by 15%. How many books does it have now?",
+      "choices": ["345", "315", "45"],
+      "answer": 0,
+      "explanation": "10% of 300 is 30, and 5% is half of that, which is 15. So 15% is 45. Add it to the starting amount: 300 + 45 = 345. If you chose 45, you found only the increase.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A class grows from 20 students to 25 students. What is the percentage increase?",
+      "choices": ["5%", "25%", "20%"],
+      "answer": 1,
+      "explanation": "The change is 5. Multiply it by 100, then divide by the starting amount. 5 × 100 = 500, and 500 ÷ 20 = 25. So the increase is 25%. If you chose 20%, you divided by the new amount.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A bag of rice weighed 50 kg. Now it weighs 40 kg. What is the percentage decrease?",
+      "choices": ["20%", "25%", "10%"],
+      "answer": 0,
+      "explanation": "The change is 10 kg. Multiply it by 100, then divide by the starting weight. 10 × 100 = 1000, and 1000 ÷ 50 = 20. So the decrease is 20%. If you chose 25%, you divided by the new weight.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Start with 100. Increase it by 20%. Then decrease your answer by 20%. What do you get?",
+      "choices": ["100", "80", "96"],
+      "answer": 2,
+      "explanation": "20% of 100 is 20, so the first answer is 120. Next, 20% of 120 is 24, and 120 − 24 = 96. The second 20% is bigger because it comes from 120, not 100.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "Siyavula, Mathematics Grade 8, section 13.4, Calculations using percentages. siyavula.com/read/za/mathematics/grade-8/fractions/13-fractions-04",
+    "Australian Mathematical Sciences Institute, Percentages: A guide for teachers, Years 7 to 8, 2011, pages 4 to 13. amsi.org.au/teacher_modules/pdfs/Percentages.pdf"
+  ]
+}

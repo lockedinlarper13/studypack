@@ -69,6 +69,7 @@ async function phone(options) {
   return { context, page };
 }
 const list = (page) => page.evaluate(async () => (await import('/engine.js')).getLibrary().catch((e) => e.message));
+const meter = (page) => page.evaluate(async () => (await import('/engine.js')).getMeter().catch((e) => e.message));
 // Downloads one pack. Returns what was saved, or the message a student would see.
 const download = (page, id) => page.evaluate(async ([id, entries]) => {
   const e = await import('/engine.js');
@@ -100,6 +101,8 @@ try {
   await page.reload();
   r = await page.evaluate(async () => { const p = await (await import('/engine.js')).openPack('good'); return [p.title, p.questions.map((x) => x.prompt)]; }).catch((e) => e.message);
   check(same(r, ['Title of good', ['Checked']]), `it opens offline, with only checked questions: ${JSON.stringify(r)}`);
+  r = await meter(page);
+  check(same(r, { downloaded: made.index.find((p) => p.id === 'good').size, byCamera: 0, asFile: 0 }), `the meter counts a download once: ${JSON.stringify(r)}`);
   await context.close();
 
   const other = await phone();
@@ -113,6 +116,8 @@ try {
     r = await download(other.page, id);
     check(same(r, { result: want, saved: [] }), `${name}: ${JSON.stringify(r)}`);
   }
+  r = await meter(other.page);
+  check(same(r, { downloaded: 0, byCamera: 0, asFile: 0 }), `the meter ignores downloads that failed: ${JSON.stringify(r)}`);
   for (let i = 0; i < 40 && !endless.stopped; i++) await new Promise((d) => setTimeout(d, 50));
   check(endless.stopped && endless.sent > 0, `and the download stops early, after ${endless.sent} bytes`);
   r = [(await download(other.page, 'cached')).result, (await download(other.page, 'cached')).result];

@@ -2,10 +2,13 @@
 // If a call fails, it throws an Error whose message can be shown to the student.
 import { fetchList, fetchPack, type LibraryEntry } from './packs/library';
 import { encodePack, PackSchema, type Pack } from './packs/pack';
-import { BLOCKED, db, readPack, savePack as store, type StoredPack } from './storage/db';
+import {
+  db, deletePack as remove, dueCounts, findPack, meterTotals, reading, readPack, savePack as store, type StoredPack,
+} from './storage/db';
 
 export type { LibraryEntry, Pack, StoredPack };
 export { makeFrames, playlist, Receiver, type Outgoing } from './share/transfer';
+export { answer, startRound } from './quiz/session';
 
 // ---- Packs on this phone ----
 
@@ -14,39 +17,34 @@ export interface PackSummary {
   size: number;      // bytes
   savedAt: number;   // milliseconds, as in new Date(savedAt)
   questions: number;
-  due: number;       // missed questions ready to try again (0 until the quiz engine is built)
+  due: number;       // missed questions ready to try again
   sameIdAsAnother: boolean; // two different packs share an id, so show something to tell them apart
 }
 
 // Two packs with one id are stored as "id" and "id~fingerprint".
 const plainId = (id: string) => id.split('~')[0]!;
-const reading = <T>(work: PromiseLike<T>) => Promise.resolve(work).catch(() => { throw new Error(BLOCKED); });
-
-async function find(id: string): Promise<StoredPack> {
-  const row = await reading(db.packs.get(id));
-  if (!row) throw new Error('That pack is no longer on this phone.');
-  return row;
-}
 
 export async function listPacks(): Promise<PackSummary[]> {
   const rows = await reading(db.packs.orderBy('savedAt').reverse().toArray());
+  const due = await reading(dueCounts(Date.now()));
   return rows.map(({ bytes, ...row }) => ({
-    ...row, size: bytes.length, due: 0,
+    ...row, size: bytes.length, due: due.get(row.id) ?? 0,
     sameIdAsAnother: rows.some((other) => other.id !== row.id && plainId(other.id) === plainId(row.id)),
   }));
 }
 
 export async function openPack(id: string): Promise<Pack> {
-  return readPack((await find(id)).bytes);
+  return readPack((await findPack(id)).bytes);
 }
 
-// Say how the pack arrived, so the data meter can count it once that is built.
-export function savePack(bytes: Uint8Array, _via?: 'camera' | 'file'): Promise<StoredPack> {
-  return store(bytes);
+// Say how the pack arrived, or the data meter cannot count it.
+export function savePack(bytes: Uint8Array, via?: 'camera' | 'file'): Promise<StoredPack> {
+  return store(bytes, via);
 }
 
-export async function deletePack(id: string): Promise<void> {
-  await reading(db.packs.delete(id));
+// Its list of missed questions goes too, so ask the student first.
+export function deletePack(id: string): Promise<void> {
+  return reading(remove(id));
 }
 
 // False means the phone may clear saved packs when it runs low on space.
@@ -57,7 +55,7 @@ export async function storageIsSafe(): Promise<boolean> {
 // ---- Sharing ----
 
 export async function getPackFile(id: string): Promise<{ bytes: Uint8Array; fileName: string }> {
-  return { bytes: (await find(id)).bytes, fileName: `${plainId(id)}.studypack` };
+  return { bytes: (await findPack(id)).bytes, fileName: `${plainId(id)}.studypack` };
 }
 
 // ---- Library ----
@@ -68,7 +66,33 @@ export function getLibrary(): Promise<LibraryEntry[]> {
 }
 
 export async function downloadPack(entry: LibraryEntry): Promise<StoredPack> {
-  return store(await fetchPack(entry));
+  return store(await fetchPack(entry), 'download');
+}
+
+// ---- Quiz: startRound and answer ----
+
+// startRound(packId, 'all' or 'due') gives a Round, or null when there is nothing to ask.
+export interface Round {
+  packId: string;
+  question: { prompt: string; choices: string[] };
+  done: number; total: number; rightFirstTry: number;
+  queue: number[]; missed: number[]; // for the engine only
+}
+// answer(round, choice) saves the answer and gives this. A second tap on the same round changes nothing.
+export interface AnswerResult {
+  correct: boolean; rightChoice: number; explanation: string; rightFirstTry: number;
+  next: Round | null; // null when the round is finished
+  notSaved?: string;  // a message to show: it was marked, but the phone could not save it
+}
+
+// ---- Data meter ----
+
+export interface Meter { downloaded: number; byCamera: number; asFile: number } // bytes
+
+// Each pack is counted once for each way it arrived, even if it is deleted later.
+export async function getMeter(): Promise<Meter> {
+  const { download, camera, file } = await reading(meterTotals());
+  return { downloaded: download, byCamera: camera, asFile: file };
 }
 
 // ---- For development ----
@@ -78,24 +102,3 @@ export async function addSamplePack(): Promise<StoredPack> {
   const sample = await import('../content/sample-sums.json');
   return store(encodePack(PackSchema.parse(sample.default)));
 }
-
-// ---- Not built yet: the types are final, the calls are not ----
-
-export interface Round {
-  packId: string;
-  question: { prompt: string; choices: string[] };
-  done: number; total: number; rightFirstTry: number;
-  queue: number[]; missed: number[]; // for the engine only
-}
-export interface AnswerResult {
-  correct: boolean; rightChoice: number; explanation: string; rightFirstTry: number;
-  next: Round | null; // null when the round is finished
-}
-export interface Meter { downloaded: number; byCamera: number; asFile: number } // bytes
-
-const notYet = (what: string) => Promise.reject(new Error(`${what} is not built yet.`));
-
-// Null when there is nothing to ask.
-export function startRound(_packId: string, _which: 'all' | 'due'): Promise<Round | null> { return notYet('The quiz'); }
-export function answer(_round: Round, _choice: number): Promise<AnswerResult> { return notYet('The quiz'); }
-export function getMeter(): Promise<Meter> { return notYet('The data meter'); }

@@ -1,0 +1,102 @@
+{
+  "formatVersion": 2,
+  "id": "safe-drinking-water",
+  "title": "Making water safe to drink",
+  "language": "en",
+  "subject": "Health",
+  "level": "Ages 11 and up",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "Clean-looking water can still make you sick",
+      "body": "Germs are too small to see, but some of them can make you sick.\n\nWater with harmful germs in it can cause diarrhoea, cholera and typhoid. You cannot tell if water is safe just by looking at it.\n\nExample: Lina fills a bottle from a river. The water looks clean. It may still have germs in it, so she needs to treat it before she drinks it.\n\nThis lesson gives general advice. If your local health office tells you something different, follow their advice."
+    },
+    {
+      "heading": "Clear cloudy water first",
+      "body": "Cloudy water has small bits of dirt in it. Take out as much dirt as you can before you boil it.\n\n1. Let the water stand for about 1 hour, so the dirt sinks.\n2. Pour the clear part slowly through several layers of clean cloth. Catch it in a clean container.\n\nThis makes the water clearer. It does not make it safe. You still need to boil it.\n\nDo not use water that is dark, smells strange or has things floating in it. Find other water.\n\nExample: After heavy rain, Tomas collects cloudy water. He lets it stand, then pours it through clean cloth. Now it is ready to boil. It is not ready to drink."
+    },
+    {
+      "heading": "Boil it to kill the germs",
+      "body": "Boiling is the best way to kill the germs that make people sick.\n\n1. Heat the water until big bubbles rise in the middle and do not stop when you stir. This is called a rolling boil.\n2. Now start counting. Keep the water at a rolling boil for at least 1 minute.\n\nAre you more than 1000 metres above sea level? Then boil it for 3 minutes. Water boils at a lower temperature in high places. If you do not know how high you are, boil it for 3 minutes.\n\nBe careful. Fire, steam and hot water can burn you. Keep small children away.\n\nExample: Amal lives near the sea. She sees small bubbles at the edge of her pot, so she waits. When big bubbles rise in the middle and do not stop, she counts 1 minute."
+    },
+    {
+      "heading": "Cool it and store it with a lid",
+      "body": "Germs can get back into water after you boil it.\n\n1. Let the water cool by itself. Do not add ice, because ice can bring germs back.\n2. Pour it into a clean container.\n3. Close the lid and keep it closed. A lid helps to keep out dirt and insects.\n\nExample: Joon boils water in the evening. He leaves it in the pot with the lid on until it is cool. Then he pours it into a clean bottle and closes it."
+    },
+    {
+      "heading": "What boiling cannot fix",
+      "body": "Boiling kills germs. It does not remove chemicals, metals or salt.\n\nBoiling can even make some of these stronger. Some of the water leaves as steam, but the metal or chemical stays behind.\n\nDo not drink water if you think it has fuel, farm chemicals or factory waste in it. Boiling will not make it safe. Find other water, and tell a health worker.\n\nExample: Weed killer spills into a pond. The family next to it cannot make the pond water safe by boiling it. They need to get water from another place."
+    },
+    {
+      "heading": "If you cannot boil water",
+      "body": "Ask a health worker what is safe to use where you live.\n\nWater treatment tablets can kill many germs, but not all of them. Each product is different, so read the label and do exactly what it says.\n\nSome tablets contain iodine. Do not use those if you are pregnant, have a thyroid problem or are allergic to iodine. Nobody should use them for more than a few weeks.\n\nMost small water filters do not remove every kind of germ.\n\nExample: Nia has no fuel, so she gets tablets from a pharmacy. The label says how much water to use and how long to wait. She measures the water and waits for the full time."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Lina's river water looks clean. Is it safe to drink without treating it?",
+      "choices": ["Yes, because unsafe water is always cloudy", "No, because germs are too small to see", "Yes, because river water keeps moving"],
+      "answer": 1,
+      "explanation": "Water can look clean and still have harmful germs in it. You cannot see germs, so treat the water before you drink it.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Tomas pours cloudy water through clean cloth. Now it looks clear. What should he do next?",
+      "choices": ["Drink it, because the dirt is gone", "Pour it through the cloth again, to be safe", "Boil it, because germs may still be there"],
+      "answer": 2,
+      "explanation": "Cloth takes out bits of dirt, but it does not take out all the germs. Tomas still needs to boil the water to kill them.",
+      "reviewed": false
+    },
+    {
+      "prompt": "You are heating water. When should you start to count the boiling time?",
+      "choices": ["When big bubbles keep rising in the middle", "When the first small bubbles appear", "When you first see steam above the water"],
+      "answer": 0,
+      "explanation": "Start counting at a rolling boil. That is when big bubbles rise in the middle and do not stop when you stir. Small bubbles and steam can appear before that.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Amal lives near the sea. What is the shortest time she should keep her water at a rolling boil?",
+      "choices": ["10 seconds", "1 minute", "30 minutes"],
+      "answer": 1,
+      "explanation": "Near the sea, keep the water at a rolling boil for at least 1 minute. Boiling it for 30 minutes is not needed, and it wastes fuel.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Rafael lives in the mountains, 2500 metres above sea level. How long should he keep his water at a rolling boil?",
+      "choices": ["30 seconds", "1 minute", "3 minutes"],
+      "answer": 2,
+      "explanation": "In high places, water boils at a lower temperature. Boiling it for longer helps to kill the germs. Above 1000 metres, boil it for 3 minutes.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Your water has boiled. What is the safest way to cool and store it?",
+      "choices": ["Let it cool, then keep it in a clean, closed bottle", "Add ice to cool it, then keep it in a clean, closed bottle", "Let it cool, then keep it in an open bucket"],
+      "answer": 0,
+      "explanation": "Germs can get back in after boiling. Ice can carry germs, and an open bucket lets in dirt and insects. Let the water cool by itself and keep it in a clean container with a lid.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Weed killer has spilled into a pond. Can a family make the pond water safe by boiling it?",
+      "choices": ["Yes, because boiling makes all water safe", "No, because boiling does not remove chemicals", "Yes, if they boil it for more than 3 minutes"],
+      "answer": 1,
+      "explanation": "Boiling kills germs, but it does not remove chemicals. Boiling for longer does not help and can make some chemicals stronger. The family needs water from another place.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Nia cannot boil her water, so she uses water treatment tablets. How many should she use?",
+      "choices": ["More than the label says, to be safe", "The same number of tablets her friend uses", "The number that the label tells her to use"],
+      "answer": 2,
+      "explanation": "Each product is different, so follow the label exactly. Her friend may have a different product or a different amount of water.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "World Health Organization, Drinking-water fact sheet. who.int/news-room/fact-sheets/detail/drinking-water",
+    "World Health Organization, Boil water, 2015 (summary). who.int/publications/i/item/WHO-FWC-WSH-15.02",
+    "World Health Organization, Guide to promotion of drinking-water disinfection in emergencies, 2004. applications.emro.who.int/dsaf/dsa605.pdf",
+    "US Centers for Disease Control and Prevention, Avoid Contaminated Water During Travel. wwwnc.cdc.gov/travel/page/water-disinfection",
+    "US Environmental Protection Agency, Emergency Disinfection of Drinking Water. epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water",
+    "Health Canada, Guidance for Issuing and Rescinding Boil Water Advisories in Canadian Drinking Water Supplies. canada.ca",
+    "Dorris and others, Variance among Public Health Agencies' Boil Water Guidance, Emerging Infectious Diseases, August 2025. doi.org/10.3201/eid3108.250208"
+  ]
+}

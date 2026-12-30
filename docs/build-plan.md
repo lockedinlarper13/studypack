@@ -87,7 +87,7 @@ have their final types and reject with "... is not built yet." until tasks 3 to 
 `afterAnswer(prev: Missed | null, right: boolean, now: number): Missed | null`,
 `isDue(m: Missed, now: number): boolean`. `null` means nothing to bring back.
 
-- [ ] Tests: a miss is due in 1 day; right when due moves to 3, then 7, then `null`; right before it is
+- [x] Tests: a miss is due in 1 day; right when due moves to 3, then 7, then `null`; right before it is
       due changes nothing; a miss at any stage returns to 1 day; right with no earlier miss stays
       `null`; a due time over 7 days ahead counts as due.
 
@@ -99,20 +99,21 @@ have their final types and reject with "... is not built yet." until tasks 3 to 
 `play(round, questions, choice): AnswerResult & { position: number; firstTry: boolean }`, using the
 `Round` and `AnswerResult` types from task 2.
 
-- [ ] Tests: a miss goes to the end and repeats until right; `rightFirstTry` counts first tries only;
+- [x] Tests: a miss goes to the end and repeats until right; `rightFirstTry` counts first tries only;
       `next` is `null` after the last question; no questions gives `null`; a choice that does not
       exist is refused; playing the same round twice gives the same result.
 
 ### Task 6: Saved progress and the data meter
 
-**Files:** change `src/storage/db.ts` (version 3: `progress` keyed by pack and position, and `meter`),
-`src/engine.ts`, `tests/e2e/engine.mjs`.
+**Files:** create `src/quiz/session.ts`. Change `src/storage/db.ts` (version 3: `progress` keyed by pack
+and position, and `meter`), `src/engine.ts`, `tests/e2e/engine.mjs`, `tests/e2e/storage.mjs`,
+`tests/e2e/library.mjs`.
 
 **Produces:** working `startRound`, `answer`, `getMeter`, and a real `due` in `listPacks`.
 
-- [ ] Browser tests: a miss survives closing the app; `due` counts it a day later; a double tap counts
+- [x] Browser tests: a miss survives closing the app; `due` counts it a day later; a double tap counts
       once; deleting a pack deletes its progress and nobody else's; packs from version 2 survive.
-- [ ] Meter tests: each way of arriving adds to its own total; the same pack twice by the same way adds
+- [x] Meter tests: each way of arriving adds to its own total; the same pack twice by the same way adds
       once; a pack saved without saying how adds nothing.
 
 ### Task 7: Whole journey, offline
