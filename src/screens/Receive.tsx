@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Receiver } from '../share/transfer';
-import { savePack, type StoredPack } from '../storage/db';
+import { Receiver, savePack, type StoredPack } from '../engine';
 
 const SIDE = 640; // pixels handed to the QR reader
 
@@ -41,7 +40,7 @@ export function Receive({ onHome }: { onHome: () => void }) {
         if (rx.complete) {
           const seconds = (performance.now() - first) / 1000;
           stop();
-          try { setDone({ pack: await savePack(await rx.file()), seconds, reader: e.data.reader }); }
+          try { setDone({ pack: await savePack(await rx.file(), 'camera'), seconds, reader: e.data.reader }); }
           catch (x) { setError((x as Error).message); }
           setOn(false);
           return;
@@ -68,7 +67,7 @@ export function Receive({ onHome }: { onHome: () => void }) {
     setError('');
     try {
       if (f.size > 200_000) throw new Error('That file is too big to be a study pack.');
-      await savePack(new Uint8Array(await f.arrayBuffer())); onHome();
+      await savePack(new Uint8Array(await f.arrayBuffer()), 'file'); onHome();
     } catch (e) { setError((e as Error).message); }
   };
   const row = done && `${new Date().toISOString().slice(0, 10)},SENDER,RECEIVER,${done.pack.bytes.length},${done.seconds.toFixed(1)},yes,${done.reader},LIGHTING`;

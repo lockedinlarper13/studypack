@@ -1,0 +1,32 @@
+import { useEffect, useState } from 'react';
+import { openPack, type Pack } from '../engine';
+import { Quiz } from './Quiz';
+
+export function Lesson({ id }: { id: string }) {
+  const [pack, setPack] = useState<Pack>();
+  const [error, setError] = useState('');
+  const [quiz, setQuiz] = useState(false);
+  useEffect(() => {
+    let live = true;
+    openPack(id).then(p => live && setPack(p), (e: Error) => live && setError(e.message));
+    return () => { live = false; };
+  }, [id]);
+  useEffect(() => {
+    document.querySelector('main')?.focus();
+    window.scrollTo(0, 0);
+  }, [quiz]);
+  if (error) return <p role="alert">{error}</p>;
+  if (!pack) return <p role="status">Opening lesson…</p>;
+  if (import.meta.env.DEV && quiz) return <Quiz pack={pack} back={() => setQuiz(false)} />;
+  return <>
+    <article lang={pack.language} dir="auto">
+      <span className="tag">{pack.subject} · {pack.level}</span>
+      <h1>{pack.title}</h1>
+      {pack.lesson.map((s, i) => <section key={i}>
+        <h2>{s.heading}</h2><p>{s.body}</p>
+      </section>)}
+    </article>
+    {import.meta.env.DEV && pack.questions.length > 0 &&
+      <button className="main" onClick={() => setQuiz(true)}>Try quiz preview</button>}
+  </>;
+}
