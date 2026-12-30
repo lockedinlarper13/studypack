@@ -36,7 +36,8 @@ async function reopening(...steps) {
     result = await page.evaluate(async (source) => {
       const s = await import('/src/storage/db.ts');
       const { encodePack } = await import('/src/packs/pack.ts');
-      const pack = (title) => encodePack({ formatVersion: 2, id: 'algebra-1', title, language: 'en', subject: 'Maths', level: 'Any', edition: 1, lesson: [{ heading: 'H', body: 'x' }], questions: [], sources: [] });
+      const question = (_, i) => ({ prompt: `Q${i}`, choices: ['wrong', 'right'], answer: 1, explanation: `Why ${i}`, reviewed: true });
+      const pack = (title, questions = 0) => encodePack({ formatVersion: 2, id: 'algebra-1', title, language: 'en', subject: 'Maths', level: 'Any', edition: 1, lesson: [{ heading: 'H', body: 'x' }], questions: Array.from({ length: questions }, question), sources: [] });
       const miss = { correct: false, firstTry: true }, right = { correct: true, firstTry: true };
       return new Function('s', 'pack', 'miss', 'right', 'DAY', 'now', `return (${source})({ s, pack, miss, right, DAY, now })`)(s, pack, miss, right, 86_400_000, 1_800_000_000_000);
     }, step.toString());
@@ -141,6 +142,58 @@ try {
     return { message, rows: await s.db.progress.count() };
   });
   check(same(r, { message: 'That pack is no longer on this phone.', rows: 0 }), `an answer for a deleted pack leaves nothing behind for the next pack with that id: ${JSON.stringify(r)}`);
+
+  // Playing a saved quiz. In every question, choice 1 is right.
+  r = await reopening(async ({ s, pack, DAY, now }) => {
+    const { startRound, answer } = await import('/src/quiz/session.ts');
+    const { id } = await s.savePack(pack('Mine', 3)), asked = [];
+    let last;
+    Date.now = () => now;
+    for (let round = await startRound(id, 'all'), i = 0; round; round = last.next) {
+      asked.push(round.question.prompt);
+      last = await answer(round, i++ === 1 ? 0 : 1); // miss the second question once
+    }
+    const today = await startRound(id, 'due');
+    Date.now = () => now + DAY;
+    const tomorrow = await startRound(id, 'due');
+    return { asked, score: last.rightFirstTry, keys: Object.keys(last).sort(), today, tomorrow: [tomorrow.question.prompt, tomorrow.total] };
+  });
+  check(same(r, { asked: ['Q0', 'Q1', 'Q2', 'Q1'], score: 2, keys: ['correct', 'explanation', 'next', 'rightChoice', 'rightFirstTry'], today: null, tomorrow: ['Q1', 1] }),
+    `a round repeats a miss, and only that question is asked the next day: ${JSON.stringify(r)}`);
+
+  r = await reopening(async ({ s, pack, miss, DAY, now }) => {
+    const { startRound, answer } = await import('/src/quiz/session.ts');
+    const { id } = await s.savePack(pack('Mine', 1));
+    await s.saveAnswer(id, { position: 0, ...miss }, now - DAY);
+    Date.now = () => now;
+    const round = await startRound(id, 'due');
+    const [first, second] = await Promise.all([answer(round, 1), answer(round, 0)]); // both taps before the first is saved
+    const third = await answer(round, 0);                                            // and one after
+    const { stage, due } = await s.db.progress.get([id, 0]);
+    return { correct: [first, second, third].map((a) => a.correct), stage, days: (due - now) / DAY };
+  });
+  check(same(r, { correct: [true, true, true], stage: 1, days: 3 }), `a double tap counts once, and the first tap wins: ${JSON.stringify(r)}`);
+
+  r = await reopening(async ({ s, pack, DAY, now }) => {
+    const { startRound, answer } = await import('/src/quiz/session.ts');
+    const { id } = await s.savePack(pack('Mine', 1)), round = await startRound(id, 'all');
+    const problem = (p) => p.then(() => 'no error', (e) => e.message);
+    Date.now = () => now;
+    const messages = [await problem(answer(round, 7))];
+    await s.deletePack(id);
+    messages.push(await problem(answer(round, 0)), await problem(startRound(id, 'all')));
+    await s.savePack(pack('Mine', 1));
+    return { messages, retry: (await answer(round, 0)).correct, due: await s.duePositions(id, now + DAY) };
+  });
+  check(same(r, { messages: ['That is not one of the choices.', 'That pack is no longer on this phone.', 'That pack is no longer on this phone.'], retry: false, due: [0] }),
+    `an answer that failed can be tried again: ${JSON.stringify(r)}`);
+
+  r = await reopening(async ({ s, pack }) => {
+    const { startRound } = await import('/src/quiz/session.ts');
+    const { id } = await s.savePack(pack('No questions'));
+    return [await startRound(id, 'all'), await startRound(id, 'due')];
+  });
+  check(same(r, [null, null]), 'a pack with no questions has nothing to ask');
 
   // Data meter
   r = await reopening(
