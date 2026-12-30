@@ -23,7 +23,7 @@ export function Quiz({ pack, back }: { pack: Pack; back: () => void }) {
           if (i === q.answer) setScore(score + 1);
         }}>{label}</button>)}
       {choice !== undefined && <>
-        <div className={choice === q.answer ? 'ok' : 'warn'} role="status">
+        <div className={choice === q.answer ? 'ok feedback' : 'bad feedback'} role="status">
           <Mascot reaction={choice === q.answer ? "correct" : "retry"} />
           <strong>{choice === q.answer ? 'Correct!' : <>Correct answer · <bdi>{q.choices[q.answer]}</bdi></>}</strong>
           <p lang={pack.language} dir="auto">{q.explanation}</p>
@@ -32,7 +32,7 @@ export function Quiz({ pack, back }: { pack: Pack; back: () => void }) {
           setChoice(undefined); setIndex(index + 1); document.querySelector('main')?.focus();
         }}>{index + 1 === total ? 'See score' : 'Next question'}</button>
       </>}
-    </div> : <div className="result"><Mascot reaction="complete" /><h1 role="status">{score} of {total} correct</h1></div>}
+    </div> : <div className="result"><Mascot reaction={score ? "complete" : "retry"} /><h1 role="status">{score} of {total} correct</h1></div>}
     <button onClick={back}>Back to lesson</button>
   </section>;
 }

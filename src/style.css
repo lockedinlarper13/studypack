@@ -218,20 +218,108 @@ article section { clear: both }
   .name svg, nav svg, .hero button svg { flex-shrink: 0 }
   main { padding-bottom: calc(40px + env(safe-area-inset-bottom)) }
 }
-@media (prefers-reduced-motion: no-preference) {
-  .welcome { animation: jump .75s ease-out }
-  .study { animation: nod .55s ease-in-out }
-  .correct { animation: jump .55s ease-out }
-  .retry { animation: nod .8s ease-in-out }
-  .complete { animation: jump .6s ease-out 2 }
-}
-@keyframes jump {
-  15% { transform: scale(1.04,.93) }
-  45% { transform: translateY(-8%) rotate(-5deg) }
-  75% { transform: scale(1.03,.96) }
-}
-@keyframes nod {
-  40% { transform: rotate(6deg) scaleY(.93) }
-  75% { transform: rotate(-3deg) }
-}
 main[tabindex="-1"]:focus { outline: none }
+
+.feedback {
+  display: flow-root;
+  border: 1px solid currentColor;
+  border-inline-start-width: 5px;
+}
+.feedback .tiger { float: right; width: min(40%, 132px); margin-left: 10px }
+.feedback p { margin: 6px 0 0 }
+.bad.feedback { background: #ffe4e6; color: #991b26 }
+.ok.feedback { background: #dcfce7; color: #11613b }
+.tiger:not(.study) { position: relative; aspect-ratio: 1; isolation: isolate }
+.actor, .pose {
+  position: absolute;
+  inset: 0;
+  transform-origin: 50% 92%;
+}
+.pose { background: url('./screens/reactions.webp') no-repeat; background-size: 300% 200% }
+.greeting, .paw { background-position: 100% 100% }
+.greeting { clip-path: polygon(0 0,100% 0,100% 58%,71% 58%,64% 65%,58% 59%,65% 51%,63% 44%,68% 38%,83% 38%,100% 38%,100% 100%,0 100%) }
+.paw { clip-path: polygon(58% 59%,65% 51%,63% 44%,68% 38%,83% 38%,83% 58%,71% 58%,64% 65%); transform-origin: 61% 63% }
+.surprised { background-position: 0 100%; opacity: 0 }
+.sad { background-position: 50% 100% }
+.crouch { background-position: 0 0; opacity: 0 }
+.leap { background-position: 50% 0; transform: translateY(8%) }
+.landing { background-position: 100% 0; opacity: 0 }
+.ground {
+  position: absolute;
+  z-index: -1;
+  inset: 89% 18% 4%;
+  background: #220c4930;
+  border-radius: 50%;
+}
+.study .arm { transform: rotate(132deg) scale(.68) }
+.study .blink { opacity: 0 }
+@media (prefers-reduced-motion: no-preference) {
+  .welcome .paw { animation: hello 1.65s ease-in-out }
+  .welcome .actor { animation: greet 1.65s ease-in-out }
+  .study .arm { animation: tap-page .9s ease-in-out }
+  .study .blink { animation: blink 4.8s infinite }
+  .retry .surprised { animation: look-up 1.25s both }
+  .retry .sad { animation: look-down 1.25s both }
+  .correct, .complete { --duration: 1.45s }
+  .complete { --duration: 1.85s }
+  :is(.correct,.complete) .actor { animation: spring var(--duration) both }
+  :is(.correct,.complete) .ground { animation: shadow var(--duration) both }
+  .crouch { animation: prepare var(--duration) both }
+  .leap { animation: punch var(--duration) both }
+  .landing { animation: land var(--duration) both }
+}
+@keyframes hello {
+  0%, 100% { transform: rotate(0) }
+  20%, 50%, 80% { transform: rotate(-9deg) }
+  35%, 65% { transform: rotate(10deg) }
+}
+@keyframes greet {
+  20%, 80% { transform: rotate(-3deg) }
+  50% { transform: rotate(3deg) }
+}
+@keyframes look-up {
+  0% { opacity: 1; transform: scaleY(.94) }
+  24%, 45% { opacity: 1; transform: scaleY(1.03) }
+  49%, 100% { opacity: 0; transform: scaleY(.96) }
+}
+@keyframes look-down {
+  0%, 45% { opacity: 0; transform: scaleY(1.06) }
+  49% { opacity: 1; transform: scaleY(1) }
+  72% { transform: scaleY(.92) }
+  100% { opacity: 1; transform: scaleY(.97) }
+}
+@keyframes spring {
+  0% { transform: scale(.86); animation-timing-function: ease-in }
+  16% { transform: scale(.94,.7); animation-timing-function: ease-out }
+  28% { transform: translateY(-6%) scale(.73,.84); animation-timing-function: ease-out }
+  49% { transform: translateY(-20%) scale(.78) rotate(-5deg); animation-timing-function: ease-in }
+  69% { transform: scale(.8,.86) }
+  76% { transform: scale(.97,.72) }
+  87% { transform: scale(.86,.94) }
+  100% { transform: scale(.9) }
+}
+@keyframes prepare {
+  0%, 22% { opacity: 1 }
+  24%, 100% { opacity: 0 }
+}
+@keyframes punch {
+  0%, 22% { opacity: 0; transform: translateY(8%) }
+  24%, 67% { opacity: 1; transform: translateY(8%) }
+  69%, 100% { opacity: 0; transform: translateY(8%) }
+}
+@keyframes land {
+  0%, 67% { opacity: 0 }
+  69%, 100% { opacity: 1 }
+}
+@keyframes shadow {
+  0%, 17%, 72%, 100% { transform: scaleX(1); opacity: 1 }
+  49% { transform: scaleX(.52); opacity: .35 }
+}
+@keyframes tap-page {
+  20%, 60% { transform: rotate(94deg) scale(.71) }
+  40%, 80% { transform: rotate(132deg) scale(.69) }
+}
+@keyframes blink {
+  0%, 14%, 18%, 100% { opacity: 0 }
+  15%, 17% { opacity: 1 }
+}
