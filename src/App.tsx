@@ -95,8 +95,10 @@ export function App() {
       {screen === 'home' && <section className="home">
         <div className="hero">
           <Mascot reaction="welcome" />
-          <span className="tag">Offline study</span>
-          <h1>My packs</h1>
+          <div className="hero-copy">
+            <h1>My packs</h1>
+            <p>Study offline. Share with friends.</p>
+          </div>
           <button className="main" onClick={() => setScreen('receive')}><Icon name="receive" />Receive a pack</button>
         </div>
         <nav aria-label="Explore">
