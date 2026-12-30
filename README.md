@@ -19,6 +19,9 @@ Cameras and offline mode need an https address.
 4. Wait for the green tick in the Actions tab. The address is on the Pages screen.
 
 ## Two-phone test
+Only one phone so far? Do the [laptop and iPhone test](docs/laptop-iphone-test.md) first. The steps below open
+a file, so they work on the website both before and after the new screens (the ones headed "My packs") go live.
+
 Get ready once, with internet:
 1. Open the address on both phones. On iPhone, add it to the Home Screen and open it from there.
 2. Make the 10 KB test file on a computer: `node tests/e2e/test-file.mjs ~/Desktop`. Send it to phone A.

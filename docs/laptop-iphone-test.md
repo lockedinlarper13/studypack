@@ -3,6 +3,11 @@
 A first real-camera check, for when there is only one phone. It is not the two-phone test, so never copy
 these results into `transfer-tests.csv`. The two-phone test is in the [README](../README.md).
 
+**Which version:** these steps are for the website with an "Add the 10 KB test file" button on its first page,
+as it was on December 30, 2026. The new screens, headed "My packs", do not have that button. On those, make the
+file on the laptop with `node tests/e2e/test-file.mjs ~/Desktop`, then use Receive a pack > Choose File
+wherever a step says to press that button. To start with the iPhone, send it the file with AirDrop.
+
 ## Get ready, with internet
 
 1. iPhone: open https://lockedinlarper13.github.io/studypack/ in Safari.
