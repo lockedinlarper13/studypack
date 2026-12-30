@@ -6,6 +6,21 @@ import { Send } from './screens/Send';
 import { Lesson } from './screens/Lesson';
 import { Library, MeterPreview } from './screens/Previews';
 
+import { Mascot } from './screens/Mascot';
+
+function Icon({ name }: { name: 'library' | 'meter' | 'receive' | 'book' }) {
+  const paths = {
+    library: 'M4 4v16M9 4v16M14 5l5 15M20 4v16',
+    meter: 'M4 20v-6M12 20V4M20 20V9',
+    receive: 'M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4',
+    book: 'M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14',
+  };
+  return <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none"
+    stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
+    <path d={paths[name]} />
+  </svg>;
+}
+
 type Screen = 'home' | 'receive' | 'library' | 'meter' | { view: 'lesson' | 'send'; pack: PackSummary };
 
 const standalone = matchMedia('(display-mode: standalone)').matches || (navigator as { standalone?: boolean }).standalone === true;
@@ -41,25 +56,26 @@ export function App() {
 
   return <>
     <header>
-      {screen === 'home' ? <span className="name">Study Pack</span> : <button className="back" onClick={() => setScreen('home')}>← Packs</button>}
+      {screen === 'home' ? <span className="name"><Icon name="book" />Study Pack</span> : <button className="back" onClick={() => setScreen('home')}>← Packs</button>}
       <span className={offlineReady ? 'state ready' : 'state'} role="status">{offlineReady ? 'Works offline' : 'Saving for offline…'}</span>
     </header>
     <main tabIndex={-1}>
       {update && <div className="ok"><p>A new version is ready.</p><button onClick={update}>Update now</button></div>}
-      {screen === 'home' && <section>
+      {screen === 'home' && <section className="home">
         <div className="hero">
+          <Mascot reaction="welcome" />
           <span className="tag">Offline study</span>
           <h1>My packs</h1>
-          <button className="main" onClick={() => setScreen('receive')}>Receive a pack</button>
+          <button className="main" onClick={() => setScreen('receive')}><Icon name="receive" />Receive a pack</button>
         </div>
         <nav aria-label="Explore">
-          <button onClick={() => setScreen('library')}>Pack library</button>
-          <button onClick={() => setScreen('meter')}>Data meter</button>
+          <button onClick={() => setScreen('library')}><Icon name="library" />Pack library</button>
+          <button onClick={() => setScreen('meter')}><Icon name="meter" />Data meter</button>
         </nav>
         {iPhone && !standalone && <p className="warn"><strong>On iPhone, install first.</strong> Tap Share, then Add to Home Screen, and open it once from there. Packs saved in Safari don’t carry over.</p>}
         {!safe && !(iPhone && !standalone) && <p className="warn">This browser may clear packs when space runs low. {standalone ? 'Keep a file copy.' : 'Try adding Study Pack to your Home Screen.'}</p>}
         <h2>On this device</h2>
-        {loading ? <p role="status">Checking saved packs…</p> : !packs.length && !error && <p className="empty">No packs yet. Scan a friend’s code or open a pack file with “Receive a pack”.</p>}
+        {loading ? <p role="status">Checking saved packs…</p> : !packs.length && !error && <div className="empty"><Icon name="book" /><strong>No packs yet</strong><p>Scan a QR code or open a file with “Receive a pack”.</p></div>}
         <ul>{packs.map(p => <li key={p.id}>
           <button className="open" onClick={() => setScreen({view:'lesson', pack:p})}>
             <strong lang={p.language} dir="auto">{p.title}</strong>
@@ -74,7 +90,7 @@ export function App() {
           }}>Delete</button>
         </li>)}</ul>
         {import.meta.env.DEV && !packs.some(p => p.id === 'sample-sums') &&
-          <button onClick={() => void addSamplePack().then(load, fail)}>Add the sample pack</button>}
+          <button className="sample" onClick={() => void addSamplePack().then(load, fail)}>Add the sample pack</button>}
         {error && <p role="alert" className="bad">{error}</p>}
       </section>}
       {screen === 'receive' && <Receive onHome={() => setScreen('home')} />}
