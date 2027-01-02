@@ -1,59 +1,103 @@
-# Study Pack (working name)
+# Study Pack
 
-Pass study packs from phone to phone with no internet, using moving QR codes.
-Built for Cosmo Hacks 2026.
+Study Pack is made to pass lessons from phone to phone with no internet. We have tested it with a simulated camera,
+and not yet on two real phones.
 
-**Status:** early test build. It has a 10 KB test file, not lessons or quizzes yet.
-It has passed a simulated-camera test, but has not been tested on real phones.
+**Try it: https://lockedinlarper13.github.io/studypack/** There is no sign-in.
 
-## Publish it (needed for phone testing)
-Cameras and offline mode need an https address.
-1. Create an empty **public** GitHub repository.
-2. In Settings > Pages, set Source to **GitHub Actions**.
-3. In this folder:
-   ```
-   git add -A && git commit -m "Offline app and QR transfer test"
-   git remote add origin https://github.com/YOU/REPO.git
-   git push -u origin main
-   ```
-4. Wait for the green tick in the Actions tab. The address is on the Pages screen.
+Made for Cosmo Hacks 2026 by two students, for students whose school or home has little or no internet.
 
-## Two-phone test
-Only one phone so far? Do the [laptop and iPhone test](docs/laptop-iphone-test.md) first. The steps below open
-a file, so they work on the website both before and after the new screens (the ones headed "My packs") go live.
+## What it does
 
-Get ready once, with internet:
-1. Open the address on both phones. On iPhone, add it to the Home Screen and open it from there.
-2. Make the 10 KB test file on a computer: `node tests/e2e/test-file.mjs ~/Desktop`. Send it to phone A.
-3. Phone A: Receive a pack > Choose File, and pick `transfer-test-10kb.studypack`.
-4. Both phones: wait for "Works offline". Turn on airplane mode, and turn off Wi-Fi and Bluetooth.
-5. Close the app and open it again on both. It should still load.
+- **Study with no internet** after the first visit. Each lesson is 2 to 12 KB.
+- **A quiz that explains every answer.** Questions you miss come back in the same quiz, and again the
+  next day. If you get them right, they come back 3 days later, then a week after that.
+- **Two more ways to practice.** Answer from memory before you see any choices, or play a short game with the questions.
+- **Choose your language** when the app first opens: English, Spanish, Italian or Hindi. You can change it later from
+  the home screen.
+- **Find my class** lists our lessons under the curriculum and class they fit.
+- **Make a pack** from your own notes, and pass it on like any other.
+- **Pass a lesson on** with a moving QR code, or as a file.
+- **Favorites and nicknames** put your packs in your own order. They stay on your phone, and are never sent with a pack.
+- **A data meter** shows how much you downloaded, and how much you received from friends instead.
 
-Do this 10 times with phone A sending:
-1. Phone A: Pass on > Start showing the code.
-2. Phone B: Receive a pack > Open the camera. Hold it so the whole code is in the frame.
-3. It worked if phone B says "Checked and saved" within 60 seconds. If not, press Stop: that try failed.
-4. Write the result in `docs/transfer-tests.csv`, failures too. Phone B shows the row to copy when it works.
-5. Delete the pack from phone B before the next try.
+AI wrote our lessons, and each one lists its sources. No teacher has checked them, and the app says so on the lesson.
 
-Pass mark: 9 of 10. If it does worse, do 10 more on the Slow speed and note that. If there is time, swap
-which phone sends and do 10 more.
+## Run it
 
-## Work on it
-`npm install`, then `npm run dev`. `npm test` runs the fast tests.
-`npm run test:browser` runs the storage, engine and library tests and the simulated phone test (needs
-ffmpeg and `npx playwright install chromium`).
+You need [Node.js](https://nodejs.org). We have run it with the newest version 22, and with version 26.
 
-Two people work on this with different AI tools. `AGENTS.md` has the shared rules and says who owns
-what. Building screens? Start with `docs/for-the-front-end.md`.
+```
+npm ci
+npm run dev
+```
 
-## How a transfer works
-The pack is compressed and cut into pieces. Each piece becomes a QR code in a shuffled loop.
-The receiver collects pieces in any order, checks the SHA-256 fingerprint, validates the pack, then saves it.
-- `src/share/transfer.ts`: cutting and rebuilding
-- `src/share/decoder.worker.ts`: reading codes
-- `src/packs/pack.ts`: pack format and safety checks
+- `npm test` runs the fast tests.
+- `npm run test:browser` runs the app in a real browser, with a simulated camera. It needs ffmpeg and
+  `npx playwright install chromium`. To use your own Chrome instead, set `CHROME_PATH` to it.
+- `npm run build` makes the website in `dist/`.
 
-## Credits
-Sending files by moving QR code is an existing idea; see TXQR and Decimen.
-Built with React, Vite, vite-plugin-pwa, Dexie, Zod, fflate, qrcode and jsQR.
+A camera needs an https address, so test on phones with the live website.
+
+## Where things are
+
+| Folder | What is in it |
+|---|---|
+| `src/screens/` | What students see |
+| `src/engine.ts` | The one file the screens use to reach everything else |
+| `src/text/` | The app's words, in each language |
+| `src/share/` | Cutting a lesson into QR codes, reading them, and putting it back together |
+| `src/packs/` | The lesson format, its safety checks, the library and the pack maker |
+| `src/quiz/` | Marking, and when a missed question comes back |
+| `src/storage/` | Saving lessons and progress on the phone |
+| `content/` | The lessons, with their sources |
+| `scripts/` | Turning `content/` into the files students download |
+| `tests/` | Fast tests, and browser tests in `tests/e2e/` |
+| `docs/` | The design, the team's decisions, and the tests for real phones |
+
+Two people build this with different AI tools. `AGENTS.md` says who owns what.
+
+## How a lesson crosses
+
+```mermaid
+flowchart LR
+  subgraph one [Phone that sends]
+    A[Shrink the lesson] --> B[Cut it into pieces]
+    B --> C[Show each piece as a QR code, in a loop]
+  end
+  C -- screen to camera --> D
+  subgraph two [Phone that receives]
+    D[Collect the pieces, in any order] --> E{Is it exactly what was sent?}
+    E -- yes --> F{Is it a safe, complete lesson?}
+    F -- yes --> G[Save it]
+    E -- no --> H[Say so, and save nothing]
+    F -- no --> H
+  end
+```
+
+- The loop plays in a new order each time, so a piece the camera missed comes round again.
+- Every ninth code is a header. It carries the size of the file and its SHA-256 fingerprint. The phone compares
+  them at the end.
+- If the sending phone changes speed, the other one notices the new codes and starts again by itself. If the sender
+  leaves and comes back, it carries on from where it was.
+- The fingerprint finds damage. It does not prove who made a lesson.
+- A lesson from another phone is never trusted. The app limits its size before and after unpacking, checks every
+  field, and shows it only as plain text.
+
+## What does not work yet
+
+- No transfer has been tested between two real phones. The plan is in [docs/two-phone-test.md](docs/two-phone-test.md).
+- We have tested in Chrome on a Mac. We have not tested Safari, an iPhone, an Android phone or a real screen reader.
+- The other phone needs the internet once, to open Study Pack for the first time.
+- No teacher has checked our lessons or their questions.
+- AI wrote the translations, and no native speaker has checked them. Most lessons are in Hindi too, but only a few are in
+  Spanish or Italian.
+- **Find my class** covers a short list of curricula. Our lessons are about single topics, so none of them covers a whole
+  course, and no exam board or ministry has approved them.
+- A pack that you make can be passed on by QR code or as a file. You cannot add it to the library yet.
+
+## What we did not make
+
+- Sending files by moving QR code is not our idea. [TXQR](https://github.com/divan/txqr) and Decimen did it before us.
+- [Kolibri](https://learningequality.org/kolibri/) shares lessons over a local network, with no internet.
+- We use React, Vite, vite-plugin-pwa, Dexie, Zod, fflate, qrcode and jsQR.

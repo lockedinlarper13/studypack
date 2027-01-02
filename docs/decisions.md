@@ -51,6 +51,15 @@ How we are building it (ours to change):
   download. This replaces "no live AI" in `CLAUDE.md` for a model that runs on the phone and sends nothing away.
 - Every mode must work without the model, because many students cannot spare the data.
 
+## Languages (decided later on December 30)
+
+- Students choose a language when they first open the app, and can change it in settings.
+- The app and our packs are then in that language. Packs are translated ahead of time and shipped as files. Nothing is translated on the phone, so it works offline.
+- If a pack has no version in that language, the app offers the English one and says so.
+- Spanish, Italian and Hindi come first, then French, Arabic, Swahili and Portuguese.
+- AI writes the translations. No native speaker has checked them, and we say so.
+- A pack a student made stays in the language it was written in.
+
 ## Later
 - **A tutor you can chat with.** Bigger than checking an answer, and a much bigger download. Look at it once
   everything above works.

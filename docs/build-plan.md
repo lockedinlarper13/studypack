@@ -20,7 +20,8 @@
   `src/style.css`.
 - Every error a screen can receive is a plain sentence a student can read.
 - Write each test first and watch it fail.
-- Only a person sets `"reviewed": true`.
+- Only a person sets `"reviewed": true`. The release publishes unreviewed questions too, and the pack says so
+  (see [decisions.md](decisions.md), December 30).
 - Do not commit or push unless asked.
 
 ## Review focus
@@ -40,14 +41,14 @@ Things the design does not spell out that are likely to bite someone. Each has a
 **Files:** change `src/packs/pack.ts`, `src/packs/testPack.ts`. Create `content/sample-sums.json`,
 `tests/pack.test.ts`.
 
-**Produces:** `PackSchema`, `Pack`, `encodePack`, `decodePack` (same names, new shape) and
-`forRelease(p: Pack): Pack`, which leaves out questions not marked reviewed.
+**Produces:** `PackSchema`, `Pack`, `encodePack`, `decodePack` (same names, new shape) and, since December 30,
+`packLabel(p: Pack): string | null`, the words that say who wrote a pack.
 
 - [x] Tests: reads format 2 and refuses format 1; refuses a lesson that is one string, has 0 or 41
       sections, or has a body over 20,000 characters; accepts `en`, `pt-BR`, `zh-Hans`, `ar` and
       refuses `English` and an empty language; refuses edition 0 and 1.5; needs a level; Arabic,
-      Chinese and Spanish come back unchanged; `forRelease` drops only unreviewed questions; every
-      sample question is unreviewed.
+      Chinese and Spanish come back unchanged; every sample question is unreviewed; the AI label stays
+      until every question is reviewed, and a pack with no questions keeps it.
 - [x] Watch them fail, write the code, run `npm test`.
 
 ### Task 2: `src/engine.ts`, the upgrade, and the teammate's guide
@@ -62,7 +63,7 @@ have their final types and reject with "... is not built yet." until tasks 3 to 
       empties packs saved in format 1.
 - [x] Tests in a real browser: the upgrade; summaries newest first; `sameIdAsAnother` turns on for
       both and off after one is deleted; a pack file has a clean name and reopens; a missing pack and
-      blocked storage give plain messages; the release version leaves out unreviewed questions.
+      blocked storage give plain messages; the release version keeps unreviewed questions.
 
 ### Task 3: Pack library
 
@@ -71,10 +72,11 @@ have their final types and reject with "... is not built yet." until tasks 3 to 
 
 **Produces:** `getLibrary(): Promise<LibraryEntry[]>`, `downloadPack(e: LibraryEntry): Promise<StoredPack>`.
 
-- [x] `buildPacks(files, { release }): { packs, index, skipped }`, a plain function the script calls. Tests: over
-      50 KB fails and names the file; a repeated id fails; release drops unreviewed questions and skips
-      a pack with none left; each pack it writes opens with `decodePack`; `size` and `sha256` match.
-- [x] `npm run dev` builds packs with unreviewed questions. `npm run build` builds the release ones.
+- [x] `buildPacks(files, { release }): { packs, index, skipped, held }`, a plain function the script calls. Tests: over
+      50 KB fails and names the file; a repeated id fails; the release keeps unreviewed questions
+      and leaves out sample and held packs; a question with no explanation fails; each pack it writes opens
+      with `decodePack`; `size` and `sha256` match.
+- [x] `npm run dev` builds every pack. `npm run build` leaves out `sample-` files and packs on the `HELD` list.
 - [x] Browser tests: the list shows offline; downloading offline says "You need internet to download
       this pack."; a changed file says "This pack has changed. Update the app, then try again."; a
       reply over the cap stops early.
@@ -113,8 +115,8 @@ and position, and `meter`), `src/engine.ts`, `tests/e2e/engine.mjs`, `tests/e2e/
 
 - [x] Browser tests: a miss survives closing the app; `due` counts it a day later; a double tap counts
       once; deleting a pack deletes its progress and nobody else's; packs from version 2 survive.
-- [x] Meter tests: each way of arriving adds to its own total; the same pack twice by the same way adds
-      once; a pack saved without saying how adds nothing.
+- [x] Meter tests: each way of arriving adds to its own total; every download adds, and a pack from
+      another phone adds once, only if it is new here; a pack saved without saying how adds nothing.
 
 ### Task 7: Whole journey, offline
 
@@ -123,4 +125,6 @@ before publishing.
 
 - [x] One test, built app, network off after the first visit: open a downloaded pack, miss a question,
       get it right, close, reopen, move the clock on a day, see it due.
-- [x] Full-storage test: saving fails with a clear message and the packs already there still open.
+- [x] Full-storage test: saving fails with a clear message and the packs already there still open. On a phone with
+      no space at all, the browser cannot open them either. The app says that the phone is full, and they open again once
+      there is space, without closing the app.

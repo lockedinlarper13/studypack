@@ -3,3 +3,8 @@ dist
 public/packs
 .tmp
 .DS_Store
+.env
+.env.*
+supabase/functions
+supabase/.temp
+content/students/*.part
