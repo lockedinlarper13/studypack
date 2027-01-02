@@ -1,6 +1,7 @@
 // Active recall and the game, used the way a student does: by hand, by keyboard, at 320 pixels and with no internet.
 import { chromium } from 'playwright';
 import { build, preview } from 'vite';
+import { letters } from './letters.mjs';
 import { playApp } from './play-app.mjs';
 import { secondTap } from './taps.mjs';
 
@@ -327,8 +328,9 @@ const right = (p) => QUESTIONS.find((x) => x.prompt === p);
     for (const locale of ['en-GB', 'es-MX', 'it-IT', 'hi-IN']) for (const [width, height] of [[320, 568], [360, 640]]) {
       const page = await start({ locale, viewport: { width, height } });
       await go(page, 'game');
-      const end = await page.locator('.result .main').evaluate((el) => Math.round(el.getBoundingClientRect().bottom));
-      check(end <= height, `${width} x ${height}, ${locale}: the whole button that starts the game is in sight (it ends at ${end})`);
+      const ends = []; for (const font of ['', 'wide', 'Arial']) { await letters(page, font); ends.push(await page.locator('.result .main').evaluate((el) => Math.round(el.getBoundingClientRect().bottom))); }
+      const bar = 64; // the app has a bar at the top, and this page has not. In wide letters there is no room for both
+      check(Math.max(ends[0], ends[1], ends[2] + bar) <= height, `${width} x ${height}, ${locale}: the whole button that starts the game is in sight (it ends at ${ends[0]}, in wide letters at ${ends[1]}, and in Arial under the bar at ${ends[2] + bar})`);
       await page.context().close();
     }
     for (const [width, height] of [[320, 568], [360, 640], [360, 740], [1366, 657]]) {

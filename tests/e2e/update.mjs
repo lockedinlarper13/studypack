@@ -8,6 +8,7 @@ import { en } from '../../src/text/en.ts';
 import es from '../../src/text/es.ts';
 import hi from '../../src/text/hi.ts';
 import it from '../../src/text/it.ts';
+import { letters } from './letters.mjs';
 import { noTestPack } from './no-test-pack.mjs';
 import { press } from './taps.mjs';
 import { textSize } from './text-size.mjs';
@@ -131,24 +132,28 @@ try {
   for (const { page, w, name } of homes) {
     await page.waitForFunction(() => window.presses !== undefined, null, { timeout: 3000 }).catch(() => {}); // it waits for a finger first
     const cdp = await page.context().newCDPSession(page); await cdp.send('Emulation.setSafeAreaInsetsOverride', { insets: { bottom: 34, bottomMax: 34 } });
-    await page.evaluate(() => { document.querySelector('main').focus(); scrollTo(0, 0); });
-    const names = [], behind = [];
-    for (let i = 0; i < 80; i++) {
-      await page.keyboard.press('Tab');
-      const [label, hidden, last] = await page.evaluate(() => {
-        const e = document.activeElement, box = document.querySelector('.news'), r = e.getBoundingClientRect(), n = box.getBoundingClientRect(), own = box.contains(e);
-        const tall = r.height > n.top && r.top > -1 && r.top < 44; // with large text, one button can be taller than the room. Then its beginning is what they see
-        return [(e.getAttribute('aria-label') ?? e.innerText).split('\n')[0], own ? r.bottom > innerHeight - 34 || r.left < 0 || r.right > innerWidth || Math.min(r.width, r.height) < 44 : !tall && r.bottom > n.top + 1 && r.top < n.bottom, own && e === box.querySelector('button:last-of-type')];
+    for (const font of ['', 'wide']) { // in wide letters the notice is taller
+      await letters(page, font); const where = `${name}${font && ', wide letters'}`;
+      await page.evaluate(() => { document.querySelector('main').focus(); scrollTo(0, 0); });
+      const names = [], behind = [];
+      for (let i = 0; i < 80; i++) {
+        await page.keyboard.press('Tab');
+        const [label, hidden, last] = await page.evaluate(() => {
+          const e = document.activeElement, box = document.querySelector('.news'), r = e.getBoundingClientRect(), n = box.getBoundingClientRect(), own = box.contains(e);
+          const tall = r.height > n.top && r.top > -1 && r.top < 44; // with large text, one button can be taller than the room. Then its beginning is what they see
+          return [(e.getAttribute('aria-label') ?? e.innerText).split('\n')[0], own ? r.bottom > innerHeight - 34 || r.left < 0 || r.right > innerWidth || Math.min(r.width, r.height) < 44 : !tall && r.bottom > n.top + 1 && r.top < n.bottom, own && e === box.querySelector('button:last-of-type')];
+        });
+        names.push(label); if (hidden) behind.push(label); if (last) break;
+      }
+      const both = names.slice(-2).join() === [w['app.update'], w['home.hideWarning']].join();
+      check(both && names.length > 10 && !behind.length, `${where}: the Tab key goes to all ${names.length} buttons, the notice last, and none is behind it or the iPhone's bar: ${JSON.stringify(both ? behind : names.slice(-3))}`);
+      const end = await page.evaluate(() => {
+        scrollTo(0, 1e6); const box = document.querySelector('.news'), n = box.getBoundingClientRect(), words = [...document.querySelectorAll('main button, main p, main li')].map((e) => e.getBoundingClientRect().bottom);
+        return { gap: Math.round(n.top - Math.max(...words)), below: Math.round(innerHeight - n.bottom), wide: document.documentElement.scrollWidth - innerWidth, cut: [...box.querySelectorAll('p, button')].filter((e) => e.scrollWidth > e.clientWidth + 1).length };
       });
-      names.push(label); if (hidden) behind.push(label); if (last) break;
+      check(end.gap >= 0 && end.below >= 34 && !end.wide && !end.cut, `${where}: at the end of the page, the last pack is above the notice, and the notice is above the iPhone's bar: ${JSON.stringify(end)}`);
     }
-    const both = names.slice(-2).join() === [w['app.update'], w['home.hideWarning']].join();
-    check(both && names.length > 10 && !behind.length, `${name}: the Tab key goes to all ${names.length} buttons, the notice last, and none is behind it or the iPhone's bar: ${JSON.stringify(both ? behind : names.slice(-3))}`);
-    const end = await page.evaluate(() => {
-      scrollTo(0, 1e6); const box = document.querySelector('.news'), n = box.getBoundingClientRect(), words = [...document.querySelectorAll('main button, main p, main li')].map((e) => e.getBoundingClientRect().bottom);
-      return { gap: Math.round(n.top - Math.max(...words)), below: Math.round(innerHeight - n.bottom), wide: document.documentElement.scrollWidth - innerWidth, cut: [...box.querySelectorAll('p, button')].filter((e) => e.scrollWidth > e.clientWidth + 1).length };
-    });
-    check(end.gap >= 0 && end.below >= 34 && !end.wide && !end.cut, `${name}: at the end of the page, the last pack is above the notice, and the notice is above the iPhone's bar: ${JSON.stringify(end)}`);
+    await letters(page, '');
     const wait = await page.evaluate(() => window.presses); check(wait >= 300 && wait < 1500, `${name}: a finger that is already on its way does not press it: ${Math.round(wait)} ms`);
   }
 

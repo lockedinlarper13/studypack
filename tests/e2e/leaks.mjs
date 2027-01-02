@@ -4,10 +4,12 @@
 // First it goes straight to five places that are many steps away, and fails if it cannot get there (STRAIGHT, below).
 // Then it presses every button it can find, until it has seen enough screens (MOST, below). That part needs no changes when
 // a screen does. At the same time messages.mjs shows what the walk does not meet: errors, waiting, and the camera.
-// Every screen has to fit in 320 px, at the usual text size and at twice that. And every phrase in src/text has to be on
-// some screen, or on a short list with the reason. It cannot measure the browser's own question boxes (confirm).
+// Every screen has to fit in 320 px, at the usual text size and at twice that, in this computer's letters and in wide ones.
+// And every phrase in src/text has to be on some screen, or on a short list with the reason. It cannot measure the
+// browser's own question boxes (confirm).
 import { chromium } from 'playwright';
 import { calm, inspect, madeUpSite, marksIn, PHRASES, press, WAITING, zip } from './made-up.mjs';
+import { letters } from './letters.mjs';
 import { messages, NEVER } from './messages.mjs';
 import { textSize } from './text-size.mjs';
 
@@ -24,7 +26,7 @@ const browser = await chromium.launch(exe);
 // First, make sure it finds what it should, and nothing else.
 {
   const page = await browser.newPage({ viewport: { width: 320, height: 640 } });
-  const on = async (lang, dir, body) => { await page.setContent(`<!doctype html><html lang="${lang}" dir="${dir}"><head><title>Study Pack</title></head><body>${body}</body></html>`); return (await inspect(page)).found; };
+  const on = async (lang, dir, body) => { await page.setContent(`<!doctype html><html lang="${lang}" dir="${dir}"><head><title>Study Pack</title></head><body>${body}</body></html>`); return (await inspect(page, undefined, [], [''])).found; };
   const clean = await on('ar', 'rtl', '<h1>ابت ٣</h1><p lang="ka">ზებრა</p><p>ابت: \u2068http://localhost:5190/\u2069</p><button aria-label="ابت ზებრა">ابت</button><button lang="es">Español</button><p hidden>Hidden</p>');
   check(!clean.length, `the check is happy with a clean page: ${JSON.stringify(clean)}`);
   const named = await on('es', 'ltr', '<button lang="es">Español</button><p>ñõţ îñ georgiano.</p><p>ñõţ in georgiano</p><button>Italiano</button>');
@@ -33,16 +35,19 @@ const browser = await chromium.launch(exe);
   const leaked = dirty.filter((f) => !f.includes(' the text size')); // the browser's own file button gets very wide
   check(leaked.length === 11, `and finds each kind of leak: ${JSON.stringify(leaked)}`);
   // One of each thing that does not fit, at the usual size and then only at twice the text size.
-  const why = async (body) => [...new Set((await on('es', 'ltr', `<style>button, input, select { font: inherit }</style>${body}`)).map((f) => f.split(': ')[0].replace(/ "[^"]*"| into \d+ lines/, '')))].sort().join(', '), w = 'ñõţ', long = w.repeat(9);
+  const why = async (body) => [...new Set((await on('es', 'ltr', `<style>button, input, select { font: inherit }</style>${body}`)).map((f) => f.split(': ')[0].replace(/ "[^"]*"| into \d+ lines/, '')))].sort().join(', '), w = 'ñõţ';
+  // The sizes below count in the letters of this computer: how wide `w` is, and how high a line is. So they are right in any font.
+  await on('es', 'ltr', `<span>${w}</span>`);
+  const [wide, high] = await page.evaluate(() => { const { width, height } = document.querySelector('span').getBoundingClientRect(); return [width, height]; });
   const misfits = {
     'too wide for the screen': (n) => `<p style="width:${n * 200}px; min-width:${n * 10}rem">${w}</p>`,
-    'cut off': (n) => `<p style="overflow:hidden; white-space:nowrap; width:${n === 2 ? 60 : 200}px">${w.repeat(5)}</p>`,
-    'sticks out of its box': (n) => `<button style="height:${n === 2 ? 30 : 60}px; width:90px; overflow-wrap:anywhere">${w.repeat(5)}</button>`,
-    'on top of': (n) => `<p style="height:${n === 2 ? 6 : 14}px; margin:0">${w}</p><p style="margin:0">${w}</p>`,
-    'squeezed': (n) => `<p style="width:${n === 2 ? 14 : 34}px; overflow-wrap:anywhere">${w.repeat(3)}</p>`,
-    'a word in pieces': (n) => `<header style="width:${n === 2 ? 40 : 60}px; overflow-wrap:anywhere">${w.repeat(2)}</header>`,
+    'cut off': (n) => `<p style="overflow:hidden; white-space:nowrap; width:${wide * (n === 2 ? 3 : 8)}px">${w.repeat(5)}</p>`,
+    'sticks out of its box': (n) => `<button style="height:${n === 2 ? 20 : 76}px; line-height:1.25">${w}<br>${w}<br>${w}</button>`,
+    'on top of': (n) => `<p style="height:${high * (n === 2 ? 0.25 : 0.7)}px; margin:0">${w}</p><p style="margin:0">${w}</p>`,
+    'squeezed': (n) => `<p style="width:${wide * (n === 2 ? 0.6 : 1.5)}px; overflow-wrap:anywhere">${w.repeat(3)}</p>`,
+    'a word in pieces': (n) => `<header style="width:${wide * (n === 2 ? 1.5 : 3)}px; overflow-wrap:anywhere">${w.repeat(2)}</header>`,
     'covers a third of the screen': (n) => `<div style="position:sticky; top:0; height:${n === 2 ? 300 : 0}px; min-height:9rem">${w}</div>`,
-    'cut off in a box': (n) => `<input style="width:${n === 2 ? 90 : 160}px" placeholder="${long.slice(0, 18)}"><select><option>${w}</option></select>`,
+    'cut off in a box': (n) => `<input style="width:${wide * (n === 2 ? 4 : 6) + (n === 2 ? 0 : 40)}px" placeholder="${w.repeat(6)}"><select><option>${w}</option></select>`,
   };
   for (const [name, body] of Object.entries(misfits)) {
     const [now, later] = [await why(body(2)), await why(body(1))];
@@ -50,6 +55,10 @@ const browser = await chromium.launch(exe);
   }
   const asSet = await why(`<style>@media (max-width: 11em) { p { width: 500px } }</style><p>${w}</p>`);
   check(asSet === 'too wide for the screen at twice the text size', `a style for large text (a media query in em) counts too, as when a student sets it (${asSet})`);
+  // The wide letters must really be wide, or that half of the check finds nothing. In DejaVu Sans, as on GitHub, these are 14.9 and 13.6 times as wide as they are high.
+  await letters(page, 'wide');
+  const widths = await page.evaluate(() => { const pen = document.createElement('canvas').getContext('2d'); pen.font = '700 100px wide'; return ['ĺăñğũăğéĺăñğ šţũďéñţšţũď', 'طضذصفغ ابتثجح سشصضط'].map((words) => Math.round(pen.measureText(words).width) / 100); });
+  check(widths[0] > 14.9 && widths[1] > 13.6, `the wide letters are wider than those on GitHub: ${widths}`);
   await page.close();
 }
 

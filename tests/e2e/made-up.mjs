@@ -5,6 +5,7 @@ import { gzipSync } from 'node:zlib';
 import { build, preview } from 'vite';
 import { buildPacks, writeLibrary } from '../../scripts/build-packs.ts';
 import { en } from '../../src/text/en.ts';
+import { letters } from './letters.mjs';
 import { textSize } from './text-size.mjs';
 
 const FOLDER = 'node_modules/.leaks-test', PUBLIC = `${FOLDER}/public`;
@@ -190,15 +191,20 @@ const look = ({ TYPED, waiting = [], at = '' }) => {
   }
 };
 
-// Looks at a screen at the usual text size, and again with the bigger sizes a student can set.
-export async function inspect(page, TYPED, waiting = []) {
-  const seen = await page.evaluate(look, { TYPED, waiting });
-  for (const [percent, at] of [[150, ' at one and a half times the text size'], [200, ' at twice the text size']]) {
-    await textSize(page, percent);
-    const bigger = await page.evaluate(look, { TYPED, waiting, at });
-    seen.found.push(...bigger.found); seen.waits.push(...bigger.waits);
+// Looks at a screen at the usual text size, and again with the bigger sizes a student can set. Then all of it in wide letters (letters.mjs).
+const SIZES = [[100, ''], [150, ' at one and a half times the text size'], [200, ' at twice the text size']];
+export async function inspect(page, TYPED, waiting = [], fonts = ['', 'wide']) {
+  const seen = { found: [], waits: [], shown: '' };
+  for (const font of fonts) {
+    if (font) await letters(page, font);
+    for (const [percent, at] of SIZES) {
+      if (at) await textSize(page, percent);
+      const { found, waits, shown } = await page.evaluate(look, { TYPED, waiting: at ? waiting : [], at: at + (font && ` in ${font} letters`) });
+      seen.found.push(...found); seen.waits.push(...waits); seen.shown ||= shown;
+    }
+    await textSize(page, 100);
+    if (font) await letters(page, '');
   }
-  await textSize(page, 100);
   return seen;
 }
 

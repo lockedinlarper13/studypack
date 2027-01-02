@@ -141,7 +141,8 @@ const covered = (page) => page.evaluate(() => {
     const range = document.createRange(); range.selectNodeContents(n);
     for (const b of range.getClientRects()) for (const x of [b.left + 2, (b.left + b.right) / 2, b.right - 2]) for (const y of [b.top + b.height * .3, b.top + b.height * .7]) {
       if (b.width < 4 || x < 0 || y < 0 || x >= innerWidth || y >= innerHeight) continue;
-      const top = document.elementFromPoint(x, y); if (!n.parentElement.contains(top) && !top?.contains(n)) found.add(`“${n.data.slice(0, 30)}” under ${top?.closest('[class]')?.className ?? top?.tagName}`);
+      const top = document.elementFromPoint(Math.floor(x), Math.floor(y)); // whole pixels, or the browser rounds the last one up and looks below the screen
+      if (!n.parentElement.contains(top) && !top?.contains(n)) found.add(`“${n.data.slice(0, 30)}” under ${top?.closest('[class]')?.className ?? top?.tagName}`);
     }
   }
   return [...found];

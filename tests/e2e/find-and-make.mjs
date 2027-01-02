@@ -9,6 +9,7 @@ import es from '../../src/text/es.ts';
 import hi from '../../src/text/hi.ts';
 import it from '../../src/text/it.ts';
 import { noTestPack } from './no-test-pack.mjs';
+import { letters } from './letters.mjs';
 import { trouble } from './trouble.mjs';
 
 const exe = process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {}, SITE = 'http://localhost:5207/';
@@ -70,7 +71,7 @@ try {
     await page.addInitScript(slowly); await page.reload(); await page.locator('main li').first().waitFor(); await page.waitForTimeout(500);
     const [moved, notice, buttons] = await page.evaluate(() => [window.moved, !!document.querySelector('.storage-notice'), document.querySelectorAll('.home button').length]);
     // The words beside the name change when the app is ready to work offline, and must not change the height of the top.
-    const tall = await page.evaluate((all) => { const state = document.querySelector('.state'), header = document.querySelector('header'), now = state.textContent; return [now, ...all].map((words) => { state.textContent = words; return header.offsetHeight; }); }, [w['app.saving'], w['app.offline'], w['offline.failed']]);
+    const tall = []; for (const font of ['', 'wide']) { await letters(page, font); tall.push(...await page.evaluate((all) => { const state = document.querySelector('.state'), header = document.querySelector('header'), now = state.textContent; return [now, ...all].map((words) => { state.textContent = words; return header.offsetHeight; }); }, [w['app.saving'], w['app.offline'], w['offline.failed']])); }
     await page.context().close();
     if (notice !== (lessons === 'two lessons') || buttons < 8) return `this proves nothing: notice ${notice}, ${buttons} buttons`;
     return moved.length ? moved.slice(0, 4).join(', ') : new Set(tall).size > 1 ? `the top is ${tall} px tall` : '';
@@ -122,7 +123,7 @@ try {
     await page.context().setOffline(true); await page.reload(); await page.locator('main li').first().waitFor();
     await step(named('the first screen still fits, and the quiz and receiving are still its main buttons'), async () => {
       const main = await page.locator('.hero .actions button').allInnerTexts();
-      const shape = () => page.evaluate(() => { const y = (s) => document.querySelector(s).getBoundingClientRect(); return [y('.home > nav').top - y('.hero').bottom, y('.on-device').height]; }), [gap, line] = await shape();
+      const shape = () => page.evaluate(() => { const y = (s) => document.querySelector(s).getBoundingClientRect(); return [y('.home > nav').top - y('.hero').bottom, y('.on-device').height]; }), [gap] = await shape(); await letters(page, 'Arial'); const [, line] = await shape(); await letters(page, '');
       if (gap < 8) return `only ${gap} px between the purple box and the cards under it`;
       if (locale === 'en-US' && line > 60) return `“On this device” and its button take ${line} px, so they are not on one line`;
       // Once they have chosen a language, that question goes and a language button comes.
