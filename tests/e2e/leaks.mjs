@@ -55,10 +55,10 @@ const browser = await chromium.launch(exe);
   }
   const asSet = await why(`<style>@media (max-width: 11em) { p { width: 500px } }</style><p>${w}</p>`);
   check(asSet === 'too wide for the screen at twice the text size', `a style for large text (a media query in em) counts too, as when a student sets it (${asSet})`);
-  // The wide letters must really be wide, or that half of the check finds nothing. In DejaVu Sans, as on GitHub, these are 14.9 and 13.6 times as wide as they are high.
+  // The wide letters must really be wide, or that half of the check finds nothing. On GitHub, in DejaVu Sans grown by 8%, these are 16.1 and 14.7 times as wide as they are high.
   await letters(page, 'wide');
   const widths = await page.evaluate(() => { const pen = document.createElement('canvas').getContext('2d'); pen.font = '700 100px wide'; return ['ĺăñğũăğéĺăñğ šţũďéñţšţũď', 'طضذصفغ ابتثجح سشصضط'].map((words) => Math.round(pen.measureText(words).width) / 100); });
-  check(widths[0] > 14.9 && widths[1] > 13.6, `the wide letters are wider than those on GitHub: ${widths}`);
+  check(widths[0] >= 16 && widths[1] >= 14.6, `the wide letters are wider than those on GitHub: ${widths}`);
   await page.close();
 }
 
@@ -73,6 +73,7 @@ const STRAIGHT = {
   'the last screen of the game': { is: '.result .total', steps: [OPEN, go('article ~ .pair button >> nth=1'), go('.start .main'), ...reply(0, NOT_SURE), ...reply(1, SURE), ...reply(1, SURE), ...reply(1, SURE)] },
   'a chosen class, with its packs': { is: 'section:has(> .chosen + label option:checked:not([value=""])) li', steps: [go('.home nav button'), go('nav button.wide'), ['pick', 0, 'list-0'], ['pick', 1, 'one']] },
   'an answer from memory, to mark yourself': { is: '.marks button', steps: [OPEN, go('article ~ .pair button'), WRITE, go('.write .main'), go('.marks button >> nth=2'), go('.write .pair button >> nth=1'), ...reply(0), go('.write .pair button >> nth=1'), ...reply(1)] },
+  'the data meter': { is: 'dl:not(.compare) dt', steps: [go('.home nav button:has(path[stroke-width="3.5"])')] },
   'the list of unfinished packs': { is: 'section:not(.home) > ul .delete', steps: [go('.on-device button'), go('main .main'), go('.finish .main'), WRITE, go('.finish .main'), go('main button')] },
 };
 const FAR = 15; // steps from the first screen before the walk goes back to a nearer one

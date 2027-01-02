@@ -4,8 +4,10 @@
 //            Verdana (which has no Arabic) and Tahoma on a Mac or Windows.
 //   'Arial'  ordinary letters, as wide on every computer: Linux has Liberation Sans for it, which was made to be.
 //   ''       its own again.
-const WIDE = [['400', ''], ['600 900', ' Bold']].map(([weight, name]) => [['U+0-5FF, U+1E00-FFFF', 'Verdana'], ['U+600-6FF', 'Tahoma']].map(([range, font]) =>
-  `@font-face { font-family: wide; font-weight: ${weight}; size-adjust: 108%; unicode-range: ${range}; src: local("DejaVu Sans${name}"), local("${font}${name}") }`).join('')).join('');
+// Verdana and Tahoma are a little narrower, so they grow more. If DejaVu Sans is there, its rule comes later and wins.
+const face = (font, range, name, weight, grow) => `@font-face { font-family: wide; font-weight: ${weight}; size-adjust: ${grow}%; unicode-range: ${range}; src: local("${font}${name}") }`;
+const WIDE = [['400', ''], ['600 900', ' Bold']].map(([weight, name]) => face('Verdana', 'U+0-5FF, U+1E00-FFFF', name, weight, 110)
+  + face('Tahoma', 'U+600-6FF', name, weight, 113) + face('DejaVu Sans', 'U+0-FFFF', name, weight, 108)).join('');
 export const letters = (page, font) => page.evaluate(async ([font, faces]) => {
   const sheet = globalThis.letters ??= new CSSStyleSheet(); // kept, because putting it in and taking it out is quick
   document.adoptedStyleSheets = document.adoptedStyleSheets.filter((other) => other !== sheet);
