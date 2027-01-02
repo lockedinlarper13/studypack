@@ -52,9 +52,9 @@ async function openFile(page, file) {
   await page.getByRole('button', { name: 'Receive a pack' }).click();
   await page.getByLabel('Or open a pack file').setInputFiles(file);
 }
-// The packs this test added. A new phone also has the starter pack, which engine.mjs checks.
+// The pack that comes with the app. It was saved first, so it is always last in the list.
 const STARTER = 'Working with percentages';
-const titles = async (page) => (await page.locator('li strong').allInnerTexts()).filter((t) => t !== STARTER);
+const titles = (page) => page.locator('li strong').allInnerTexts();
 const read = (page, id) => page.evaluate(async (id) => (await (await import('/engine.js')).openPack(id)).lesson, id).catch((e) => e.message);
 
 // Plays a round with these choices. 0 is always the right one. Returns what the student sees after each tap.
@@ -100,6 +100,8 @@ try {
   await full.close();
 
   ({ phone, page } = await openApp());
+  await listed(page, STARTER).catch(() => {});
+  check(same(await titles(page), [STARTER]), `a new phone starts with one pack: ${await titles(page)}`);
   await page.evaluate(async (entry) => { await (await import('/engine.js')).downloadPack(entry); }, made.index.find((e) => e.id === 'cells'));
   await openFile(page, received);
   await listed(page, 'Otra');
@@ -111,7 +113,7 @@ try {
   check(true, 'closed, and opened again with the server gone');
   await listed(page, 'Otra');
   let r = await titles(page);
-  check(same(r, ['Otra', 'La célula']), `a downloaded pack and a received pack are both still there: ${r}`);
+  check(same(r, ['Otra', 'La célula', STARTER]), `a downloaded pack, a received pack and the starter pack are all still there: ${r}`);
   r = await read(page, 'cells');
   check(same(r, lesson), `the lesson opens with every letter right, in three alphabets: ${r[0]?.heading ?? r}`);
 
@@ -124,17 +126,20 @@ try {
   await page.getByRole('button', { name: '← Packs' }).click();
   await listed(page, 'Otra');
   r = [await titles(page), same(await read(page, 'cells'), lesson)];
-  check(same(r, [['Otra', 'La célula'], true]), `the packs already there are untouched and still open: ${r[0]}`);
+  check(same(r, [['Otra', 'La célula', STARTER], true]), `the packs already there are untouched and still open: ${r[0]}`);
   await page.getByRole('button', { name: 'Delete Otra' }).click();
   await page.locator('li strong', { hasText: 'Otra' }).waitFor({ state: 'detached', timeout: 5000 }).catch(() => {});
   r = await titles(page);
-  check(same(r, ['La célula']), `a pack can still be deleted to make room: ${r}`);
+  check(same(r, ['La célula', STARTER]), `a pack can still be deleted to make room: ${r}`);
 
   await makeRoom();
   await openFile(page, testFile());
   await listed(page, '10 KB transfer test').catch(() => {});
   r = await titles(page);
-  check(same(r, ['10 KB transfer test', 'La célula']), `saving works again once there is room: ${r}`);
+  check(same(r, ['10 KB transfer test', 'La célula', STARTER]), `saving works again once there is room: ${r}`);
+  // Not earlier: opening the starter pack saves a note, and the full phone above must come before any save.
+  r = await page.evaluate(async () => { const e = await import('/engine.js'); return [(await e.openPack('percentages')).lesson.length > 0, (await e.getPackFile('percentages')).fileName]; }).catch((e) => e.message);
+  check(same(r, [true, 'percentages.studypack']), `the starter pack opens and can be passed on with no internet: ${r}`);
 
   // Study, close the app, and come back a day later. Still no internet.
   r = await play(page, 'all', [1, 0, 0]);

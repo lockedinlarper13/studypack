@@ -7,7 +7,7 @@ import { newRound, play } from '../src/quiz/round';
 const questions: Pack['questions'] = ['A', 'B', 'C'].map((prompt) => (
   { prompt, choices: [`${prompt} wrong`, `${prompt} right`], answer: 1, explanation: `Why ${prompt}`, reviewed: true }));
 const WRONG = 0, RIGHT = 1;
-const start = (positions = [0, 1, 2]) => newRound('sums', questions, positions)!;
+const start = (positions = [0, 1, 2]) => newRound({ packId: 'sums', print: 'x' }, questions, positions)!;
 
 // Plays the choices in order. Returns the questions asked and the last result.
 function playAll(choices: number[], positions?: number[]) {
@@ -32,8 +32,8 @@ describe('starting a round', () => {
     expect(playAll([RIGHT, RIGHT], [0, 2])).toMatchObject({ asked: 'AC', last: { next: null, rightFirstTry: 2 } });
   });
   it('is nothing when there are no questions', () => {
-    expect(newRound('sums', questions, [])).toBeNull();
-    expect(newRound('sums', [], [])).toBeNull();
+    expect(newRound({ packId: 'sums', print: 'x' }, questions, [])).toBeNull();
+    expect(newRound({ packId: 'sums', print: 'x' }, [], [])).toBeNull();
   });
 });
 
