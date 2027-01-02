@@ -1,0 +1,4 @@
+# Anyone may send a pack, so there is no sign-in to check. The program itself checks what arrives.
+[functions.submit-pack]
+verify_jwt = false
+entrypoint = "./functions/submit-pack/index.js"
