@@ -1,39 +1,66 @@
-import { useState } from 'react';
-import type { LibraryEntry, Meter } from '../engine';
+import { useEffect, useState, type ReactNode } from 'react';
+import { downloadPack, getLibrary, getMeter, listPacks, type LibraryEntry, type Meter, type PackSummary } from '../engine';
+import { direction, useHere } from './show';
+import { formatLanguage, formatSize, messageFor, useText } from '../text';
 
-const entries: Pick<LibraryEntry, 'title' | 'subject' | 'questions' | 'size'>[] = [
-  { title: 'Making ten', subject: 'Maths', questions: 6, size: 1536 },
-  { title: 'The water cycle', subject: 'Science', questions: 8, size: 2048 },
-  { title: 'Equivalent fractions', subject: 'Maths', questions: 10, size: 3072 },
-];
-const kb = (bytes: number) => (bytes / 1024).toFixed(1) + ' KB';
-
-export function Library() {
-  const [subject, setSubject] = useState('All');
+export function Library({ onSaved, onFailed, onOpen, children }: { onSaved: (here: boolean, id: string) => void; onFailed: (e: Error) => void; onOpen: (id: string) => void; children?: ReactNode }) {
+  const t = useText(), here = useHere();
+  const [entries, setEntries] = useState<LibraryEntry[]>();
+  const [mine, setMine] = useState<PackSummary[]>([]);
+  const [subject, setSubject] = useState('') // '' is every subject;
+  const [busy, setBusy] = useState('');
+  const [error, setError] = useState('');
+  const fail = (e: Error) => { setError(messageFor(e)); setBusy(''); };
+  useEffect(() => { getLibrary().then(setEntries, fail); listPacks().then(setMine, fail); }, [t]); // again when the words change
+  const [failed, setFailed] = useState<{ id: string; why: string }>(); // shown beside the button, because the top of the page can be out of sight
+  const get = (p: LibraryEntry) => {
+    if (busy) return; // not `disabled`, which would lose the keyboard's place
+    setBusy(p.id); setFailed(undefined);
+    downloadPack(p).then((saved) => onSaved(here.current, saved.id), (e: Error) => { setBusy(''); if (here.current) setFailed({ id: p.id, why: messageFor(e) }); else onFailed(e); });
+  };
+  // Compares fingerprints, because anyone can make a pack with our id, edition and size.
+  const saved = (p: LibraryEntry) => mine.find((m) => m.sha256 === p.sha256);
   return <section>
-    <h1>Pack library</h1>
-    <p className="warn">Preview only. These example packs aren’t available to download yet.</p>
-    <label>Subject <select value={subject} onChange={e => setSubject(e.target.value)}>
-      {['All', ...new Set(entries.map(p => p.subject))].map(s => <option key={s}>{s}</option>)}
-    </select></label>
-    <ul>{entries.filter(p => subject === 'All' || p.subject === subject).map(p =>
-      <li key={p.title}><span><strong>{p.title}</strong><small>{p.subject} · {p.questions} questions</small></span>
-        <b>{kb(p.size)}</b></li>)}</ul>
+    <h1>{t('home.library')}</h1>
+    {children}
+    {error && <p role="alert" className="bad">{error}</p>}
+    {!entries ? !error && <p role="status">{t('library.opening')}</p> : !entries.length ? <p>{t('library.empty')}</p> : <>
+      <p>{t('library.once')}</p>
+      <label>{t('library.subject')} <select value={subject} onChange={e => setSubject(e.target.value)}>
+        <option value="">{t('library.all')}</option>
+        {/* Each subject once. The first pack of each names it, because those in the student's language come first. */}
+        {entries.filter((p, i) => entries.findIndex(q => q.subjectId === p.subjectId) === i).map(p => <option key={p.subjectId} value={p.subjectId} lang={p.language}>{p.subject}</option>)}
+      </select></label>
+      <ul className={busy && 'busy'}>{entries.filter(p => !subject || p.subjectId === subject).map(p => {
+        const have = saved(p);
+        return <li key={p.id}><span><strong lang={p.language} dir={direction(p.language)}>{p.title}</strong><small><bdi>{p.subject}</bdi> · <bdi>{p.level}</bdi> · {t('saved.questions', { n: p.questions })}</small>
+          {p.notTranslated && <small>{t('library.otherLanguage', { language: formatLanguage(p.language) })}</small>}
+          {p.label && <small>{p.label}</small>}
+          {have && <small><strong className="here">{t('library.here')}</strong></small>}</span>
+          {have ? <button aria-label={t('library.openOf', { title: p.title })} onClick={() => onOpen(have.id)}>{t('library.open')}</button>
+            : <button aria-disabled={!!busy} aria-label={busy === p.id ? undefined : t('library.downloadOf', { size: formatSize(p.size), title: p.title })} onClick={() => get(p)}>{busy === p.id ? t('library.downloading') : t('library.download', { size: formatSize(p.size) })}</button>}
+          {failed?.id === p.id && <p role="alert" className="bad">{failed.why}</p>}</li>;
+      })}</ul></>}
   </section>;
 }
 
-const example: Meter = { downloaded: 3072, byCamera: 6144, asFile: 1536 };
-export function MeterPreview() {
-  const { downloaded, byCamera, asFile } = example;
+export function DataMeter() {
+  const t = useText();
+  const [meter, setMeter] = useState<Meter>();
+  const [error, setError] = useState('');
+  useEffect(() => { getMeter().then(setMeter, (e: Error) => setError(messageFor(e))); }, []);
+  if (error) return <p role="alert" className="bad">{error}</p>;
+  if (!meter) return <p role="status">{t('meter.adding')}</p>;
+  const { downloaded, byCamera, asFile } = meter;
   return <section>
-    <h1>Data meter</h1>
-    <p className="warn">Preview with example numbers. Tracking isn’t available yet.</p>
-    <div className="hero"><span className="tag">Downloads avoided by sharing</span>
-      <h2>{kb(byCamera + asFile)}</h2></div>
+    <h1>{t('home.meter')}</h1>
+    <div className="hero"><span className="tag">{t('meter.avoided')}</span>
+      <h2>{formatSize(byCamera + asFile)}</h2></div>
+    <p>{t('meter.about')}</p>
     <dl>
-      <div><dt>Downloaded</dt><dd>{kb(downloaded)}</dd></div>
-      <div><dt>Received by QR</dt><dd>{kb(byCamera)}</dd></div>
-      <div><dt>Received as files</dt><dd>{kb(asFile)}</dd></div>
+      <div><dt>{t('meter.downloaded')}</dt><dd>{formatSize(downloaded)}</dd></div>
+      <div><dt>{t('meter.byCamera')}</dt><dd>{formatSize(byCamera)}</dd></div>
+      <div><dt>{t('meter.asFile')}</dt><dd>{formatSize(asFile)}</dd></div>
     </dl>
   </section>;
 }

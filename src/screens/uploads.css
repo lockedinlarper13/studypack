@@ -1,0 +1,11 @@
+/* Sending a pack and reporting one. Everything else on them uses the app's own styles. */
+.facts { margin: 0 0 20px; padding-inline-start: 1.2em; list-style: disc }
+.facts li { display: list-item; margin: 0 0 8px; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none }
+.everything :is(h3, li, p) { overflow-wrap: anywhere }
+.everything small { display: block }
+.everything ol li { display: list-item; margin: 0 0 6px; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none }
+.everything ol strong { font-size: inherit; letter-spacing: normal }
+main > .offer { margin-top: 20px }
+.reasons label { padding: 6px 0 } /* some take two lines on a phone */
+input[type=checkbox] { width: 22px; height: 22px; vertical-align: middle }
+.ok[tabindex]:focus { outline: none } /* only moved to by the app, which shows the answer there */

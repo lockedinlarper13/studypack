@@ -1,5 +1,7 @@
-import { useRef, useState, type PointerEvent } from 'react';
-import type { PackSummary } from '../engine';
+import { useEffect, useRef, useState, type KeyboardEvent, type PointerEvent } from 'react';
+import { openPack, TEST_PACK, type PackSummary } from '../engine';
+import { formatDate, formatSize, useText } from '../text';
+import { arrowStep, direction } from './show';
 
 type Preferences = { favorites: string[]; names: Record<string, string> };
 const storageKey = 'studypack.device.preferences.v1';
@@ -18,40 +20,84 @@ function readPreferences(): Preferences {
 
 type Props = {
   packs: PackSummary[];
-  onRead: (pack: PackSummary) => void;
+  fresh: string; // the id of a pack that just arrived
+  onRead: (pack: PackSummary, quiz?: 'all' | 'due') => void;
   onSend: (pack: PackSummary) => void;
   onDelete: (id: string) => Promise<void>;
   onError: (e: Error) => void;
 };
 
-export function SavedPacks({ packs, onRead, onSend, onDelete, onError }: Props) {
+export function SavedPacks({ packs, fresh, onRead, onSend, onDelete, onError }: Props) {
+  const t = useText();
   const [prefs, setPrefs] = useState(readPreferences);
-  const [warning, setWarning] = useState('');
+  const [unsaved, setUnsaved] = useState(false);
+  const [said, setSaid] = useState(''); // where a moved favorite is now, for screen readers
   const [editing, setEditing] = useState<PackSummary>();
   const dialog = useRef<HTMLDialogElement>(null);
-  const drag = useRef<{ id: string; x: number; y: number; card: HTMLElement } | undefined>(undefined);
+  const drag = useRef<{ id: string; x: number; y: number; card: HTMLElement; moved: boolean } | undefined>(undefined);
+  const dragged = useRef(false); // the last press was a drag, so the click that follows it is not a tap
+  const focusNext = useRef('');
   const byId = new Map(packs.map(pack => [pack.id, pack]));
   const favorites = prefs.favorites.filter(id => byId.has(id));
+  const unknown = prefs.favorites.filter(id => !byId.has(id)); // saved in another window, so this one has not seen them yet
   const regular = packs.filter(pack => !favorites.includes(pack.id));
+
+  // A starred or moved card is drawn again somewhere else, so the button that was used would lose the focus.
+  useEffect(() => {
+    if (focusNext.current) document.getElementById(focusNext.current)?.focus(); // this also scrolls to where the card went
+    focusNext.current = '';
+  });
+  // Another window of the app can change these too.
+  useEffect(() => {
+    const changed = (e: StorageEvent) => { if (e.key === storageKey) setPrefs(readPreferences()); };
+    addEventListener('storage', changed);
+    return () => removeEventListener('storage', changed);
+  }, []);
 
   function save(next: Preferences) {
     setPrefs(next);
     try {
       localStorage.setItem(storageKey, JSON.stringify(next));
-      setWarning('');
+      setUnsaved(false);
     } catch {
-      setWarning('This browser couldn’t save your favorites and nicknames. Changes will last until you leave this page.');
+      setUnsaved(true);
     }
+  }
+
+  // The starter pack changes with the language until it is opened. A favorite or a nickname makes it theirs, like opening it.
+  const keep = (id: string) => void openPack(id).catch(() => {});
+
+  function place(id: string, to: number) {
+    const order = favorites.filter(other => other !== id);
+    order.splice(to, 0, id);
+    save({ ...prefs, favorites: [...order, ...unknown] });
+    setSaid(t('saved.place', { n: to + 1, total: order.length }));
+  }
+
+  // Everything dragging does, without dragging: the arrow keys, or a tap to go one place earlier.
+  function step(id: string, by: number) {
+    const count = favorites.length, from = favorites.indexOf(id);
+    focusNext.current = `grip-${id}`;
+    place(id, (from + by + count) % count);
+  }
+
+  function arrow(e: KeyboardEvent, id: string) {
+    const by = arrowStep(e.key), to = favorites.indexOf(id) + by;
+    if (!by) return;
+    e.preventDefault();
+    if (to >= 0 && to < favorites.length) step(id, by);
   }
 
   function move(e: PointerEvent) {
     const active = drag.current;
     if (!active) return;
     const { card, x, y } = active;
-    card.style.transform = `translate(${e.clientX - x}px, ${e.clientY - y}px)`;
+    if (Math.hypot(e.clientX - x, e.clientY - y + scrollY) > 6) active.moved = true;
+    if (!active.moved) return;
     const edge = Math.min(60, innerHeight / 8);
     if (e.clientY < edge || e.clientY > innerHeight - edge)
       window.scrollBy(0, e.clientY < edge ? -18 : 18);
+    card.style.transform = `translate(${e.clientX - x}px, ${e.clientY + scrollY - y}px)`; // stays under the finger while the page scrolls
   }
 
   function finish(e: PointerEvent, drop: boolean) {
@@ -60,13 +106,12 @@ export function SavedPacks({ packs, onRead, onSend, onDelete, onError }: Props) 
     drag.current = undefined;
     active.card.style.removeProperty('transform');
     active.card.classList.remove('dragging');
-    if (!drop) return;
+    dragged.current = active.moved;
+    if (!drop || !active.moved) return;
     const target = document.elementFromPoint(e.clientX, e.clientY)?.closest<HTMLElement>('[data-favorite]');
     const index = favorites.indexOf(target?.dataset.favorite ?? '');
     if (index < 0 || active.id === favorites[index]) return;
-    const order = favorites.filter(id => id !== active.id);
-    order.splice(index, 0, active.id);
-    save({ ...prefs, favorites: order });
+    place(active.id, index);
   }
 
   function card(p: PackSummary) {
@@ -75,16 +120,19 @@ export function SavedPacks({ packs, onRead, onSend, onDelete, onError }: Props) 
     const title = nickname || p.title;
     return <li key={p.id} data-favorite={starred ? p.id : undefined}>
       <div className="pack-tools">
-        {starred && favorites.length > 1 && <span className="grip" title="Drag to reorder favorites"
+        {starred && favorites.length > 1 && <button className="grip" id={`grip-${p.id}`} title={t('saved.moveHint')}
+          aria-label={t(favorites[0] === p.id ? 'saved.toEnd' : 'saved.earlier', { title })}
+          onKeyDown={e => arrow(e, p.id)} onClick={e => { if (!e.detail || !dragged.current) step(p.id, -1); }}
           onPointerDown={e => {
             if (!e.isPrimary || e.button !== 0) return;
             const card = e.currentTarget.closest('li')!;
             e.currentTarget.setPointerCapture(e.pointerId);
-            drag.current = { id: p.id, x: e.clientX, y: e.clientY, card };
+            dragged.current = false;
+            drag.current = { id: p.id, x: e.clientX, y: e.clientY + scrollY, card, moved: false };
             card.classList.add('dragging');
           }} onPointerMove={move} onPointerUp={e => finish(e, true)}
-          onLostPointerCapture={e => finish(e, false)}>⠿</span>}
-        <button className="rename" aria-label={`Rename ${title}`} onClick={() => {
+          onLostPointerCapture={e => finish(e, false)}>⠿</button>}
+        <button className="rename" aria-label={t('saved.rename', { title })} onClick={() => {
           setEditing(p);
           dialog.current?.showModal();
         }}>
@@ -92,58 +140,74 @@ export function SavedPacks({ packs, onRead, onSend, onDelete, onError }: Props) 
             <path d="M4 16 17 3l4 4L8 20l-5 1zM14 6l4 4" />
           </svg>
         </button>
-        <button className="star" aria-label={`Favorite ${title}`} aria-pressed={starred}
-          onClick={() => save({...prefs, favorites: starred ? favorites.filter(id => id !== p.id) : [...favorites, p.id]})}>
+        <button className="star" id={`star-${p.id}`} aria-label={t('saved.favorite', { title })} aria-pressed={starred}
+          onClick={() => {
+            focusNext.current = `star-${p.id}`;
+            save({...prefs, favorites: starred ? prefs.favorites.filter(id => id !== p.id) : [...prefs.favorites, p.id]});
+            if (!starred) keep(p.id);
+          }}>
           <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" fill={starred ? '#ffca42' : 'none'}>
             <path d="M12 2l3 6.4 7 1-5 5 1.2 7-6.2-3.3-6.2 3.3L7 14.4l-5-5 7-1z" />
           </svg>
         </button>
       </div>
-      <button className="open" aria-label={`Open ${title}`} onClick={() => onRead(p)}>
-        <strong dir="auto" lang={p.language}>
+      <button className="open" aria-label={t('library.openOf', { title })} aria-describedby={`${nickname ? `title-${p.id} ` : ''}about-${p.id}`} onClick={() => onRead(p)}>
+        <strong>
           {nickname ? <span className="pack-title">
-            <span>{nickname}</span>
-            <span dir="auto">{p.title}</span>
-          </span> : p.title}
+            <span dir="auto">{nickname}</span>
+            <span id={`title-${p.id}`} lang={p.language} dir={direction(p.language)}>{p.title}</span>
+          </span> : <span lang={p.language} dir={direction(p.language)}>{p.title}</span>}
         </strong>
-        <small>{p.subject} · {p.level} · {p.questions} questions · {(p.size/1024).toFixed(1)} KB</small>
-        {p.sameIdAsAnother && <small>Edition {p.edition} · Saved {new Date(p.savedAt).toLocaleString()}</small>}
+        <span id={`about-${p.id}`}>
+          {p.id === fresh && <small className="here"><b><span aria-hidden="true">✓ </span>{t('saved.new')}</b></small>}
+          <small>{p.id === TEST_PACK && `${t('home.testPack')} · `}<bdi>{p.subject}</bdi> · <bdi>{p.level}</bdi> · {t('saved.questions', { n: p.questions })} · {formatSize(p.size)}</small>
+          {p.sameIdAsAnother && <small>{t('saved.edition', { n: p.edition, date: formatDate(p.savedAt) })}</small>}
+          {p.olderVersion && <small>{t('saved.older')}</small>}
+          {p.label && <small>{p.label}</small>}
+        </span>
       </button>
-      <button onClick={() => onSend(p)}>Pass on</button>
-      <button className="delete" aria-label={`Delete ${title}`} onClick={async () => {
-        if (!confirm(`Delete “${title}” and its list of missed questions from this device?`)) return;
+      {p.due > 0 ? <button aria-label={t('saved.tryAgainOf', { n: p.due, title })} onClick={() => onRead(p, 'due')}>{t('saved.tryAgain', { n: p.due })}</button>
+        : p.questions > 0 && <button aria-label={t('home.quizOf', { title })} onClick={() => onRead(p, 'all')}>{t('home.quiz')}</button>}
+      <button aria-label={t('home.shareOf', { title })} onClick={() => onSend(p)}>
+        <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M12 15V3m-5 5 5-5 5 5M4 13v7h16v-7" />
+        </svg>{t('home.share')}</button>
+      <button className="delete" aria-label={t('saved.deleteOf', { title })} onClick={async () => {
+        if (!confirm(t('saved.deleteAsk', { title }))) return;
         try {
           await onDelete(p.id);
           const names = { ...prefs.names };
           delete names[p.id];
-          save({ names, favorites: favorites.filter(id => id !== p.id) });
+          save({ names, favorites: prefs.favorites.filter(id => id !== p.id) });
         } catch (e) { onError(e as Error); }
-      }}>Delete</button>
+      }}>{t('saved.delete')}</button>
     </li>;
   }
 
   return <>
-    {warning && <p role="alert" className="warn">{warning}</p>}
+    {unsaved && <p role="alert" className="warn">{t('saved.unsaved')}</p>}
+    <p className="said" role="status">{said}</p>
     {!!favorites.length && <>
-      <h3>Favorites</h3>
+      <h3>{t('saved.favorites')}</h3>
       <ul>{favorites.map(id => card(byId.get(id)!))}</ul>
-      {!!regular.length && <h3>Other packs</h3>}
+      {!!regular.length && <h3>{t('saved.others')}</h3>}
     </>}
     {!!regular.length && <ul>{regular.map(card)}</ul>}
     <dialog ref={dialog} aria-labelledby="rename-heading" onClose={() => setEditing(undefined)}>
       {editing && <form method="dialog" onSubmit={e => {
-        const name = String(new FormData(e.currentTarget).get('nickname')).trim();
+        const name = String(new FormData(e.currentTarget).get('nickname')).trim().replace(/^[^\p{L}\p{N}\p{P}\p{S}]+$/u, ''); // nothing to see is no name
         const names = { ...prefs.names, [editing.id]: name };
         if (!name || name === editing.title) delete names[editing.id];
         save({ ...prefs, names });
+        if (names[editing.id]) keep(editing.id);
       }}>
-        <h2 id="rename-heading">Rename pack</h2>
-        <p>Original title · <bdi>{editing.title}</bdi></p>
-        <label>Nickname on this device<input autoFocus name="nickname" maxLength={120}
+        <h2 id="rename-heading">{t('saved.renameTitle')}</h2>
+        <p>{t('saved.original')} · <bdi lang={editing.language}>{editing.title}</bdi></p>
+        <label>{t('saved.nickname')}<input autoFocus name="nickname" dir="auto" maxLength={120}
           defaultValue={Object.prototype.hasOwnProperty.call(prefs.names, editing.id) ? prefs.names[editing.id] : ''} /></label>
-        <p>Leave blank to use the original title.</p>
-        <button className="main">Save</button>
-        <button type="button" onClick={() => dialog.current?.close()}>Cancel</button>
+        <p>{t('saved.blank')}</p>
+        <button className="main">{t('saved.save')}</button>
+        <button type="button" onClick={() => dialog.current?.close()}>{t('saved.cancel')}</button>
       </form>}
     </dialog>
   </>;

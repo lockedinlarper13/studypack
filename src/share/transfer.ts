@@ -2,7 +2,8 @@
 //
 // Frame: marker 'S' | version | transfer id (4) | index (2) | total (2) | data
 // Index 0xFFFF is the header frame: file size (4) + SHA-256 (32).
-import { fromBase45, toBase45 } from './base45';
+import { fromBase45, toBase45 } from './base45.ts';
+import { Problem } from '../text/words.ts';
 
 export const MAX_FILE_BYTES = 200_000;
 const MARK = 0x53, VERSION = 1, HEAD = 10, HEADER_INDEX = 0xffff;
@@ -14,13 +15,13 @@ export async function sha256(b: Uint8Array): Promise<Uint8Array> {
 
 export interface Outgoing { header: string; chunks: string[] }
 
-export async function makeFrames(
-  file: Uint8Array, chunkSize: number,
-  id = crypto.getRandomValues(new Uint32Array(1))[0]!,
-): Promise<Outgoing> {
-  if (!file.length || file.length > MAX_FILE_BYTES) throw new Error('This pack is too big to send by camera.');
+// The id comes from the file and the chunk size. So if the sender leaves and comes back, the codes are the
+// same as before, and the other phone carries on where it was.
+export async function makeFrames(file: Uint8Array, chunkSize: number, givenId?: number): Promise<Outgoing> {
+  if (!file.length || file.length > MAX_FILE_BYTES) throw new Problem('error.tooBigForCamera');
   const total = Math.ceil(file.length / chunkSize);
   if (total > MAX_CHUNKS) throw new Error('Too many chunks.');
+  const hash = await sha256(file), id = givenId ?? (new DataView(hash.buffer).getUint32(0) ^ chunkSize) >>> 0;
   const frame = (index: number, data: Uint8Array) => {
     const f = new Uint8Array(HEAD + data.length), v = new DataView(f.buffer);
     f[0] = MARK; f[1] = VERSION;
@@ -30,7 +31,7 @@ export async function makeFrames(
   };
   const h = new Uint8Array(36);
   new DataView(h.buffer).setUint32(0, file.length);
-  h.set(await sha256(file), 4);
+  h.set(hash, 4);
   return {
     header: frame(HEADER_INDEX, h),
     chunks: Array.from({ length: total }, (_, i) => frame(i, file.subarray(i * chunkSize, (i + 1) * chunkSize))),
@@ -54,50 +55,63 @@ export function* playlist(o: Outgoing, random: () => number = Math.random): Gene
   }
 }
 
-export type AddResult = 'new' | 'duplicate' | 'ignored';
+export type AddResult = 'new' | 'duplicate' | 'ignored' | 'restarted';
+
+// One transfer, as far as it has arrived.
+interface Incoming { key: string; total: number; size: number; hash: Uint8Array | null; chunks: Map<number, Uint8Array> }
+
+// After this many different codes in a row from another transfer, the sender must have started a new one.
+// Fewer than that could be a code from someone else's phone, passing in front of the camera.
+const SURE = 4;
 
 export class Receiver {
-  private id: number | null = null;
-  private size = 0;
-  private hash: Uint8Array | null = null;
-  private chunks = new Map<number, Uint8Array>();
-  total = 0;
+  private now: Incoming | null = null;
+  private other: Incoming | null = null; // kept, so nothing is lost whichever of the two turns out to be right
+  private inARow = 0;
+  private last = '';
 
-  get received() { return this.chunks.size; }
-  get complete() { return this.hash !== null && this.total > 0 && this.chunks.size === this.total; }
+  get total() { return this.now?.total ?? 0; }
+  get received() { return this.now?.chunks.size ?? 0; }
+  get complete() { return !!this.now?.hash && this.now.chunks.size === this.now.total; }
 
+  // 'restarted' means the sender began a different transfer, and this now follows that one.
   add(text: string): AddResult {
     const f = fromBase45(text);
     if (!f || f.length <= HEAD || f[0] !== MARK || f[1] !== VERSION) return 'ignored';
-    const v = new DataView(f.buffer), id = v.getUint32(2), index = v.getUint16(6), total = v.getUint16(8);
+    const v = new DataView(f.buffer), index = v.getUint16(6), total = v.getUint16(8), data = f.slice(HEAD);
     if (total < 1 || total > MAX_CHUNKS) return 'ignored';
-    if (this.id !== null && (id !== this.id || total !== this.total)) return 'ignored';
-    const data = f.slice(HEAD);
-    if (index === HEADER_INDEX) {
-      if (data.length !== 36) return 'ignored';
-      const size = new DataView(data.buffer).getUint32(0);
-      if (size < 1 || size > MAX_FILE_BYTES) return 'ignored';
-      if (this.hash) return 'duplicate';
-      this.size = size; this.hash = data.slice(4);
-    } else {
-      if (index >= total) return 'ignored';
-      if (this.chunks.has(index)) return 'duplicate';
-      this.chunks.set(index, data);
-    }
-    this.id = id; this.total = total;
-    return 'new';
+    const isHeader = index === HEADER_INDEX, size = isHeader && data.length === 36 ? new DataView(data.buffer).getUint32(0) : 0;
+    if (isHeader ? size < 1 || size > MAX_FILE_BYTES : index >= total) return 'ignored';
+
+    const put = (to: Incoming): AddResult => {
+      if (isHeader ? to.hash : to.chunks.has(index)) return 'duplicate';
+      if (isHeader) { to.size = size; to.hash = data.slice(4); } else to.chunks.set(index, data);
+      return 'new';
+    };
+    const key = `${v.getUint32(2)}/${total}`, empty = (): Incoming => ({ key, total, size: 0, hash: null, chunks: new Map() });
+    this.now ??= empty();
+    if (this.now.key === key) { this.inARow = 0; return put(this.now); }
+
+    if (this.other?.key !== key) { this.other = empty(); this.inARow = 0; this.last = ''; }
+    put(this.other);
+    if (text !== this.last) this.inARow++;
+    this.last = text;
+    if (this.inARow < Math.min(SURE, total + 1)) return 'ignored'; // a tiny pack has only its pieces and a header
+    [this.now, this.other] = [this.other, this.now];
+    this.inARow = 0;
+    return 'restarted';
   }
 
   // Throws if what arrived is not exactly what was sent.
   async file(): Promise<Uint8Array> {
-    if (!this.complete) throw new Error('The transfer is not finished.');
-    const parts = Array.from({ length: this.total }, (_, i) => this.chunks.get(i)!);
-    if (parts.reduce((n, p) => n + p.length, 0) !== this.size) throw new Error('The pack arrived damaged. Try again.');
-    const out = new Uint8Array(this.size);
+    if (!this.now || !this.complete) throw new Problem('error.notFinished');
+    const { total, chunks, size, hash } = this.now, parts = Array.from({ length: total }, (_, i) => chunks.get(i)!);
+    if (parts.reduce((n, p) => n + p.length, 0) !== size) throw new Problem('error.damaged');
+    const out = new Uint8Array(size);
     let at = 0;
     for (const p of parts) { out.set(p, at); at += p.length; }
     const got = await sha256(out);
-    if (got.some((b, i) => b !== this.hash![i])) throw new Error('The pack arrived damaged. Try again.');
+    if (got.some((b, i) => b !== hash![i])) throw new Problem('error.damaged');
     return out;
   }
 }
