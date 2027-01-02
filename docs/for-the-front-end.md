@@ -482,6 +482,9 @@ Two tests look for words that are not translated:
   left. It presses every button and causes every error, and lists each English word, each plain number, and everything that
   does not fit in 320 pixels, at the usual text size, one and a half times that, and twice that. It is part of
   `npm run test:browser`.
+  - It looks at every screen in wide letters too. Each computer and phone has its own letters, and on GitHub's Linux a word is
+    up to a quarter wider than on a Mac. Leave room for that. A test of your own can do the same with `letters(page, 'wide')`
+    from `tests/e2e/letters.mjs`.
   - **A new phrase in `src/text` has to be on some screen.** If the test says that it was on none, add the way to it in
     `tests/e2e/messages.mjs`, or take the phrase out.
   - What does not fit yet at twice the text size is in the list `WAITING` in `tests/e2e/made-up.mjs`. Once it fits, the test
