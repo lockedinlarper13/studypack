@@ -1,0 +1,116 @@
+{
+  "formatVersion": 2,
+  "id": "chemical-reactions-it",
+  "translationOf": "chemical-reactions",
+  "title": "Le reazioni chimiche e come bilanciare le equazioni",
+  "language": "it",
+  "subject": "Chimica",
+  "level": "Dai 14 ai 16 anni",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "In una reazione chimica si forma una sostanza nuova",
+      "body": "In alcune trasformazioni si forma qualcosa di nuovo. In altre no.\n\nQuando l'acqua bolle, diventa vapore acqueo. Il vapore acqueo è ancora acqua. È cambiato soltanto il suo stato, da liquido a gassoso. Metti del sale in acqua fredda e mescola. Il sale si scioglie e sembra sparire. Ma ci sono ancora sia il sale sia l'acqua. Queste sono trasformazioni fisiche.\n\nIn una reazione chimica si formano una o più sostanze nuove. Una sostanza nuova può essere molto diversa dalle sostanze di partenza.\n\nEsempio: quando il ferro arrugginisce, reagisce con l'ossigeno dell'aria. La ruggine è una sostanza nuova, che si chiama ossido di ferro. (Per arrugginire serve anche l'acqua, ma nella nostra equazione breve l'acqua non compare.) La ruggine non è più ferro, e non è nemmeno ossigeno.\n\nLe sostanze di partenza si chiamano reagenti. Le sostanze che si formano si chiamano prodotti. Tra i reagenti e i prodotti scriviamo una freccia. La freccia vuol dire «si trasformano in».\n\nferro + ossigeno → ossido di ferro\nQui i reagenti sono il ferro e l'ossigeno. Il prodotto è l'ossido di ferro."
+    },
+    {
+      "heading": "Gli atomi restano gli stessi, ma si uniscono in un modo nuovo",
+      "body": "Ogni sostanza è fatta di parti piccolissime chiamate atomi. In molte sostanze gli atomi sono uniti tra loro. Queste unioni si chiamano legami chimici, o semplicemente legami. Una molecola è un gruppo di atomi uniti tra loro.\n\nIn una reazione si rompono dei legami e si formano legami nuovi. Nessun atomo si crea e nessun atomo si distrugge. Un elemento è formato da un solo tipo di atomi. Un atomo di un elemento non diventa un atomo di un altro elemento. Gli atomi sono gli stessi, ma sono uniti in modi nuovi.\n\nQuindi non cambia nemmeno la massa totale. Questo fatto si chiama conservazione della massa.\n\nEsempio: 35 grammi di una sostanza reagiscono con 20 grammi di un'altra. Tutte e due le sostanze si consumano completamente, e c'è un solo prodotto.\n35 + 20 = 55 grammi di prodotto.\n\nA volte sembra che la massa cambi. Se in una bottiglia aperta si forma un gas, una parte del gas esce e la bottiglia diventa più leggera. Ma la massa non è andata persa. Anche il gas ha una massa, e adesso il gas uscito è nell'aria. Non chiudere mai una bottiglia mentre nella bottiglia si forma un gas, perché la bottiglia può scoppiare."
+    },
+    {
+      "heading": "Una formula ti dice quali atomi ci sono e quanti sono",
+      "body": "Ogni elemento ha un simbolo. H è l'idrogeno, O è l'ossigeno, C è il carbonio e Mg è il magnesio. Due lettere, come Mg, possono indicare un solo elemento. Ogni lettera maiuscola è l'inizio di un nuovo simbolo, quindi in CO₂ ci sono due simboli, C e O.\n\nLa formula dell'acqua è H₂O. Il 2 scritto in piccolo, in basso, riguarda il simbolo che viene prima, cioè H. Quindi una molecola d'acqua ha 2 atomi di idrogeno e 1 atomo di ossigeno. Se dopo un simbolo non c'è un numero piccolo, c'è 1 atomo.\n\nIl numero scritto in grande davanti a una formula conta le molecole intere. 3H₂O vuol dire 3 molecole d'acqua. Il numero grande davanti vale per tutta la formula. Se non c'è un numero grande, c'è 1 molecola.\nIn 3H₂O gli atomi di idrogeno sono 3 × 2 = 6.\nIn 3H₂O gli atomi di ossigeno sono 3 × 1 = 3.\n\nQuindi i due tipi di numeri indicano cose diverse.\nIl numero piccolo in basso si chiama indice (o pedice). Indica quanti atomi di un elemento ci sono in una molecola.\nIl numero grande davanti si chiama coefficiente. Indica quante molecole ci sono. Per un metallo come Mg indica quanti atomi ci sono, quindi 2Mg vuol dire 2 atomi di magnesio. MgO non è fatto di molecole separate, ma è un'unica struttura molto grande. Però gli atomi si contano allo stesso modo. In 2MgO ci sono 2 atomi di Mg e 2 atomi di O.\n\nL'ossigeno gassoso è O₂ e l'idrogeno gassoso è H₂. In questi gas gli atomi sono uniti a coppie."
+    },
+    {
+      "heading": "In un'equazione bilanciata ci sono gli stessi atomi a sinistra e a destra",
+      "body": "Possiamo scrivere una reazione con le formule. L'idrogeno reagisce con l'ossigeno e si forma l'acqua. Non provare mai a fare questa reazione, perché l'idrogeno mescolato con l'ossigeno o con l'aria può esplodere. Le formule sono queste.\nH₂ + O₂ → H₂O\n\nUn'equazione è bilanciata quando ogni elemento ha lo stesso numero di atomi a sinistra e a destra della freccia.\n\nConta gli atomi da tutte e due le parti.\nA sinistra ci sono 2 atomi di H e 2 atomi di O.\nA destra ci sono 2 atomi di H e 1 atomo di O.\nA destra manca un atomo di ossigeno. Ma in una reazione gli atomi non si distruggono mai. Quindi l'equazione non è ancora bilanciata.\n\nPuoi cambiare soltanto i numeri grandi davanti alle formule. Metti un 2 davanti a H₂O.\nH₂ + O₂ → 2H₂O\nA sinistra ci sono 2 atomi di H e 2 atomi di O. A destra ci sono 4 atomi di H e 2 atomi di O.\nAdesso l'ossigeno è bilanciato, ma l'idrogeno no. Metti un 2 davanti a H₂.\n2H₂ + O₂ → 2H₂O\nA sinistra ci sono 4 atomi di H e 2 atomi di O. A destra ci sono 4 atomi di H e 2 atomi di O.\nL'equazione è bilanciata.\n\nNon cambiare mai un numero piccolo in basso, e non aggiungere mai un numero piccolo. Guarda di nuovo H₂ + O₂ → H₂O. Se cambi H₂O in H₂O₂, a sinistra e a destra ci sono gli stessi atomi. Ma H₂O₂ non è acqua. È perossido di idrogeno, una sostanza diversa che può ustionarti la pelle. Non bere mai il perossido di idrogeno."
+    },
+    {
+      "heading": "Bilancia un elemento alla volta",
+      "body": "Non fare mai esperimenti con il metano o con l'idrogeno. Mescolati con l'aria, questi gas possono esplodere se incontrano una fiamma o una scintilla.\n\nIl metano, CH₄, è un gas che brucia in presenza di ossigeno. Se c'è abbastanza ossigeno, i prodotti sono l'anidride carbonica (o diossido di carbonio), CO₂, e l'acqua.\nCH₄ + O₂ → CO₂ + H₂O\n\nPassaggio 1: conta gli atomi.\nA sinistra ci sono 1 atomo di C, 4 atomi di H e 2 atomi di O.\nA destra ci sono 1 atomo di C, 2 atomi di H e 3 atomi di O. L'ossigeno è in tutti e due i prodotti, quindi 2 + 1 = 3.\n\nPassaggio 2: il carbonio è già bilanciato. L'idrogeno no. Metti un 2 davanti a H₂O.\nCH₄ + O₂ → CO₂ + 2H₂O\nA destra adesso ci sono 1 atomo di C, 4 atomi di H e 4 atomi di O. L'ossigeno è in tutti e due i prodotti, quindi 2 + 2 = 4.\n\nPassaggio 3: adesso guarda l'ossigeno. A sinistra ci sono 2 atomi di O e a destra ce ne sono 4. Ogni molecola di O₂ ha 2 atomi di O, quindi servono 4 : 2 = 2 molecole. Metti un 2 davanti a O₂.\nCH₄ + 2O₂ → CO₂ + 2H₂O\n\nPassaggio 4: conta di nuovo tutti gli atomi.\nA sinistra ci sono 1 atomo di C, 4 atomi di H e 4 atomi di O.\nA destra ci sono 1 atomo di C, 4 atomi di H e 4 atomi di O.\nL'equazione è bilanciata.\n\nLascia per ultima una sostanza come O₂. Contiene un solo elemento. Quindi, se cambi il numero grande davanti a O₂, il numero di atomi degli altri elementi non cambia.\n\nNon provare mai a fare le reazioni che trovi in questa lezione o nelle domande. Alcune di queste reazioni possono ustionarti o causare un'esplosione."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Quale di queste è una reazione chimica?",
+      "choices": ["L'acqua bolle e diventa vapore acqueo", "Il sale viene messo nell'acqua e sembra sparire", "Il carbonio e l'ossigeno diventano anidride carbonica"],
+      "answer": 2,
+      "explanation": "In una reazione chimica si forma una sostanza nuova. L'anidride carbonica non è carbonio e non è ossigeno. Il vapore acqueo è ancora acqua, ma allo stato di gas. Il sale è ancora sale, e l'acqua è ancora acqua. Il sale si è sciolto e si è sparso in tutta l'acqua, quindi non riusciamo a vederlo.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una bottiglia aperta e le sostanze al suo interno hanno in tutto una massa di 120 g. Le sostanze reagiscono e si forma un gas. Adesso la massa è di 118 g. Che fine hanno fatto gli altri 2 g?",
+      "choices": ["Sono finiti nell'aria sotto forma di gas", "Si sono distrutti durante la reazione", "Si sono trasformati in calore"],
+      "answer": 0,
+      "explanation": "In una reazione nessun atomo si crea e nessun atomo si distrugge. Anche un gas ha una massa. Una parte del gas è uscita dalla bottiglia aperta, quindi adesso 120 − 118 = 2 g di gas sono nell'aria. Gli atomi di quei 2 g non si sono trasformati in calore. Ci sono ancora, nel gas.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Quanti atomi di idrogeno ci sono in 4H₂O?",
+      "choices": ["6", "8", "2"],
+      "answer": 1,
+      "explanation": "Una molecola di H₂O ha 2 atomi di idrogeno. Il 4 davanti vuol dire 4 molecole, quindi 4 × 2 = 8. Se sommi 4 e 2, ottieni 6, ma devi moltiplicare. Il numero 2 indica gli atomi di idrogeno in una sola molecola.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Guarda l'equazione 2H₂ + O₂ → 2H₂O. Quali sono i reagenti?",
+      "choices": ["L'idrogeno e l'ossigeno", "Soltanto l'acqua", "L'idrogeno, l'ossigeno e l'acqua"],
+      "answer": 0,
+      "explanation": "I reagenti sono le sostanze di partenza, a sinistra della freccia. Qui sono l'idrogeno, H₂, e l'ossigeno, O₂. L'acqua è a destra, quindi è il prodotto. All'inizio l'acqua non c'è.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Quale equazione è bilanciata?",
+      "choices": ["Mg + O₂ → MgO", "2Mg + O₂ → 2MgO", "Mg + O₂ → 2MgO"],
+      "answer": 1,
+      "explanation": "In 2Mg + O₂ → 2MgO ci sono 2 atomi di magnesio e 2 atomi di ossigeno sia a sinistra sia a destra. In Mg + O₂ → MgO l'ossigeno non è bilanciato, perché ci sono 2 atomi a sinistra e 1 a destra. In Mg + O₂ → 2MgO il magnesio non è bilanciato, perché c'è 1 atomo a sinistra e ce ne sono 2 a destra.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Ravi deve bilanciare H₂ + O₂ → H₂O. Ravi scrive H₂ + O₂ → H₂O₂. Qual è il commento migliore?",
+      "choices": ["È giusto, perché a sinistra e a destra ci sono gli stessi atomi", "È sbagliato, perché a sinistra e a destra ci sono atomi diversi", "È sbagliato, perché adesso il prodotto è un'altra sostanza"],
+      "answer": 2,
+      "explanation": "Ravi ha sbagliato. A sinistra e a destra ci sono gli stessi atomi, cioè 2 atomi di idrogeno e 2 atomi di ossigeno. Ma H₂O₂ è perossido di idrogeno, non acqua. Infatti Ravi ha aggiunto un 2 piccolo dopo il simbolo O, e così la sostanza è cambiata. Per bilanciare, devi cambiare soltanto i numeri grandi davanti alle formule. L'equazione giusta è 2H₂ + O₂ → 2H₂O.",
+      "reviewed": false
+    },
+    {
+      "prompt": "L'azoto, N₂, e l'idrogeno, H₂, formano l'ammoniaca, NH₃. Quale numero va al posto del punto interrogativo? N₂ + 3H₂ → ?NH₃",
+      "choices": ["1", "3", "2"],
+      "answer": 2,
+      "explanation": "A sinistra ci sono 2 atomi di azoto e 3 × 2 = 6 atomi di idrogeno. Con 2NH₃, a destra ci sono 2 atomi di azoto e 2 × 3 = 6 atomi di idrogeno. Con 1, a destra ci sono troppo pochi atomi. Con 3, a destra ci sono 3 atomi di azoto e 9 atomi di idrogeno, cioè troppi.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Che cosa succede agli atomi in una reazione chimica?",
+      "choices": ["Gli stessi atomi si uniscono tra loro in modi nuovi", "Gli atomi vecchi si distruggono e si creano atomi nuovi", "Gli atomi si trasformano in atomi di altri elementi"],
+      "answer": 0,
+      "explanation": "Si rompono dei legami tra gli atomi e si formano legami nuovi. Gli atomi restano gli stessi. È per questo che in un'equazione bilanciata ci sono gli stessi atomi a sinistra e a destra. Il prodotto è diverso dai reagenti perché gli atomi sono uniti in modi nuovi, non perché ci siano atomi nuovi.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un chiodo di ferro arrugginisce. Adesso il chiodo, insieme alla sua ruggine, ha più massa di prima. Perché?",
+      "choices": ["Con la ruggine si creano nuovi atomi di ferro", "L'ossigeno dell'aria adesso fa parte della ruggine", "Gli atomi di ferro diventano più grandi e più pesanti"],
+      "answer": 1,
+      "explanation": "Il ferro reagisce con l'ossigeno dell'aria e si forma l'ossido di ferro, cioè la ruggine. La ruggine contiene gli atomi di ferro e anche atomi di ossigeno, quindi la massa è maggiore. Non si creano atomi nuovi, e gli atomi di ferro restano atomi di ferro. Se conti anche l'ossigeno dell'aria, la massa totale è la stessa prima e dopo.",
+      "reviewed": false
+    },
+    {
+      "prompt": "L'alluminio, Al, reagisce con l'ossigeno e si forma Al₂O₃. Quale numero va al posto del punto interrogativo? 4Al + ?O₂ → 2Al₂O₃",
+      "choices": ["6", "3", "2"],
+      "answer": 1,
+      "explanation": "A destra, in 2Al₂O₃, ci sono 2 × 3 = 6 atomi di ossigeno. Ogni molecola di O₂ ha 2 atomi di ossigeno, quindi servono 6 : 2 = 3 molecole. Il numero 6 indica gli atomi di ossigeno, ma la domanda chiede quante molecole di O₂ servono. Con 2, a sinistra ci sono soltanto 4 atomi di ossigeno.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "From siyavula.com: Natural Sciences Grade 9, chapter 8, Chemical reactions. https://www.siyavula.com/read/za/natural-sciences/grade-9/chemical-reactions/08-chemical-reactions (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 13.1, Introduction, parts on physical and chemical changes, with the safety notes. https://www.siyavula.com/read/za/physical-sciences/grade-10/physical-and-chemical-change/13-physical-and-chemical-change-01 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 13.2, Conservation of atoms and mass in reactions. https://www.siyavula.com/read/za/physical-sciences/grade-10/physical-and-chemical-change/13-physical-and-chemical-change-02 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 14.1, Introduction. https://www.siyavula.com/read/za/physical-sciences/grade-10/representing-chemical-change/14-representing-chemical-change-01 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 14.2, Balancing chemical equations. https://www.siyavula.com/read/za/physical-sciences/grade-10/representing-chemical-change/14-representing-chemical-change-02 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, chapter 14, End of chapter exercises. https://www.siyavula.com/read/za/physical-sciences/grade-10/representing-chemical-change/14-representing-chemical-change-04 (CC BY 3.0)",
+    "UK Health and Safety Executive, About dangerous substances. https://www.hse.gov.uk/fireandexplosion/about.htm",
+    "UK Health and Safety Executive, Introduction to pressure equipment. https://www.hse.gov.uk/pressure-systems/about.htm",
+    "The Siyavula pages are under a Creative Commons Attribution License. We used their facts and wrote our own words.",
+    "Contains public sector information published by the Health and Safety Executive and licensed under the Open Government Licence."
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "formatVersion": 2,
+  "id": "electric-circuits-it",
+  "translationOf": "electric-circuits",
+  "title": "Circuiti elettrici semplici",
+  "language": "it",
+  "subject": "Fisica",
+  "level": "Dagli 11 ai 16 anni",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "Per accendere una lampadina serve un anello completo",
+      "body": "Un circuito elettrico è un percorso per l'elettricità. Una lampadina si accende solo quando questo percorso è un anello completo, cioè un percorso chiuso, senza interruzioni.\n\nUna pila è una piccola fonte di energia per un circuito. Una stilo AA è una pila. Due o più pile collegate insieme formano una batteria. Nella lingua di tutti i giorni, molti chiamano batteria anche una pila sola.\n\nLe lampadine di questa lezione hanno dentro un filo sottile (filamento). Questo filo brilla quando la lampadina è accesa. Un LED è un tipo diverso di lampadina. Alcune regole di questa lezione non valgono per i LED.\n\nEsempio: Ana ha una pila, una lampadina e due fili di metallo.\n\nLa lampadina ha due contatti di metallo. Ana collega un filo a ciascun contatto.\n\nPoi Ana collega il primo filo a un'estremità della pila. La lampadina non si accende, perché c'è ancora un'interruzione.\n\nAna collega il secondo filo all'altra estremità della pila. Adesso il percorso è un anello completo, e la lampadina si accende.\n\nUn anello completo si chiama circuito chiuso. Un anello con un'interruzione si chiama circuito aperto. Un'interruzione in qualsiasi punto dell'anello fa spegnere la lampadina.\n\nUn interruttore apre e chiude l'anello. Quando l'interruttore è su «spento», c'è un'interruzione. Quando è su «acceso», non c'è nessuna interruzione.\n\nL'anello deve essere fatto di conduttori. Un conduttore è un materiale che lascia passare facilmente l'elettricità. Di solito i metalli lasciano passare bene l'elettricità.\n\nLa plastica, la gomma e il vetro sono isolanti. In un circuito semplice non lasciano passare l'elettricità. Per questo la maggior parte dei fili ha un rivestimento di plastica."
+    },
+    {
+      "heading": "La corrente non si consuma nella lampadina",
+      "body": "Un filo di metallo contiene molte particelle piccolissime, chiamate elettroni. Ogni elettrone porta una quantità molto piccola di carica elettrica. La carica non si vede. Alcuni elettroni possono muoversi attraverso il metallo, e la loro carica si muove con loro.\n\nLa corrente elettrica è un flusso di carica. Il suo valore ti dice quanta carica passa per un punto ogni secondo. Si misura in ampere (A).\n\nL'amperometro misura la corrente. La corrente deve passare attraverso l'amperometro. Quindi apri l'anello e inserisci l'amperometro nel punto dell'interruzione. Così l'anello è di nuovo completo.\n\nEsempio: in un anello ci sono una pila e una sola lampadina. C'è un amperometro da una parte della lampadina e uno dall'altra. Uno dei due amperometri segna 0,3 A. Quanto segna l'altro?\n\nForse ti aspetti un numero più piccolo. Invece anche l'altro amperometro segna 0,3 A.\n\nLa lampadina non distrugge la carica. Ogni secondo, la quantità di carica che entra nella lampadina è uguale a quella che ne esce. In un unico anello, la corrente è uguale in tutti i punti.\n\nAllora che cosa prende la lampadina? Prende energia. Le sostanze chimiche nella pila forniscono questa energia. La carica in movimento trasferisce l'energia alla lampadina, e la lampadina emette luce e calore.\n\nDopo un lungo uso, le sostanze chimiche non riescono più a fornire abbastanza energia. Allora la lampadina si spegne. La carica elettrica non si è consumata."
+    },
+    {
+      "heading": "La tensione si misura tra due punti",
+      "body": "La tensione elettrica è la differenza di energia tra due punti di un circuito, per ogni unità di carica. Un'unità di carica è una quantità fissa di carica. La tensione si chiama anche differenza di potenziale (molti dicono «voltaggio»). Con una tensione più alta, ogni unità di carica riceve più energia dalla pila. Allora ogni unità di carica può dare più energia alla lampadina. La tensione si misura in volt (V).\n\nTra le due estremità di una pila c'è una tensione. Quando l'anello è chiuso, questa tensione fa muovere la carica. Molte pile stilo AA hanno una tensione di circa 1,5 V.\n\nUna pila ha un'estremità + (polo positivo) e un'estremità − (polo negativo). Per avere una tensione più alta, collega le pile in fila, una dopo l'altra. L'estremità + di una pila tocca l'estremità − della pila successiva. Così le tensioni si sommano.\n\nEsempio: due pile da 1,5 V sono collegate in questo modo.\n\n1,5 + 1,5 = 3\n\nLa tensione totale è 3 V. Una lampadina è più luminosa con due pile che con una. Ma una tensione troppo alta può bruciare la lampadina.\n\nIl voltmetro misura la tensione. La tensione è una differenza tra due punti, quindi il voltmetro deve toccare due punti.\n\nEsempio: Omar vuole misurare la tensione di una lampadina. L'anello resta chiuso. Un filo del voltmetro tocca un contatto di metallo della lampadina. L'altro filo del voltmetro tocca l'altro contatto.\n\nIn questo caso diciamo che il voltmetro è collegato ai capi della lampadina, cioè ai suoi due contatti.\n\nConfronta i due strumenti. L'amperometro va nell'anello. Il voltmetro va ai capi di una parte dell'anello."
+    },
+    {
+      "heading": "La stessa pila può dare correnti diverse",
+      "body": "La resistenza ti dice quanto è difficile per la corrente passare attraverso qualcosa. Si misura in ohm (Ω).\n\nSe la tensione resta uguale, più resistenza vuol dire meno corrente.\n\nEsempio: in un anello ci sono una pila, un amperometro e la lampadina P. L'amperometro segna 0,3 A. Poi la lampadina Q prende il posto della lampadina P. Adesso l'amperometro segna 0,1 A.\n\nLa pila è la stessa. La lampadina Q ha più resistenza della lampadina P, quindi la corrente è più piccola.\n\nQuesto esempio mostra che una pila non dà sempre la stessa corrente. La corrente dipende dalla tensione della pila e dalla resistenza di tutto il circuito.\n\nQuando attraverso una lampadina passa più corrente, quella lampadina è più luminosa.\n\nAnche i fili hanno una resistenza. Confronta fili dello stesso metallo. Se lo spessore è uguale, un filo più lungo ha più resistenza. Se la lunghezza è uguale, un filo più sottile ha più resistenza. La maggior parte dei fili di metallo ha più resistenza quando si scalda.\n\nAnche il materiale è importante. Un filo di ferro ha più resistenza di un filo di rame delle stesse dimensioni.\n\nLa resistenza spiega anche perché un voltmetro non deve stare nell'anello. Un voltmetro ha una resistenza molto alta. Nell'anello, il voltmetro renderebbe la corrente molto piccola, e la lampadina non si accenderebbe."
+    },
+    {
+      "heading": "In serie c'è un solo percorso, in parallelo più di uno",
+      "body": "Puoi collegare due lampadine a una pila in due modi. Qui le due lampadine sono dello stesso tipo. Con una sola lampadina, la corrente è 0,2 A.\n\nIn serie, le lampadine sono una dopo l'altra in un unico anello.\n\nLe due lampadine sono dello stesso tipo, e attraverso tutte e due passa la stessa corrente. Quindi le due lampadine sono ugualmente luminose. Ma due lampadine in un unico anello hanno più resistenza di una sola lampadina. Adesso la corrente è minore di 0,2 A. Ogni lampadina è meno luminosa di una lampadina collegata da sola.\n\nSe una lampadina si brucia, nel suo filo sottile c'è un'interruzione. Non c'è un altro percorso, quindi si spengono tutte e due le lampadine.\n\nIn parallelo, ogni lampadina ha un proprio percorso che la collega alle due estremità della pila. Ogni percorso si chiama ramo.\n\nAi capi di ogni lampadina c'è tutta la tensione della pila. Quindi ogni lampadina è luminosa più o meno come una lampadina collegata da sola. Le correnti nei rami si sommano.\n\n0,2 + 0,2 = 0,4\n\nAdesso la pila dà circa 0,4 A, non 0,2 A.\n\nSe una lampadina si brucia, l'interruzione è solo nel suo ramo. L'altra lampadina ha ancora un percorso completo, quindi resta accesa.\n\nAdesso puoi dire con i nomi giusti come sono collegati gli strumenti. L'amperometro è in serie. Il voltmetro è in parallelo con la parte che misura.\n\nQueste regole valgono per i circuiti semplici. La tensione di una pila reale diminuisce un po' quando la pila dà più corrente. Inoltre, alcune catene di luci hanno un componente in più, che chiude l'interruzione quando una lampadina si brucia."
+    },
+    {
+      "heading": "Un cortocircuito può causare ustioni e incendi",
+      "body": "Un cortocircuito è un percorso non voluto con pochissima resistenza. Pochissima resistenza può voler dire una corrente molto grande.\n\nEsempio: una pila tiene accesa una lampadina. Poi un filo scoperto, cioè senza rivestimento di plastica, tocca tutti e due i contatti della lampadina.\n\nIl filo scoperto è un percorso molto più facile di quello attraverso la lampadina. Quasi tutta la corrente passa attraverso il filo. Questa corrente è così grande che la tensione della pila diminuisce molto. Tra i contatti della lampadina non resta quasi più tensione, quindi la lampadina si spegne.\n\nMa la corrente non si è fermata. Adesso la pila dà una corrente molto grande. Il filo e la pila possono diventare molto caldi. Possono ustionarti o provocare un incendio. Alcune pile e alcune batterie possono perfino esplodere.\n\nAlcuni circuiti hanno un fusibile. Un fusibile ha un filo sottile che fonde quando la corrente è troppo grande. Così si crea un'interruzione, quindi la corrente si ferma.\n\nSegui queste regole quando lavori con le pile:\n\nUsa solo pile piccole, per esempio le stilo AA. Non usare mai la batteria di un'auto o di un telefono.\n\nPer prima cosa, collega i fili alla lampadina. Collega le pile al circuito solo alla fine.\n\nNon lasciare mai che un filo o qualsiasi altro oggetto di metallo colleghi direttamente le due estremità di una pila o di una batteria.\n\nCollega l'amperometro soltanto nell'anello. Non collegarlo mai direttamente alle due estremità di una pila o di una batteria.\n\nUsa una lampadina adatta alla tensione totale delle tue pile.\n\nSe un filo o una pila diventano caldi, lascia subito quello che hai in mano. Non toccare più nessun filo e nessuna pila del circuito. Se c'è un interruttore e puoi raggiungerlo senza pericolo, mettilo su «spento». Poi, in ogni caso, allontanati e avvisa un adulto. Non toccarli nemmeno per controllare se sono ancora caldi.\n\nNon fare mai esperimenti con le prese elettriche o con i fili elettrici di un edificio. La loro tensione è molto più alta della tensione di una pila piccola. Una scossa elettrica (o folgorazione) è una corrente che passa attraverso il tuo corpo. Una scossa può fermarti il cuore e causare ustioni profonde. I fili dentro un edificio restano pericolosi anche quando l'interruttore è su «spento». L'interruttore crea un'interruzione, ma il filo da un lato dell'interruzione è ancora collegato alla fonte di energia. Se tocchi quel filo, una corrente può passare attraverso il tuo corpo. Quindi non toccare mai un filo scoperto, né una presa rotta o senza copertura, nemmeno quando l'interruttore è su «spento»."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "In un anello ci sono una pila, una lampadina e un interruttore. Kofi sposta l'interruttore dall'altra parte della lampadina. La lampadina si accende di nuovo. Poi Kofi mette l'interruttore su «spento». Che cosa succede alla lampadina?",
+      "choices": ["Resta accesa, perché la corrente arriva prima alla lampadina.", "Si spegne, perché adesso nell'anello c'è un'interruzione.", "Diventa poco luminosa, perché funziona solo metà del circuito."],
+      "answer": 1,
+      "explanation": "Quando l'interruttore è su «spento», nell'anello c'è un'interruzione. Non importa da quale parte della lampadina si trovi l'interruzione. Senza un anello completo, non c'è corrente in nessuna parte dell'anello. Quindi la corrente non arriva prima alla lampadina, e metà circuito non può accendere la lampadina.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una pila, la lampadina 1 e la lampadina 2 sono in un unico anello. Nel filo tra la pila e la lampadina 1 la corrente è 0,4 A. Quanto vale la corrente nel filo tra la lampadina 2 e la pila?",
+      "choices": ["0 A", "0,2 A", "0,4 A"],
+      "answer": 2,
+      "explanation": "In un unico anello la corrente è uguale in tutti i punti, quindi è 0,4 A in ogni filo. Le lampadine prendono energia, ma non consumano la carica. Se hai scelto 0 A o 0,2 A, forse pensavi che le lampadine consumassero la corrente.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una lampadina è rimasta accesa per molte ore. Poi la sua pila ha smesso di funzionare. Perché?",
+      "choices": ["Nei fili non c'è più nessuna carica elettrica.", "Le sostanze chimiche non forniscono abbastanza energia.", "La pila ha perso tutta la corrente immagazzinata."],
+      "answer": 1,
+      "explanation": "Le sostanze chimiche nella pila forniscono energia, e la lampadina emette questa energia come luce e calore. Dopo un lungo uso, le sostanze chimiche non riescono più a fornire abbastanza energia. I fili hanno ancora la loro carica elettrica, perché una lampadina non consuma la carica. Una pila non immagazzina corrente, perché la corrente è carica che scorre.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un giocattolo ha bisogno di 7,5 V. Le sue pile sono da 1,5 V ciascuna. Le pile sono collegate in fila, + con −. Di quante pile ha bisogno il giocattolo?",
+      "choices": ["4", "5", "6"],
+      "answer": 1,
+      "explanation": "Le tensioni delle pile si sommano. Cinque pile danno 5 × 1,5 = 7,5, quindi il giocattolo ha bisogno di 5 pile. Quattro pile danno solo 4 × 1,5 = 6, quindi la tensione è troppo bassa. Sei pile danno 6 × 1,5 = 9, quindi la tensione è troppo alta. Se hai scelto 6, forse hai fatto una sottrazione: 7,5 − 1,5 = 6. Ma la domanda è quante volte 1,5 sta in 7,5.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Mei vuole misurare la corrente che passa attraverso una lampadina e la tensione della stessa lampadina. Come si devono collegare gli strumenti?",
+      "choices": ["Amperometro nell'anello, voltmetro ai capi della lampadina", "Amperometro ai capi della lampadina, voltmetro nell'anello", "Tutti e due nell'anello, uno da ogni lato della lampadina"],
+      "answer": 0,
+      "explanation": "La corrente deve passare attraverso l'amperometro, quindi l'amperometro va nell'anello. La tensione è una differenza tra due punti, quindi il voltmetro tocca tutti e due i contatti della lampadina. Mettere il voltmetro nell'anello è un errore. La resistenza del voltmetro è così alta che la lampadina non si accenderebbe. Anche mettere l'amperometro ai capi della lampadina è un errore. In questo caso la corrente nell'amperometro non è la corrente che passa attraverso la lampadina.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una lampadina in un anello è poco luminosa. Nell'anello sostituisci un filo lungo con un altro filo dello stesso metallo. Quale filo nuovo può rendere più luminosa la lampadina?",
+      "choices": ["Un filo più lungo, con lo stesso spessore di quello vecchio", "Un filo più sottile, con la stessa lunghezza di quello vecchio", "Un filo più spesso, con la stessa lunghezza di quello vecchio"],
+      "answer": 2,
+      "explanation": "Un filo più spesso ha meno resistenza. La pila è la stessa, quindi meno resistenza vuol dire più corrente, e la lampadina è più luminosa. Un filo più lungo o un filo più sottile ha più resistenza. Con uno di questi due fili, la corrente sarebbe più piccola e la lampadina sarebbe ancora meno luminosa.",
+      "reviewed": false
+    },
+    {
+      "prompt": "In un anello ci sono una pila, un amperometro e una sola lampadina. L'amperometro segna 0,5 A. Poi si aggiunge una seconda lampadina allo stesso anello, in serie. Quanto segna adesso l'amperometro?",
+      "choices": ["Meno di 0,5 A", "Esattamente 0,5 A", "Più di 0,5 A"],
+      "answer": 0,
+      "explanation": "La seconda lampadina aggiunge resistenza all'anello. La pila è la stessa, quindi più resistenza vuol dire meno corrente. Se hai scelto esattamente 0,5 A, ricorda che una pila non dà sempre la stessa corrente. La corrente fornita dalla pila sarebbe maggiore di 0,5 A se la seconda lampadina avesse un proprio ramo, in parallelo.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Dieci lampadine semplici sono in serie con una batteria. Si spengono tutte e dieci nello stesso momento. La batteria e i fili funzionano ancora. Qual è il numero più piccolo di lampadine bruciate che può far spegnere tutte e dieci le lampadine?",
+      "choices": ["Una", "Cinque", "Dieci"],
+      "answer": 0,
+      "explanation": "In serie c'è un solo percorso. Una lampadina bruciata crea un'interruzione in quel percorso, quindi la corrente si ferma in tutte e dieci le lampadine. Le altre nove lampadine potrebbero essere ancora intatte. Se hai scelto cinque, forse pensavi che dovesse bruciarsi la metà delle lampadine. Se hai scelto dieci, forse pensavi che ogni lampadina fosse separata dalle altre. Le lampadine in parallelo si comportano così.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Due lampadine sono in parallelo con una pila. La corrente è 0,2 A nella lampadina 1 e 0,3 A nella lampadina 2. Poi la lampadina 2 si brucia. Quanta corrente dà adesso la pila, più o meno?",
+      "choices": ["0 A", "0,2 A", "0,5 A"],
+      "answer": 1,
+      "explanation": "All'inizio la pila dà 0,2 + 0,3 = 0,5 A. Quando la lampadina 2 si brucia, solo nel suo ramo c'è un'interruzione. La lampadina 1 ha ancora un percorso completo, quindi la pila dà circa 0,2 A. Se hai scelto 0,5 A, forse pensavi che una pila desse sempre la stessa corrente. Se hai scelto 0 A, forse pensavi a lampadine in serie.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una pila stilo AA è in una borsa con una lunga chiave di metallo. La chiave tocca tutte e due le estremità della pila nello stesso momento. Che cosa succede?",
+      "choices": ["Non passa corrente, perché nel percorso non c'è una lampadina.", "Passa una corrente piccola, perché la chiave è un percorso corto.", "Passa una corrente grande, perché la chiave ha poca resistenza."],
+      "answer": 2,
+      "explanation": "La chiave è di metallo, quindi collega le due estremità della pila. Questo è un cortocircuito. C'è pochissima resistenza, quindi la corrente è grande, e la pila può diventare molto calda. La corrente può passare anche se nel percorso non c'è una lampadina. Anzi, senza una lampadina c'è meno resistenza, quindi la corrente è più grande. Un percorso corto non vuol dire una corrente piccola. Tieni le pile lontano da chiavi e monete.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "US Department of Energy, DOE Fundamentals Handbook: Electrical Science, volume 1 of 4, PDF pages 33, 34, 38, 112 to 119, 125, 138, 145 and 162 to 165. https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1011-92_VOL1.pdf",
+    "US Department of Energy, DOE Fundamentals Handbook: Electrical Science, volume 2 of 4, PDF pages 52, 58 and 60 to 62. https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1011-92_VOL2.pdf",
+    "US Department of Energy, DOE Fundamentals Handbook: Electrical Science, volume 4 of 4, PDF pages 77, 78, 80 to 82 and 86. https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1011-92_VOL4.pdf",
+    "US Department of Energy, How Do Holiday Lights Work?, sections on parallel and series lights, and on shunts and fuses. https://www.energy.gov/articles/how-do-holiday-lights-work",
+    "From siyavula.com: Siyavula, Natural Sciences Grade 8, chapter 10, Energy transfer in electrical systems, section 10.1. https://www.siyavula.com/read/za/natural-sciences/grade-8/energy-transfer-in-electrical-systems/10-energy-transfer-in-electrical-systems",
+    "From siyavula.com: Siyavula, Natural Sciences Grade 9, chapter 17, Resistance, section 17.1. https://www.siyavula.com/read/za/natural-sciences/grade-9/resistance/17-resistance",
+    "From siyavula.com: Siyavula, Natural Sciences Grade 9, chapter 22, Energy and Change Glossary, entries for voltage and short circuit. https://www.siyavula.com/read/za/natural-sciences/grade-9/energy-and-change-glossary/22-energy-and-change-glossary",
+    "US National Institute of Standards and Technology (NIST), Ampere: Introduction. https://www.nist.gov/si-redefinition/ampere-introduction",
+    "NASA Glenn Research Center, Resistors in Parallel. https://www.grc.nasa.gov/WWW/K-12/airplane/ohmrpar.html",
+    "NASA, Engineering Design Challenge: Moon Munchies, Lesson 3, PDF pages 7 and 10. https://www.nasa.gov/wp-content/uploads/2009/07/326864main_moon_munchies_lesson_3.pdf",
+    "Department for Education, England, Biology, chemistry and physics GCSE subject content, Electricity, PDF page 40. https://assets.publishing.service.gov.uk/media/5cd2b951ed915d50c208b4d5/GCSE_single_science_updated_May_2019.pdf",
+    "Department for Education, England, National curriculum in England: science programmes of study, Year 4 Electricity, Year 6 Electricity and Key stage 3 Current electricity. https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+    "UK Health and Safety Executive, Electrical injuries. https://www.hse.gov.uk/electricity/injuries.htm",
+    "U.S. Environmental Protection Agency, Frequent Questions on Lithium-Ion Batteries, last updated April 14, 2026. https://www.epa.gov/recycle/frequent-questions-lithium-ion-batteries",
+    "U.S. Environmental Protection Agency, Used Lithium-Ion Batteries, last updated March 20, 2026. https://www.epa.gov/recycle/used-lithium-ion-batteries",
+    "The Siyavula pages are under a Creative Commons Attribution License. We used their facts and wrote our own words.",
+    "Contains public sector information licensed under the Open Government Licence v3.0.",
+    "Contains public sector information published by the Health and Safety Executive and licensed under the Open Government Licence.",
+    "Uses information from NASA pages. NASA has not checked this lesson."
+  ]
+}

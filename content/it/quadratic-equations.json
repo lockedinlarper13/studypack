@@ -1,0 +1,113 @@
+{
+  "formatVersion": 2,
+  "id": "quadratic-equations-it",
+  "translationOf": "quadratic-equations",
+  "title": "Equazioni di secondo grado",
+  "language": "it",
+  "subject": "Matematica",
+  "level": "Dai 14 ai 16 anni",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "Un'equazione di secondo grado contiene x²",
+      "body": "x² vuol dire x × x, cioè x moltiplicato per x. Si legge «x al quadrato». Se x è 5, allora x² è 5 × 5 = 25.\n\nUn'equazione di secondo grado (o quadratica) contiene x², ma nessuna potenza di x più alta di x². Per esempio, non contiene x³, cioè tre x moltiplicate tra loro. Questa è un'equazione di secondo grado.\nx² − 7x + 12 = 0\n«7x» vuol dire 7 × x, e «−x» vuol dire −1 × x.\n\nRisolvere l'equazione vuol dire trovare tutti i numeri che, al posto di x, la rendono vera. Proviamo alcuni numeri nel membro di sinistra (o primo membro), cioè nella parte a sinistra del segno =.\n\nSe x = 3, ottieni 3² − 7 × 3 + 12 = 9 − 21 + 12 = 0. L'equazione è vera, quindi 3 è una soluzione.\nSe x = 4, ottieni 4² − 7 × 4 + 12 = 16 − 28 + 12 = 0. L'equazione è vera, quindi anche 4 è una soluzione.\nSe x = 5, ottieni 5² − 7 × 5 + 12 = 25 − 35 + 12 = 2. Il risultato non è 0, quindi 5 non è una soluzione.\n\nUn'equazione come 2x + 6 = 0 ha una sola soluzione. Un'equazione di secondo grado può averne due. Può anche averne una sola, o nessuna. Non ne ha mai più di due.\n\nLe soluzioni di un'equazione si chiamano anche radici. Qui le chiamiamo sempre soluzioni, così non le confondi con le radici quadrate."
+    },
+    {
+      "heading": "Un'equazione come x² = 49 ha due soluzioni",
+      "body": "Le equazioni di secondo grado più facili contengono soltanto x² e un numero.\n\nx² = 49\n\n7 × 7 = 49, quindi x = 7 è una soluzione. Ma ce n'è un'altra. Se moltiplichi un numero negativo per un numero negativo, il risultato è positivo.\n(−7) × (−7) = 49\nQuindi anche x = −7 è una soluzione. Scriviamo x = 7 oppure x = −7. I numeri che al quadrato danno 49 sono due, 7 e −7. Il segno √ (radice quadrata), però, indica soltanto quello non negativo, quindi √49 = 7.\n\nNon dimenticare la soluzione negativa.\n\nE se l'equazione è x² = −9? Un numero moltiplicato per sé stesso non dà mai un risultato negativo. Quindi non va bene nessun numero della retta dei numeri, cioè nessun numero reale. L'equazione non ha soluzioni reali. In questa lezione cerchiamo soltanto le soluzioni reali."
+    },
+    {
+      "heading": "Se un prodotto è 0, almeno uno dei fattori è 0",
+      "body": "Quando moltiplichi dei numeri, il risultato si chiama prodotto. I numeri che moltiplichi si chiamano fattori. Se il prodotto di due numeri è 0, allora almeno uno dei due numeri deve essere 0. Questa regola ci aiuta a risolvere le equazioni di secondo grado.\n\n(x − 3)(x − 4) = 0\n\nQuesta è l'equazione della prima sezione, scritta in un altro modo. Per moltiplicare le due parentesi, moltiplica ogni parte della prima per ogni parte della seconda. Tieni conto dei segni.\nx² − 4x − 3x + 12 = x² − 7x + 12\n\nTra le due parentesi non c'è nessun segno, quindi si moltiplicano. Il prodotto è 0, quindi almeno una delle due parentesi deve essere 0.\nx − 3 = 0, quindi x = 3\noppure\nx − 4 = 0, quindi x = 4\n\nFai attenzione ai segni. Dalla parentesi (x − 3) ottieni +3, perché 3 − 3 = 0. Se invece la parentesi è (x + 2), ottieni −2, perché −2 + 2 = 0.\n\nQuesta regola vale soltanto con 0. Molte coppie di numeri hanno come prodotto 6, per esempio 1 e 6, oppure 2 e 3. Quindi (x − 3)(x − 4) = 6 non ti dice quanto vale ciascuna parentesi. In questo caso, prima moltiplica le parentesi. Poi sottrai 6 da entrambi i membri, così il membro di destra è 0."
+    },
+    {
+      "heading": "Per scomporre in fattori, cerca due numeri",
+      "body": "Scomporre in fattori (o fattorizzare) vuol dire scrivere un'espressione come prodotto. Poi puoi usare la regola del prodotto uguale a 0.\n\nx² + 8x + 15 = 0\n\nGuarda il 15, che è senza x, e l'8, che è davanti a x. Cerca due numeri che moltiplicati danno 15 e sommati danno 8.\n1 e 15 moltiplicati danno 15, ma sommati danno 16. No.\n3 e 5 moltiplicati danno 15 e sommati danno 8. Sì.\n\nQuindi (x + 3)(x + 5) = 0, e x = −3 oppure x = −5.\nControlla la soluzione x = −3. Ottieni (−3)² + 8 × (−3) + 15 = 9 − 24 + 15 = 0. La soluzione è corretta.\n\nFai attenzione quando l'ultimo numero è negativo.\nx² − 2x − 8 = 0\nIl prodotto è −8, quindi un numero è positivo e l'altro è negativo. La somma è −2.\n2 e −4 moltiplicati danno −8 e sommati danno −2. Sì.\nQuindi (x + 2)(x − 4) = 0, e x = −2 oppure x = 4.\n\nSe l'equazione è x² + 4x = 21, prima sottrai 21 da entrambi i membri.\nx² + 4x − 21 = 0\nI due numeri sono 7 e −3. Quindi (x + 7)(x − 3) = 0, e x = −7 oppure x = 3.\n\nProva questo metodo quando davanti a x² non c'è né un numero né un segno meno. Se invece trovi 2x² o 3x², usa la formula della prossima sezione."
+    },
+    {
+      "heading": "La formula risolutiva vale per tutte le equazioni di secondo grado",
+      "body": "A volte non riesci a trovare i due numeri. Allora usa la formula risolutiva.\n\nPrima scrivi l'equazione nella forma ax² + bx + c = 0. Qui a, b e c sono numeri, e a non è 0. Poi usa questa formula.\nx = (−b ± √(b² − 4ac)) : (2a)\n\nIl segno ± si legge «più o meno», ma qui non vuol dire «circa». Fai il calcolo due volte, una volta con + e una volta con −. Il segno √ indica la radice quadrata, che non è mai negativa. 4ac vuol dire 4 × a × c, e 2a vuol dire 2 × a. Se davanti a x² non c'è né un numero né un segno meno, a è 1.\n\nEsempio: risolvi 2x² + 7x − 4 = 0. Qui a = 2, b = 7 e c = −4.\nb² − 4ac = 49 − 4 × 2 × (−4) = 49 + 32 = 81\n√81 = 9\n2a = 2 × 2 = 4\nx = (−7 + 9) : 4 = 0,5\nx = (−7 − 9) : 4 = −4\n\nFai attenzione ai segni. Se b è −5, allora −b è 5. E b² è 25, non −25, perché un quadrato non è mai negativo.\n\nLa parte b² − 4ac si chiama discriminante (Δ, si legge «delta»). Ti dice quante soluzioni reali ci sono.\nSe b² − 4ac è maggiore di 0, ci sono due soluzioni reali.\nSe b² − 4ac è uguale a 0, c'è una sola soluzione reale. (Molti libri dicono «due soluzioni coincidenti».)\nSe b² − 4ac è minore di 0, non ci sono soluzioni reali, perché un numero negativo non ha una radice quadrata reale."
+    },
+    {
+      "heading": "In un problema pratico, chiediti quale soluzione ha senso",
+      "body": "Un giardino ha la forma di un rettangolo. La lunghezza supera la larghezza di 3 metri. L'area è di 40 metri quadrati. Quanto è largo il giardino?\n\nChiama x la larghezza in metri. Allora la lunghezza è x + 3. L'area è x(x + 3), cioè la larghezza moltiplicata per la lunghezza.\nx(x + 3) = 40\nx² + 3x = 40\nx² + 3x − 40 = 0\n\nCerca due numeri che moltiplicati danno −40 e sommati danno 3. Sono 8 e −5.\n(x + 8)(x − 5) = 0\nQuindi x = −8 oppure x = 5.\n\nTutti e due i numeri sono soluzioni dell'equazione. Ma una larghezza non può essere di −8 metri. Quindi il giardino è largo 5 metri ed è lungo 5 + 3 = 8 metri.\n\nControlla l'area. Ottieni 5 × 8 = 40, quindi la risposta è corretta.\n\nFai sempre due controlli. Il numero è una soluzione dell'equazione? Il numero ha senso nel problema?"
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Quale di queste è un'equazione di secondo grado?",
+      "choices": ["2x + 6 = 0", "x² + 6x = 0", "x + 6² = 0"],
+      "answer": 1,
+      "explanation": "Un'equazione di secondo grado contiene x² e nessuna potenza di x più alta di x². Soltanto x² + 6x = 0 contiene x². Nell'equazione x + 6² = 0, il numero elevato al quadrato è 6, non x. Infatti 6² è soltanto il numero 36. In 2x + 6 = 0, «2x» vuol dire 2 × x, non x × x.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Quali sono le soluzioni di x² = 64?",
+      "choices": ["Soltanto x = 8", "x = 32 oppure x = −32", "x = 8 oppure x = −8"],
+      "answer": 2,
+      "explanation": "8 × 8 = 64, e anche (−8) × (−8) = 64. Quindi le soluzioni sono due. Se scrivi soltanto 8, dimentichi la soluzione negativa. Se dividi 64 per 2, ottieni 32, ma x² vuol dire x × x, non 2 × x.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Quali sono le soluzioni di (x + 3)(x − 7) = 0?",
+      "choices": ["x = −3 oppure x = 7", "x = 3 oppure x = −7", "x = 3 oppure x = 7"],
+      "answer": 0,
+      "explanation": "Almeno una delle due parentesi deve essere 0. Da x + 3 = 0 ottieni x = −3, e da x − 7 = 0 ottieni x = 7. Il segno cambia, perché ti serve il numero che rende la parentesi uguale a 0. Prova il valore x = 3. Ottieni (3 + 3) × (3 − 7) = 6 × (−4) = −24, che non è 0.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Quale di questi prodotti è uguale a x² + 7x + 12?",
+      "choices": ["(x + 7)(x + 12)", "(x + 2)(x + 6)", "(x + 3)(x + 4)"],
+      "answer": 2,
+      "explanation": "Ti servono due numeri che moltiplicati danno 12 e sommati danno 7. Sono 3 e 4, perché 3 × 4 = 12 e 3 + 4 = 7. Anche 2 e 6 moltiplicati danno 12, ma sommati danno 8. Non puoi semplicemente mettere 7 e 12 nelle parentesi, perché moltiplicati danno 84.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Risolvi x² − x − 20 = 0.",
+      "choices": ["x = −5 oppure x = 4", "x = 5 oppure x = −4", "x = 1 oppure x = 20"],
+      "answer": 1,
+      "explanation": "«−x» vuol dire −1 × x. Quindi ti servono due numeri che moltiplicati danno −20 e sommati danno −1. Sono −5 e 4. Quindi (x − 5)(x + 4) = 0, e x = 5 oppure x = −4. Controlla la soluzione x = 5. Ottieni 25 − 5 − 20 = 0. Se prendi −5 e 4 come soluzioni, dimentichi che i segni cambiano. Prova anche il valore x = 1. Ottieni 1 − 1 − 20 = −20, che non è 0.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Omar deve risolvere x(x − 4) = 12. Omar scrive: «x = 12 oppure x − 4 = 12». Qual è l'errore?",
+      "choices": ["Questo passaggio vale soltanto quando il prodotto è 0", "La seconda parte dovrebbe essere x + 4 = 12", "Non c'è nessun errore, quindi x è 12 oppure 16"],
+      "answer": 0,
+      "explanation": "Se un prodotto è 0, almeno uno dei fattori deve essere 0. Ma 12 può essere 2 × 6, oppure 3 × 4, oppure il prodotto di molte altre coppie. Quindi Omar deve prima scrivere x² − 4x − 12 = 0. Scomponi in fattori e ottieni (x − 6)(x + 2) = 0, quindi x = 6 oppure x = −2. Prova il valore x = 12. Ottieni 12 × (12 − 4) = 12 × 8 = 96, non 12.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Guarda l'equazione 2x² − 5x + 2 = 0. Quanto vale b² − 4ac?",
+      "choices": ["41", "9", "−41"],
+      "answer": 1,
+      "explanation": "Qui a = 2, b = −5 e c = 2. Allora b² è (−5) × (−5) = 25, e 4ac è 4 × 2 × 2 = 16. Quindi il risultato è 25 − 16 = 9. Se aggiungi 16 invece di sottrarlo, ottieni 41. Se usi −25 al posto di b², ottieni −41, ma un quadrato non è mai negativo.",
+      "reviewed": false
+    },
+    {
+      "prompt": "In un'equazione di secondo grado, b² − 4ac è uguale a −8. Quante soluzioni reali ha l'equazione?",
+      "choices": ["Due, perché nella formula c'è ±", "Una, perché c'è un solo valore", "Nessuna, perché −8 non ha una radice quadrata reale"],
+      "answer": 2,
+      "explanation": "Nella formula serve la radice quadrata di b² − 4ac. Un numero moltiplicato per sé stesso non dà mai un risultato negativo, quindi −8 non ha una radice quadrata reale. Il segno ± dà due soluzioni reali soltanto quando b² − 4ac è maggiore di 0. C'è una sola soluzione reale soltanto quando b² − 4ac è uguale a 0.",
+      "reviewed": false
+    },
+    {
+      "prompt": "In un rettangolo, la lunghezza supera la larghezza di 2 metri. L'area è di 35 metri quadrati. Chiama x la larghezza in metri. L'equazione x² + 2x − 35 = 0 ha le soluzioni 5 e −7. Quanto è largo il rettangolo?",
+      "choices": ["5 metri", "7 metri", "−7 metri"],
+      "answer": 0,
+      "explanation": "Una larghezza non può essere negativa, quindi qui −7 non ha senso. Il rettangolo è largo 5 metri. È lungo 5 + 2 = 7 metri, e 5 × 7 = 35. Quindi 7 metri è la lunghezza, non la larghezza.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Il numero 4 è una soluzione di x² + 2x − 24 = 0?",
+      "choices": ["Sì, perché il membro di sinistra è 0 quando x è 4", "No, perché il membro di sinistra è −8 quando x è 4", "No, perché le soluzioni devono essere sempre negative"],
+      "answer": 0,
+      "explanation": "Scrivi 4 al posto di x. Ottieni 4² + 2 × 4 − 24 = 16 + 8 − 24 = 0. Quindi 4 è una soluzione. Se usi 8 al posto di 4², ottieni −8, ma 4² è 4 × 4 = 16. Le soluzioni possono essere positive, negative o uguali a 0. Qui l'altra soluzione è −6.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "From siyavula.com: Everything Maths Grade 10 Mathematics, chapter 4, sections 4.3 Solving quadratic equations and 4.5 Word problems. https://www.siyavula.com/downloads/books/maths/Gr10_Mathematics_Learner_Eng_CC-BY.epub (CC BY 4.0)",
+    "From siyavula.com: Everything Maths Grade 11 Mathematics, chapter 2, sections 2.1 Revision, 2.3 Quadratic formula and 2.6 Nature of roots, and the chapter summary. https://www.siyavula.com/downloads/books/maths/Gr11_Mathematics_Learner_Eng_CC-BY.epub (CC BY 4.0)",
+    "The Everything Maths books are by Siyavula Education and are free to download at www.siyavula.com. They are under a Creative Commons Attribution License. We used their facts and wrote our own words."
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "formatVersion": 2,
+  "id": "quadratic-equations-es",
+  "translationOf": "quadratic-equations",
+  "title": "Ecuaciones cuadráticas",
+  "language": "es",
+  "subject": "Matemáticas",
+  "level": "De 14 a 16 años",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "Una ecuación cuadrática tiene x²",
+      "body": "En esta lección usamos el signo · para multiplicar y el signo : para dividir. En algunos países se usan × y ÷.\n\nx² significa x · x. Se lee «x al cuadrado». Si x es 5, entonces x² es 5 · 5 = 25.\n\nUna ecuación cuadrática (o de segundo grado) tiene x². Pero no tiene ninguna potencia de x mayor que x², como x³ (x · x · x). Aquí tienes una:\nx² − 7x + 12 = 0\n«7x» significa 7 · x. «−x» significa −1 · x.\n\nResolver la ecuación significa encontrar todos los valores de x que la hacen verdadera. Vamos a probar algunos números.\n\nCon x = 3 obtienes 9 − 21 + 12 = 0. La ecuación es verdadera, así que 3 es una solución.\nCon x = 4 obtienes 16 − 28 + 12 = 0. La ecuación es verdadera, así que 4 también es una solución.\nCon x = 5 obtienes 25 − 35 + 12 = 2. El resultado no es 0, así que 5 no es una solución.\n\nUna ecuación como 2x + 6 = 0 tiene una sola solución. Una ecuación cuadrática puede tener dos. También puede tener una, o ninguna. Nunca tiene más de dos.\n\nLas soluciones también se llaman raíces de la ecuación. Aquí siempre decimos «soluciones», porque una raíz cuadrada es otra cosa."
+    },
+    {
+      "heading": "Una raíz cuadrada puede ser positiva o negativa",
+      "body": "Las ecuaciones cuadráticas más fáciles solo tienen x² y un número.\n\nx² = 49\n\n7 · 7 = 49, así que x = 7 es una solución. Pero hay otra más. Un número negativo multiplicado por un número negativo da un resultado positivo:\n(−7) · (−7) = 49\nPor eso, x = −7 también es una solución. Escribimos x = 7 o x = −7. Estos números son las dos raíces cuadradas de 49.\n\nNo olvides la raíz cuadrada negativa.\n\n¿Y qué pasa con x² = −9? Un número multiplicado por sí mismo nunca da un resultado negativo. Por eso, ningún número de la recta numérica sirve. Decimos que la ecuación no tiene soluciones reales. En esta lección solo buscamos soluciones reales."
+    },
+    {
+      "heading": "Si un producto es 0, al menos uno de sus factores es 0",
+      "body": "Cuando multiplicas números, el resultado se llama producto. Los números que multiplicas se llaman factores. Si el producto de dos números es 0, entonces al menos uno de los dos tiene que ser 0. Esto nos ayuda a resolver ecuaciones cuadráticas.\n\n(x − 3)(x − 4) = 0\n\nEsta es la ecuación de la primera sección, escrita de otra manera. Para multiplicar los dos paréntesis, multiplica cada parte del primero por cada parte del segundo:\nx² − 4x − 3x + 12 = x² − 7x + 12\n\nLos dos paréntesis están escritos uno junto al otro, así que los multiplicamos. Al menos uno de los dos tiene que ser 0.\nx − 3 = 0, así que x = 3\no bien\nx − 4 = 0, así que x = 4\n\nFíjate en los signos. El paréntesis (x − 3) da la solución +3. El paréntesis (x + 2) da la solución −2, porque −2 + 2 = 0.\n\nEsto solo funciona con el 0. Hay muchas parejas de números cuyo producto es 6, como 1 y 6, o 2 y 3. Por eso, (x − 3)(x − 4) = 6 no te permite saber cuánto vale cada paréntesis. Primero multiplica los paréntesis. Después, resta 6 en los dos lados, para que el lado derecho sea 0."
+    },
+    {
+      "heading": "Para factorizar, busca dos números",
+      "body": "Factorizar (o descomponer en factores) significa escribir algo como un producto. Después puedes usar la regla del 0.\n\nx² + 8x + 15 = 0\n\nBusca dos números que multiplicados den 15 y sumados den 8.\n1 y 15: la suma es 16. No sirven.\n3 y 5: la suma es 8. Sí sirven.\n\nEntonces (x + 3)(x + 5) = 0, así que x = −3 o x = −5.\nCompruébalo con x = −3. Obtienes 9 − 24 + 15 = 0. Es correcto.\n\nTen cuidado cuando el último número es negativo.\nx² − 2x − 8 = 0\nEl producto es −8, así que un número es positivo y el otro es negativo. La suma es −2.\nPrueba con 2 y con −4. El producto es −8 y la suma es −2. Sí sirven.\nEntonces (x + 2)(x − 4) = 0, así que x = −2 o x = 4.\n\nSi la ecuación es x² + 4x = 21, primero resta 21 en los dos lados:\nx² + 4x − 21 = 0\nUno de los números es 7 y el otro es −3. Entonces (x + 7)(x − 3) = 0, así que x = −7 o x = 3.\n\nPrueba este método cuando x² no tenga delante ningún número ni el signo menos. Para 2x² o 3x², usa la fórmula de la sección siguiente."
+    },
+    {
+      "heading": "La fórmula general sirve para todas las ecuaciones cuadráticas",
+      "body": "A veces no puedes encontrar los dos números. Entonces usa la fórmula general (o fórmula cuadrática).\n\nPrimero escribe la ecuación en la forma ax² + bx + c = 0. Las letras a, b y c representan números. La letra a no puede ser 0. Entonces:\nx = (−b ± √(b² − 4ac)) : (2a)\n\nEl signo ± significa «más o menos». Haz la cuenta una vez con + y otra vez con −. El signo √ significa la raíz cuadrada que no es negativa. «4ac» significa 4 · a · c. «2a» significa 2 · a. Si x² no tiene delante ningún número ni el signo menos, entonces a = 1.\n\nEjemplo: Resuelve 2x² + 7x − 4 = 0. Aquí a = 2, b = 7, c = −4.\nb² − 4ac = 49 − 4 · 2 · (−4) = 49 + 32 = 81\n√81 = 9\n2a = 2 · 2 = 4\nCon el signo + obtienes x = (−7 + 9) : 4 = 0,5. (En algunos países, este decimal se escribe 0.5).\nCon el signo − obtienes x = (−7 − 9) : 4 = −4.\n\nTen cuidado con los signos. Si b es −5, entonces −b es 5. Y b² es 25, no −25.\n\nLa parte b² − 4ac de la fórmula (el discriminante) indica cuántas soluciones reales hay.\nSi es mayor que 0, hay dos.\nSi es igual a 0, hay una.\nSi es menor que 0, no hay ninguna, porque un número negativo no tiene raíz cuadrada real."
+    },
+    {
+      "heading": "En un problema de la vida diaria, pregúntate qué solución tiene sentido",
+      "body": "Un jardín tiene forma de rectángulo. Su largo mide 3 metros más que su ancho. Su área es de 40 metros cuadrados. ¿Cuánto mide el ancho?\n\nLlama x al ancho. Entonces, el largo es x + 3.\nx · (x + 3) = 40\nx² + 3x = 40\nx² + 3x − 40 = 0\n\nBusca dos números que multiplicados den −40 y sumados den 3. Uno es 8 y el otro es −5.\n(x + 8)(x − 5) = 0\nEntonces, x = −8 o x = 5.\n\nLos dos números son soluciones de la ecuación. Pero un ancho no puede medir −8 metros. Por eso, el ancho mide 5 metros, y el largo mide 5 + 3 = 8 metros.\n\nComprueba el área. Obtienes 5 · 8 = 40. Es correcto.\n\nHaz siempre dos comprobaciones. ¿El número es una solución de la ecuación? ¿Tiene sentido en el problema?"
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "¿Cuál de estas es una ecuación cuadrática?",
+      "choices": ["2x + 6 = 0", "x² + 6x = 0", "x + 6² = 0"],
+      "answer": 1,
+      "explanation": "Una ecuación cuadrática tiene x², y no tiene ninguna potencia de x mayor que x². Solo x² + 6x = 0 tiene x². En x + 6² = 0, el número elevado al cuadrado es el 6, no x. Ese 6² es simplemente el número 36. 2x significa 2 · x, no x · x.",
+      "reviewed": false
+    },
+    {
+      "prompt": "¿Cuáles son las soluciones de x² = 64?",
+      "choices": ["Solo x = 8", "x = 32 o x = −32", "x = 8 o x = −8"],
+      "answer": 2,
+      "explanation": "8 · 8 = 64. También (−8) · (−8) = 64. Por eso hay dos soluciones. Si escribes solo 8, pierdes la solución negativa. Obtienes 32 si divides 64 entre 2, pero x² significa x · x, no 2 · x.",
+      "reviewed": false
+    },
+    {
+      "prompt": "¿Cuáles son las soluciones de (x + 3)(x − 7) = 0?",
+      "choices": ["x = −3 o x = 7", "x = 3 o x = −7", "x = 3 o x = 7"],
+      "answer": 0,
+      "explanation": "Al menos uno de los paréntesis tiene que ser 0. De x + 3 = 0 obtienes x = −3. De x − 7 = 0 obtienes x = 7. El signo cambia, porque necesitas el número que hace que el paréntesis sea 0. Prueba con x = 3. Obtienes (3 + 3) · (3 − 7) = −24, que no es 0.",
+      "reviewed": false
+    },
+    {
+      "prompt": "¿Cuál de estas expresiones es igual a x² + 7x + 12?",
+      "choices": ["(x + 7)(x + 12)", "(x + 2)(x + 6)", "(x + 3)(x + 4)"],
+      "answer": 2,
+      "explanation": "Necesitas dos números que multiplicados den 12 y sumados den 7. Son 3 y 4, porque el producto es 3 · 4 = 12 y la suma es 3 + 4 = 7. Los números 2 y 6 multiplicados dan 12, pero sumados dan 8. No puedes poner simplemente 7 y 12 en los paréntesis, porque su producto es 84, no 12.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Resuelve x² − x − 20 = 0.",
+      "choices": ["x = −5 o x = 4", "x = 5 o x = −4", "x = 1 o x = 20"],
+      "answer": 1,
+      "explanation": "«−x» significa −1 · x. Por eso, los dos números multiplicados dan −20 y sumados dan −1. Uno es −5 y el otro es 4. Entonces (x − 5)(x + 4) = 0, así que x = 5 o x = −4. Compruébalo con x = 5. Obtienes 25 − 5 − 20 = 0. Si elegiste x = −5 o x = 4, olvidaste que los signos cambian. Prueba con x = 1. Obtienes 1 − 1 − 20 = −20, no 0.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Omar tiene que resolver x(x − 4) = 12. Omar escribe lo siguiente: «x = 12 o x − 4 = 12». ¿Cuál es el error?",
+      "choices": ["Este paso solo funciona cuando el producto es 0", "La segunda parte debería ser x + 4 = 12", "No hay ningún error, así que x es 12 o 16"],
+      "answer": 0,
+      "explanation": "Si un producto es 0, al menos uno de sus factores tiene que ser 0. Pero 12 puede ser 2 · 6, o también 3 · 4, o el producto de muchas otras parejas. Por eso, Omar tiene que escribir primero x² − 4x − 12 = 0. Esto es (x − 6)(x + 2) = 0, así que x = 6 o x = −2. Prueba con x = 12. Obtienes 12 · 8 = 96, no 12.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Mira la ecuación 2x² − 5x + 2 = 0. ¿Cuánto vale b² − 4ac?",
+      "choices": ["41", "9", "−41"],
+      "answer": 1,
+      "explanation": "Aquí a = 2, b = −5, c = 2. El valor de b² es (−5) · (−5) = 25, y el valor de 4ac es 4 · 2 · 2 = 16. Entonces, el resultado es 25 − 16 = 9. Obtienes 41 si sumas 16. Obtienes −41 si usas −25 como valor de b², pero el cuadrado de un número nunca es negativo.",
+      "reviewed": false
+    },
+    {
+      "prompt": "En una ecuación cuadrática, b² − 4ac = −8. ¿Cuántas soluciones reales tiene?",
+      "choices": ["Dos, porque la fórmula tiene el signo ±", "Una, porque hay un solo valor", "Ninguna, porque −8 no tiene raíz cuadrada real"],
+      "answer": 2,
+      "explanation": "En la fórmula necesitas la raíz cuadrada de b² − 4ac. Un número multiplicado por sí mismo nunca da un resultado negativo, así que −8 no tiene raíz cuadrada real. El signo ± da dos soluciones reales solo cuando b² − 4ac es mayor que 0. Hay una sola solución solo cuando es igual a 0.",
+      "reviewed": false
+    },
+    {
+      "prompt": "El largo de un rectángulo mide 2 metros más que su ancho. Su área es de 35 metros cuadrados. Llama x al ancho en metros. La ecuación x² + 2x − 35 = 0 tiene dos soluciones. Una es 5 y la otra es −7. ¿Cuánto mide el ancho del rectángulo?",
+      "choices": ["5 metros", "7 metros", "−7 metros"],
+      "answer": 0,
+      "explanation": "Un ancho no puede ser negativo, así que −7 no tiene sentido aquí. El ancho mide 5 metros. El largo mide 5 + 2 = 7 metros, y el área es 5 · 7 = 35. Por eso, 7 metros es el largo, no el ancho.",
+      "reviewed": false
+    },
+    {
+      "prompt": "¿Es x = 4 una solución de x² + 2x − 24 = 0?",
+      "choices": ["Sí, porque el lado izquierdo es 0 cuando x es 4", "No, porque el lado izquierdo es −8 cuando x es 4", "No, porque una solución tiene que ser negativa"],
+      "answer": 0,
+      "explanation": "Escribe 4 en lugar de x. Obtienes 4² + 2 · 4 − 24 = 16 + 8 − 24 = 0. Por eso, es una solución. Obtienes −8 si usas 8 como valor de 4², pero 4² es 4 · 4 = 16. Las soluciones pueden ser positivas o negativas. Aquí la otra solución es −6.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "From siyavula.com: Everything Maths Grade 10 Mathematics, chapter 4, sections 4.3 Solving quadratic equations and 4.5 Word problems. https://www.siyavula.com/downloads/books/maths/Gr10_Mathematics_Learner_Eng_CC-BY.epub (CC BY 4.0)",
+    "From siyavula.com: Everything Maths Grade 11 Mathematics, chapter 2, sections 2.1 Revision, 2.3 Quadratic formula and 2.6 Nature of roots, and the chapter summary. https://www.siyavula.com/downloads/books/maths/Gr11_Mathematics_Learner_Eng_CC-BY.epub (CC BY 4.0)",
+    "The Everything Maths books are by Siyavula Education and are free to download at www.siyavula.com. They are under a Creative Commons Attribution License. We used their facts and wrote our own words."
+  ]
+}

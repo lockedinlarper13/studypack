@@ -1,0 +1,105 @@
+{
+  "formatVersion": 2,
+  "id": "percentages-it",
+  "translationOf": "percentages",
+  "title": "Calcolare con le percentuali",
+  "language": "it",
+  "subject": "Matematica",
+  "level": "Dagli 11 ai 16 anni",
+  "edition": 2,
+  "lesson": [
+    {
+      "heading": "Per cento vuol dire su ogni 100",
+      "body": "Per cento vuol dire «su ogni 100». Il simbolo è %.\n\nIn una scatola ci sono 100 penne. Di queste, 8 sono rosse. Quindi l'8% delle penne è rosso.\n\nIl 100% è l'intera quantità.\nIl 50% è la metà, perché 50 è la metà di 100.\nIl 25% è un quarto, perché 25 è un quarto di 100."
+    },
+    {
+      "heading": "Scrivi una parte come percentuale",
+      "body": "Usa questo metodo quando conosci la parte e il totale.\n\n1. Moltiplica la parte per 100.\n2. Dividi il risultato per il totale.\n\nEsempio: Amina risponde correttamente a 14 domande su 20. La parte è 14. Il totale è 20.\n\n14 × 100 = 1400\n1400 : 20 = 70\n\nAmina ha risposto correttamente al 70% delle domande."
+    },
+    {
+      "heading": "Calcola la percentuale di una quantità",
+      "body": "Parti dal 10% o dall'1%, perché sono facili da trovare.\n\nPer trovare il 10%, dividi per 10.\nPer trovare l'1%, dividi per 100.\n\nEsempio: quanto è il 30% di 250 litri?\n\nIl 10% di 250 è 25.\nIl 30% è 3 volte il 10%.\n3 × 25 = 75\n\nQuindi il 30% di 250 litri è pari a 75 litri.\n\nEsempio: quanto è il 7% di 300 grammi?\n\nL'1% di 300 è 3.\nIl 7% è 7 volte l'1%.\n7 × 3 = 21\n\nQuindi il 7% di 300 grammi è pari a 21 grammi."
+    },
+    {
+      "heading": "Aumenta o diminuisci una quantità in percentuale",
+      "body": "Un aumento rende più grande una quantità. Una diminuzione la rende più piccola.\n\n1. Calcola quanto vale quella percentuale della quantità iniziale.\n2. Se è un aumento, aggiungi il risultato alla quantità iniziale. Se è una diminuzione, sottrai il risultato dalla quantità iniziale.\n\nEsempio: in un'azienda agricola ci sono 400 alberi. Una tempesta ne abbatte il 15%. Quanti alberi restano in piedi?\n\nIl 10% di 400 è 40.\nIl 5% è la metà del 10%, cioè 20.\n40 + 20 = 60\nQuindi il 15% di 400 è 60.\n\n400 − 60 = 340\n\nRestano in piedi 340 alberi.\n\nControlla in un altro modo. Se è caduto il 15%, è rimasto in piedi l'85%. Anche calcolando l'85% di 400 ottieni 340."
+    },
+    {
+      "heading": "Calcola la variazione percentuale",
+      "body": "La variazione percentuale confronta una variazione con la quantità iniziale.\n\n1. Trova di quanto è cambiata la quantità.\n2. Moltiplica la variazione per 100.\n3. Dividi il risultato per la quantità iniziale.\n\nEsempio: una pianta era alta 50 cm. Adesso è alta 60 cm.\n\n60 − 50 = 10\n10 × 100 = 1000\n1000 : 50 = 20\n\nLa pianta è cresciuta del 20%.\n\nDividi sempre per la quantità iniziale, non per quella finale."
+    },
+    {
+      "heading": "Più 10% e poi meno 10%: non si torna al numero di partenza",
+      "body": "Più grande è un numero, più grande è il suo 10%.\n\nEsempio: una scuola ha 200 studenti. Il numero di studenti aumenta del 10%.\n\nIl 10% di 200 è 20.\n200 + 20 = 220\n\nL'anno dopo, il numero di studenti diminuisce del 10%. Adesso devi calcolare il 10% di 220, non il 10% di 200.\n\nIl 10% di 220 è 22.\n220 − 22 = 198\n\nAlla fine la scuola ha 198 studenti, non 200."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Che cosa vuol dire 40%?",
+      "choices": ["1 su ogni 40", "40 su ogni 100", "100 su ogni 40"],
+      "answer": 1,
+      "explanation": "Per cento vuol dire su ogni 100. Quindi 40% vuol dire 40 su ogni 100.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Diego risponde correttamente a 18 domande su 25. Qual è la percentuale di risposte corrette?",
+      "choices": ["18%", "28%", "72%"],
+      "answer": 2,
+      "explanation": "Moltiplica la parte per 100, poi dividi per il totale. 18 × 100 = 1800 e 1800 : 25 = 72. Quindi il 72% delle risposte è corretto. Il restante 28% corrisponde alle risposte sbagliate.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Quanto è il 30% di 90 kg?",
+      "choices": ["27 kg", "60 kg", "3 kg"],
+      "answer": 0,
+      "explanation": "Il 10% di 90 è 9. Il 30% è 3 volte il 10%, e 3 × 9 = 27. Se hai scelto 60 kg, hai sottratto 30 da 90 invece di calcolare il 30%.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Quanto è il 6% di 200 metri?",
+      "choices": ["120 metri", "12 metri", "6 metri"],
+      "answer": 1,
+      "explanation": "L'1% di 200 è 2, e 6 × 2 = 12. Se hai scelto 120 metri, hai calcolato il 60% invece del 6%.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una cisterna contiene 500 litri d'acqua. Ne viene usato il 20%. Quanta acqua resta?",
+      "choices": ["100 litri", "480 litri", "400 litri"],
+      "answer": 2,
+      "explanation": "Il 10% di 500 è 50, quindi il 20% è 100. Questa è l'acqua usata. Sottraila da 500 per trovare quella che resta: 500 − 100 = 400.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una biblioteca ha 300 libri. Il numero di libri aumenta del 15%. Quanti libri ha adesso?",
+      "choices": ["345", "315", "45"],
+      "answer": 0,
+      "explanation": "Il 10% di 300 è 30. Il 5% è la metà del 10%, cioè 15. Quindi il 15% è 45. Aggiungilo alla quantità iniziale: 300 + 45 = 345. Se hai scelto 45, hai trovato solo l'aumento.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una classe passa da 20 studenti a 25 studenti. Qual è l'aumento percentuale?",
+      "choices": ["5%", "25%", "20%"],
+      "answer": 1,
+      "explanation": "La variazione è 5. Moltiplicala per 100, poi dividi per la quantità iniziale. 5 × 100 = 500 e 500 : 20 = 25. Quindi l'aumento è del 25%. Se hai scelto 20%, hai diviso per la quantità finale.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un sacco di riso pesava 50 kg. Adesso pesa 40 kg. Qual è la diminuzione percentuale?",
+      "choices": ["20%", "25%", "10%"],
+      "answer": 0,
+      "explanation": "La variazione è 10 kg. Moltiplicala per 100, poi dividi per il peso iniziale. 10 × 100 = 1000 e 1000 : 50 = 20. Quindi la diminuzione è del 20%. Se hai scelto 25%, hai diviso per il peso finale.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Parti da 100. Aumentalo del 20%. Poi diminuisci del 20% il risultato. Quanto ottieni?",
+      "choices": ["100", "80", "96"],
+      "answer": 2,
+      "explanation": "Il 20% di 100 è 20, quindi il primo risultato è 120. Poi il 20% di 120 è 24, e 120 − 24 = 96. La seconda volta il 20% vale di più, perché si calcola su 120, non su 100.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "Siyavula, Mathematics Grade 8, section 13.4, Calculations using percentages. siyavula.com/read/za/mathematics/grade-8/fractions/13-fractions-04",
+    "Australian Mathematical Sciences Institute, Percentages: A guide for teachers, Years 7 to 8, 2011, pages 4 to 13. amsi.org.au/teacher_modules/pdfs/Percentages.pdf"
+  ]
+}

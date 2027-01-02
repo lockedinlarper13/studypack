@@ -1,0 +1,114 @@
+{
+  "formatVersion": 2,
+  "id": "straight-line-graphs-es",
+  "translationOf": "straight-line-graphs",
+  "title": "Gráficas de líneas rectas",
+  "language": "es",
+  "subject": "Matemáticas",
+  "level": "De 14 a 16 años",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "Algunas reglas dan puntos que forman una recta",
+      "body": "Una gráfica (o gráfico) puede mostrar cómo se relacionan dos números. Muchas veces usamos la letra x para un número y la letra y para el otro.\n\nEsta es una regla, que también se llama ecuación.\n\ny = 2x + 1\n\nAquí «regla» no es el instrumento para trazar líneas. Es la instrucción que relaciona los dos números.\n\nEn esta lección usamos el signo · para multiplicar y el signo : para dividir. En algunos países se usan × y ÷. «2x» significa 2 · x. Entonces, toma x, multiplica ese número por 2 y después suma 1.\n\nCuando x es 0, el valor de y es 2 · 0 + 1 = 1.\nCuando x es 1, el valor de y es 2 · 1 + 1 = 3.\nCuando x es 2, el valor de y es 2 · 2 + 1 = 5.\nCuando x es 3, el valor de y es 2 · 3 + 1 = 7.\n\nCada par de números es un punto. El valor de x va primero, y el valor de y va después. Los puntos son (0, 1), (1, 3), (2, 5) y (3, 7).\n\nCuando escribimos un punto, la coma separa los dos números. En un decimal como 0,5 no hay espacio después de la coma. En algunos países ese decimal se escribe 0.5.\n\nPara dibujar la gráfica, necesitas dos rectas numéricas, que se llaman ejes. La que va de izquierda a derecha es el eje x. La que va de abajo hacia arriba es el eje y. Los dos ejes se cruzan en el punto (0, 0), que se llama origen.\n\nPara marcar el punto (2, 5), empieza en el 0. Avanza 2 unidades hacia la derecha y después sube 5 unidades. Si el valor de x es negativo, ve hacia la izquierda. Si el valor de y es negativo, ve hacia abajo. Para marcar (0, −2), empieza en el 0 y baja 2 unidades.\n\nMarca los cuatro puntos. Todos están en una misma línea recta, que llamamos simplemente recta. Bastan dos puntos para dibujar la recta. Un tercer punto sirve para comprobarla."
+    },
+    {
+      "heading": "La pendiente indica lo empinada (inclinada) que es la recta",
+      "body": "En una recta, cuando x aumenta 1 unidad, ¿cuánto cambia el valor de y? Eso es lo que indica la pendiente.\n\npendiente = (cambio de y) : (cambio de x)\n\nEs decir, divide el cambio de y entre el cambio de x.\n\nEjemplo: Una recta pasa por los puntos (2, 5) y (6, 17).\nEl cambio de y es 17 − 5 = 12.\nEl cambio de x es 6 − 2 = 4.\nLa pendiente es 12 : 4 = 3.\n\nEntonces, el valor de y aumenta 3 unidades cada vez que x aumenta 1 unidad.\n\nEmpieza las dos restas con el mismo punto. Aquí calculamos «segundo punto menos primer punto» en las dos restas. Si usas un orden distinto en cada resta, el signo (+ o −) de la pendiente sale mal.\n\nEn una recta, la pendiente es la misma entre dos puntos cualesquiera. Por eso la línea es recta. Cuando varias rectas de la misma gráfica suben, una pendiente mayor da una recta más empinada (más inclinada)."
+    },
+    {
+      "heading": "En y = mx + c, m da la pendiente y c da la ordenada en el origen",
+      "body": "Muchos libros escriben así la regla de una recta.\n\ny = mx + c\n\nAlgunos libros usan otra letra en lugar de c, por ejemplo, b o n.\n\nEl número m, que va justo delante de x, es la pendiente. Su signo (+ o −) forma parte de ella. Esto funciona solamente cuando la letra y está sola a un lado del signo =.\n\nEl número c indica dónde cruza la recta el eje y. Ese número se llama ordenada en el origen. En otros países se dice ordenada al origen o intercepto. En el punto donde se cruzan, x es 0. Por eso, el valor de y es m · 0 + c = c.\n\nEjemplo: La regla es y = 3x − 2.\nLa pendiente es 3. La ordenada en el origen es −2, así que la recta cruza el eje y en el punto (0, −2).\n\nPuedes dibujar la recta con estos dos números. Empieza en (0, −2). Avanza 1 unidad hacia la derecha y sube 3 unidades. Así llegas a (1, 1). Haz lo mismo otra vez y llegas a (2, 4). Une los puntos.\n\nLee la regla con cuidado, porque puede estar en otro orden. En la regla y = 4 + 2x, la pendiente es 2, porque el 2 va justo delante de x. La ordenada en el origen es 4.\n\nEn la regla y = x + 6, delante de x no hay ningún número ni ningún signo menos. La pendiente es 1. En la regla y = 6 − x, la pendiente es −1, porque hay un signo menos justo delante de x."
+    },
+    {
+      "heading": "Una recta puede subir, bajar o ser horizontal",
+      "body": "Lee siempre las rectas de izquierda a derecha.\n\nUna pendiente positiva significa que la recta sube.\nUna pendiente negativa significa que la recta baja.\nUna pendiente de 0 significa que la recta es horizontal, es decir, no sube ni baja.\n\nEjemplo: Una recta pasa por los puntos (1, 8) y (3, 4).\nEl cambio de y es 4 − 8 = −4.\nEl cambio de x es 3 − 1 = 2.\nLa pendiente es −4 : 2 = −2.\nEntonces, el valor de y disminuye 2 unidades cada vez que x aumenta 1 unidad. Una recta con pendiente −5 también baja, pero en la misma gráfica es más empinada.\n\nUna recta horizontal tiene una regla como y = 4. Aquí el valor de y es 4 para cualquier valor de x, así que el valor de y no cambia.\n\nUna recta vertical no avanza ni a la derecha ni a la izquierda. Su pendiente no está definida, y eso no es lo mismo que tener pendiente 0. El cambio de x es 0, y no se puede dividir entre 0.\n\nDos rectas son paralelas si la distancia entre ellas es siempre la misma. Nunca se cruzan. Las rectas paralelas tienen la misma pendiente. (Dos rectas verticales distintas también son paralelas, aunque su pendiente no está definida). Por ejemplo, la recta y = 2x + 1 es paralela a la recta y = 2x + 5. Cruzan el eje vertical (el eje y) en puntos distintos."
+    },
+    {
+      "heading": "Puedes encontrar la regla a partir de dos puntos",
+      "body": "Una recta pasa por los puntos (2, 11) y (5, 20). ¿Cuál es su regla, es decir, su ecuación?\n\nPaso 1. Calcula la pendiente, m.\n(20 − 11) : (5 − 2) = 9 : 3 = 3\nEntonces, la regla es y = 3x + c.\n\nPaso 2. Calcula c. Escribe los números de uno de los puntos en la regla. En el punto (2, 11), x es 2 y el valor de y es 11.\n11 = 3 · 2 + c\n11 = 6 + c\nc = 11 − 6 = 5\n\nLa regla es y = 3x + 5.\n\nPaso 3. Comprueba la regla con el otro punto, (5, 20).\n3 · 5 + 5 = 20\nEs correcto.\n\nTen cuidado, porque c es el valor de y cuando x es 0. No confundas c con el valor de y en otro punto."
+    },
+    {
+      "heading": "En la vida real, la pendiente indica con qué rapidez cambia algo",
+      "body": "Un tanque (depósito) tiene 40 litros de agua. Por un tubo salen 5 litros cada minuto. La letra x es el tiempo en minutos. La letra y es la cantidad de agua del tanque en litros.\n\ny = 40 − 5x\n\nLa ordenada en el origen es 40. Es el agua que hay al principio, cuando x es 0.\nLa pendiente es −5. El agua disminuye 5 litros cada minuto.\n\n¿Cuánta agua hay después de 3 minutos?\ny = 40 − 5 · 3 = 40 − 15 = 25 litros\n\n¿Cuándo está vacío el tanque? Cuando el valor de y es 0.\n0 = 40 − 5x\nSuma 5x a los dos lados de la ecuación.\n5x = 40\nx = 40 : 5 = 8 minutos\nEn la gráfica, este es el lugar donde la recta cruza el eje x.\n\nLa regla deja de cumplirse después de 8 minutos. Un tanque vacío no puede perder más agua. Por eso, pregúntate siempre si una respuesta tiene sentido."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "La regla es y = 4x − 3. ¿Cuál es el valor de y cuando x es 2?",
+      "choices": ["39", "3", "5"],
+      "answer": 2,
+      "explanation": "4x significa 4 · x. Entonces, el valor de y es 4 · 2 − 3 = 8 − 3 = 5. Si elegiste 39, leíste 4x como el número 42 y le restaste 3. Si elegiste 3, sumaste en vez de multiplicar, es decir, calculaste 4 + 2 − 3.",
+      "reviewed": false
+    },
+    {
+      "prompt": "¿Qué punto está en la recta y = 2x + 3?",
+      "choices": ["(1, 5)", "(5, 1)", "(2, 5)"],
+      "answer": 0,
+      "explanation": "Escribe el valor de x en la regla y mira si obtienes el valor de y. Cuando x es 1, el valor de y es 2 · 1 + 3 = 5, así que (1, 5) está en la recta. El punto (5, 1) tiene los mismos números en el orden equivocado, porque el valor de x va primero. Cuando x es 2, el valor de y es 2 · 2 + 3 = 7, no 5. Obtienes 5 si olvidas multiplicar.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una recta pasa por los puntos (1, 4) y (5, 12). ¿Cuál es su pendiente?",
+      "choices": ["0,5", "2", "8"],
+      "answer": 1,
+      "explanation": "El cambio de y es 12 − 4 = 8. El cambio de x es 5 − 1 = 4. La pendiente es 8 : 4 = 2. Si elegiste 0,5, dividiste al revés, es decir, calculaste 4 : 8. Si elegiste 8, calculaste solamente el cambio de y. Todavía tienes que dividir entre el cambio de x.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Mira la regla y = 7 − 3x. ¿Qué opción es correcta?",
+      "choices": ["La pendiente es 7. La recta cruza el eje y en el punto (0, −3).", "La pendiente es −3. La recta cruza el eje y en el punto (0, 7).", "La pendiente es 3. La recta cruza el eje y en el punto (0, 7)."],
+      "answer": 1,
+      "explanation": "La pendiente es el número que va justo delante de x, con su signo. Aquí es −3, así que la recta baja. Cuando x es 0, el valor de y es 7, así que la recta cruza el eje y en el punto (0, 7). La pendiente no siempre es el primer número de la regla.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una recta pasa por los puntos (0, 6) y (3, 0). ¿Cuál es su pendiente?",
+      "choices": ["2", "−0,5", "−2"],
+      "answer": 2,
+      "explanation": "El cambio de y es 0 − 6 = −6. El cambio de x es 3 − 0 = 3. La pendiente es −6 : 3 = −2. De izquierda a derecha, el valor de y baja de 6 a 0, así que la pendiente tiene que ser negativa. Si elegiste −0,5, dividiste 3 entre −6.",
+      "reviewed": false
+    },
+    {
+      "prompt": "¿Qué recta es paralela a la recta y = 3x + 1?",
+      "choices": ["y = 3x − 4", "y = 4x + 1", "y = 1 − 3x"],
+      "answer": 0,
+      "explanation": "Las rectas paralelas tienen la misma pendiente. La pendiente de la recta y = 3x + 1 es 3. En la regla y = 3x − 4 también hay un 3 justo delante de x. En y = 1 − 3x, la pendiente es −3, no 3. Las otras dos rectas cruzan el eje y en el punto (0, 1), igual que la recta de la pregunta. Entonces, se cruzan con ella allí y no son paralelas.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una recta pasa por los puntos (2, 7) y (4, 13). ¿Cuál es su regla (ecuación)?",
+      "choices": ["y = 3x + 7", "y = 3x + 1", "y = 6x − 5"],
+      "answer": 1,
+      "explanation": "La pendiente es (13 − 7) : (4 − 2) = 6 : 2 = 3. Después, 7 = 3 · 2 + c, así que c = 1. Comprueba la regla con el otro punto. Obtienes 3 · 4 + 1 = 13. En y = 3x + 7, el 7 es el valor de y del primer punto. No es el valor de y cuando x es 0. En y = 6x − 5, el 6 es solamente el cambio de y. Esa regla da 19 cuando x es 4.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Sale agua de una piscina (alberca o pileta). La letra x es el número de minutos que han pasado. La letra y es el número de litros que hay en la piscina. La regla es y = 600 − 4x. ¿Qué indica el 4?",
+      "choices": ["Salen 4 litros de la piscina cada minuto", "La piscina tiene 4 litros al principio", "La piscina está vacía después de 4 minutos"],
+      "answer": 0,
+      "explanation": "La pendiente es −4. Entonces, el valor de y disminuye 4 unidades cada vez que x aumenta 1 unidad, es decir, salen 4 litros cada minuto. Al principio, x es 0 y hay 600 litros. Después de 4 minutos hay 600 − 16 = 584 litros, así que la piscina está muy lejos de quedar vacía.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una vela encendida se va gastando. La letra x es el número de horas que han pasado. La letra y es la altura de la vela en centímetros. La regla es y = 24 − 3x. ¿Cuánto tiempo pasa hasta que no queda nada de la vela?",
+      "choices": ["21 horas", "72 horas", "8 horas"],
+      "answer": 2,
+      "explanation": "No queda nada de la vela cuando el valor de y es 0. Entonces, 3x tiene que ser 24, así que x = 24 : 3 = 8 horas. Comprueba la respuesta. Obtienes 24 − 3 · 8 = 0. Si elegiste 21, calculaste 24 − 3. Esa es la altura en centímetros después de 1 hora. Si elegiste 72, multiplicaste 24 por 3.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Dos plantas crecen. Después de x semanas, la primera planta mide 2x + 10 centímetros de altura, y la segunda mide 3x + 4 centímetros. ¿Cuál crece más rápido?",
+      "choices": ["La primera, porque es más alta al principio", "La segunda, porque su pendiente es mayor", "Ninguna, porque las dos rectas suben"],
+      "answer": 1,
+      "explanation": "La pendiente indica con qué rapidez crece cada planta. La primera crece 2 centímetros cada semana, y la segunda crece 3 centímetros. Al principio la primera es más alta, porque mide 10 centímetros y la segunda mide 4 centímetros. Pero eso no indica con qué rapidez crece. Las dos rectas suben, pero la segunda es más empinada.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "From siyavula.com: Mathematics Grade 9, chapter 7, Functions and relationships. https://www.siyavula.com/read/za/mathematics/grade-9/functions-and-relationships/07-functions-and-relationships",
+    "From siyavula.com: Mathematics Grade 10, section 6.2, Linear functions. https://www.siyavula.com/read/za/mathematics/grade-10/functions/06-functions-01",
+    "From siyavula.com: Mathematics Grade 10, section 8.3, Gradient of a line. https://www.siyavula.com/read/za/mathematics/grade-10/analytical-geometry/08-analytical-geometry-02",
+    "The Siyavula pages are under a Creative Commons Attribution License. We used their facts and wrote our own words."
+  ]
+}

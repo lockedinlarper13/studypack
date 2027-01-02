@@ -1,0 +1,101 @@
+{
+  "formatVersion": 2,
+  "id": "moon-phases-it",
+  "translationOf": "moon-phases",
+  "title": "Perché la Luna sembra cambiare forma",
+  "language": "it",
+  "subject": "Astronomia",
+  "level": "Dai 10 anni in su",
+  "edition": 2,
+  "lesson": [
+    {
+      "heading": "La Luna non produce luce",
+      "body": "La Luna ci appare luminosa, ma non produce luce propria. La luce del Sole colpisce la Luna e rimbalza. Una parte di questa luce arriva ai tuoi occhi.\n\nEsempio: in una stanza buia, punta una torcia elettrica verso una palla. Vedi la palla perché la luce rimbalza sulla sua superficie. Se spegni la torcia, la palla resta al buio. La palla è come la Luna, e la torcia è come il Sole."
+    },
+    {
+      "heading": "La parte illuminata che vediamo cambia",
+      "body": "Il Sole illumina una metà della Luna. L'altra metà è buia.\n\nLa Luna gira intorno alla Terra. Mentre la Luna si sposta, la parte che vediamo della metà illuminata diventa più grande o più piccola. Per questo la Luna sembra cambiare forma. Queste forme si chiamano fasi.\n\nIn realtà la Luna non cambia forma.\n\nEsempio: in una stanza buia, metti una lampada accesa a qualche passo da te, circa all'altezza della tua testa. Resta in piedi, con il viso verso la lampada. Tieni una palla davanti a te a braccia tese, un po' più in alto della testa. Vedi il lato buio della palla. Adesso girati lentamente, tenendo sempre la palla davanti a te. La parte che vedi del lato illuminato diventa sempre più grande, finché non dai le spalle alla lampada."
+    },
+    {
+      "heading": "Le fasi in ordine",
+      "body": "Crescente vuol dire che la parte illuminata che vediamo diventa più grande ogni notte. Calante vuol dire che diventa più piccola ogni notte.\nUna falce è una forma sottile e curva. Gibbosa vuol dire che vediamo più di mezzo cerchio, ma non un cerchio intero.\n\n1. Luna nuova: la metà illuminata non è rivolta verso di noi, quindi non possiamo vederla.\n2. Luna crescente: vediamo una falce di luna.\n3. Primo quarto: è passato un quarto del ciclo. La Luna sembra mezzo cerchio.\n4. Gibbosa crescente\n5. Luna piena: vediamo tutta la metà illuminata.\n6. Gibbosa calante\n7. Ultimo quarto: la Luna sembra di nuovo mezzo cerchio.\n8. Luna calante: vediamo di nuovo una falce di luna.\n\nPoi il ciclo ricomincia. Un ciclo completo dura circa 29 giorni e mezzo.\n\nEsempio: stasera c'è la luna piena. La prossima luna piena ci sarà tra 29 o 30 giorni."
+    },
+    {
+      "heading": "Le fasi non dipendono dall'ombra della Terra",
+      "body": "Molti pensano che la parte buia della Luna sia l'ombra della Terra. Non è così. La parte buia si trova nella metà che il Sole non sta illuminando. Lì è notte.\n\nA volte l'ombra della Terra cade davvero sulla Luna. Questo fenomeno si chiama eclissi di Luna. Un'eclissi di Luna può avvenire soltanto quando c'è la luna piena, e dura alcune ore. Le fasi sono un'altra cosa. Un ciclo completo delle fasi dura circa un mese.\n\nEsempio: Sina vede una falce sottile. Il resto del lato rivolto verso di lei è buio, perché lì è notte."
+    },
+    {
+      "heading": "Vista da altri luoghi, la Luna appare diversa",
+      "body": "Nello stesso giorno, tutte le persone sulla Terra vedono la stessa fase. Però non tutte vedono la Luna dalla stessa angolazione.\n\nL'equatore è una linea che circonda la Terra, a metà tra il Polo Nord e il Polo Sud. Da un luogo molto a sud dell'equatore, la Luna sembra girata rispetto a come si vede da un luogo molto a nord. Quando è nel punto più alto del suo percorso nel cielo, sembra capovolta. Nelle altre ore è girata di meno.\n\nEsempio: siamo nella fase di luna calante e la Luna sembra una falce. Ingrid è in Norvegia, a nord dell'equatore. Lei vede il bordo luminoso a sinistra. Thabo è in Sudafrica, a sud dell'equatore. Lui vede il bordo luminoso a destra. Nei luoghi più vicini all'equatore, la falce può avere un'altra inclinazione.\n\nLa Luna è la stessa, e anche la fase è la stessa."
+    },
+    {
+      "heading": "Quando cercare la Luna nel cielo",
+      "body": "La Luna sorge e tramonta a orari diversi, a seconda della fase.\n\nLuna piena: sorge più o meno quando il Sole tramonta, e tramonta più o meno quando il Sole sorge.\nPrimo quarto: sorge verso mezzogiorno e tramonta verso mezzanotte.\nUltimo quarto: sorge verso mezzanotte e tramonta verso mezzogiorno.\n\nQuindi spesso puoi vedere la Luna anche di giorno.\n\nQuesti orari non sono precisi. Cambiano a seconda del periodo dell'anno e del luogo in cui vivi.\n\nEsempio: Mateo vuole vedere sorgere la luna piena. Esce al tramonto e guarda la parte del cielo opposta al Sole."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Perché la Luna ci appare luminosa?",
+      "choices": ["Produce luce propria", "La luce del Sole rimbalza sulla Luna", "È molto calda, e per questo brilla"],
+      "answer": 1,
+      "explanation": "La Luna non produce luce propria. La vediamo perché la luce del Sole rimbalza sulla Luna e arriva ai nostri occhi.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Stasera la Luna sembra una falce sottile. Quanta parte della Luna intera è illuminata dal Sole?",
+      "choices": ["Metà della Luna", "Una parte sottile della Luna", "Tutta la Luna"],
+      "answer": 0,
+      "explanation": "Il Sole illumina metà della Luna. Quando vediamo una falce, la maggior parte della metà illuminata si trova sul lato che non vediamo.",
+      "reviewed": false
+    },
+    {
+      "prompt": "La Luna è nella fase di luna crescente. Nelle prossime notti, che cosa succederà alla parte illuminata che vediamo?",
+      "choices": ["Diventerà più grande ogni notte", "Diventerà più piccola ogni notte", "Resterà uguale ogni notte"],
+      "answer": 0,
+      "explanation": "Crescente vuol dire che la parte illuminata che vediamo diventa più grande ogni notte, fino alla luna piena. Calante vuol dire che diventa più piccola ogni notte, fino alla luna nuova.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Le fasi della Luna sono otto. Quale fase viene subito dopo il primo quarto?",
+      "choices": ["Luna piena", "Falce di luna crescente", "Gibbosa crescente"],
+      "answer": 2,
+      "explanation": "Dopo il primo quarto vediamo più di mezzo cerchio, ma non un cerchio intero. Questa fase si chiama gibbosa crescente. Dopo viene la luna piena. La falce di luna crescente si vede prima del primo quarto.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Stasera c'è la luna nuova. Tra quanto tempo, più o meno, ci sarà la prossima luna nuova?",
+      "choices": ["Tra circa 7 giorni", "Tra circa 15 giorni", "Tra circa 30 giorni"],
+      "answer": 2,
+      "explanation": "Un ciclo completo dura circa 29 giorni e mezzo. Dopo circa 15 giorni siamo soltanto a metà del ciclo, cioè alla luna piena.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Qual è la causa delle fasi della Luna?",
+      "choices": ["L'ombra della Terra cade su parti diverse della Luna", "La parte che vediamo della metà illuminata cambia", "In certe notti il Sole illumina una parte più grande della Luna"],
+      "answer": 1,
+      "explanation": "La Luna gira intorno alla Terra, quindi la parte che vediamo della metà illuminata diventa più grande o più piccola. L'ombra della Terra cade sulla Luna soltanto durante un'eclissi di Luna.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Dalla Norvegia, Ingrid vede la Luna come una falce, con il bordo luminoso a sinistra. Lo stesso giorno, Thabo guarda la Luna dal Sudafrica. Che cosa vede Thabo?",
+      "choices": ["Una falce con il bordo luminoso a destra", "Una falce con il bordo luminoso a sinistra", "La luna piena, perché Thabo è a sud"],
+      "answer": 0,
+      "explanation": "Tutti vedono la stessa fase, quindi anche Thabo vede una falce. Thabo guarda la Luna da sud, quindi vede la falce girata rispetto a come la vede Ingrid. Il bordo luminoso è a destra.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Mateo vuole vedere sorgere la luna piena. Quando deve guardare?",
+      "choices": ["Verso mezzogiorno", "Verso il tramonto", "Verso mezzanotte"],
+      "answer": 1,
+      "explanation": "La luna piena si trova nella parte del cielo opposta al Sole. Quindi sorge più o meno quando il Sole tramonta.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "NASA Science, Moon Phases. science.nasa.gov/moon/moon-phases",
+    "NASA Science, Top Moon Questions. science.nasa.gov/moon/top-moon-questions",
+    "NASA Science, Eclipses and the Moon. science.nasa.gov/moon/eclipses",
+    "NASA Space Place, What Are the Moon's Phases? spaceplace.nasa.gov/moon-phases",
+    "Uses information from NASA pages. NASA has not checked this lesson."
+  ]
+}

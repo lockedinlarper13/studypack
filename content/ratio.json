@@ -1,0 +1,158 @@
+{
+  "formatVersion": 2,
+  "id": "ratio",
+  "title": "Ratios: comparing, mixing, sharing and map scales",
+  "language": "en",
+  "subject": "Maths",
+  "level": "Ages 11 to 16",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "A ratio compares amounts, and the order matters",
+      "body": "A ratio compares two or more amounts. This lesson uses ratios of two amounts.\n\nExample: A farm has 4 goats and 9 hens.\n\nThe ratio of goats to hens is 4 : 9. You read it as \"4 to 9\". In this lesson, the sign : between two numbers shows a ratio, and the sign ÷ means divide.\n\nThe ratio 4 : 9 means that for every 4 goats there are 9 hens.\n\nThe numbers must be in the same order as the words.\n\ngoats : hens = 4 : 9\nhens : goats = 9 : 4\n\nBoth lines are true for this farm. But it is wrong to say that the ratio of hens to goats is 4 : 9. That would mean fewer hens than goats.\n\nA ratio does not tell you the total. A bigger farm can also have the ratio 4 : 9. For example, it could have 40 goats and 90 hens. That is 10 groups, each with 4 goats and 9 hens."
+    },
+    {
+      "heading": "Use the same unit, then find the simplest form",
+      "body": "To compare two measurements of the same kind, such as two lengths, first write both in the same unit. Then you can leave the unit out of the ratio.\n\nThese facts help:\n\n1 metre (m) = 100 centimetres (cm)\n1 kilometre (km) = 1000 metres (m)\n1 kilogram (kg) = 1000 grams (g)\n\nExample: A short stick is 40 cm long. A long stick is 2 m long. What is the ratio of short to long?\n\nDo not write 40 : 2. That would mean the short stick is 20 times as long as the long stick.\n\nStep 1. Use the same unit. 2 m is 200 cm, so the ratio is 40 : 200.\n\nStep 2. Divide both numbers by the same number. Here you can divide both by 40.\n\n40 ÷ 40 = 1\n200 ÷ 40 = 5\n\nshort : long = 1 : 5\n\nThis makes sense. Think of pieces that are 40 cm long. The short stick is 1 piece, and the long stick is 5 pieces.\n\nThe ratio 1 : 5 is in simplest form. This means that both numbers are whole numbers, and no whole number bigger than 1 divides both exactly.\n\nYou can also divide in small steps. 40 : 200 becomes 4 : 20, and then 1 : 5."
+    },
+    {
+      "heading": "Multiplying gives an equal ratio, but adding the same number usually does not",
+      "body": "You can multiply both numbers by the same number, or divide both by the same number. Do not use zero. The new ratio is equal to the old one. It compares the amounts in the same way.\n\nExample: Mei mixes 1 cup of blue paint with 4 cups of white paint. The ratio of blue to white is 1 : 4.\n\nMei needs more paint of the same colour. Multiply both numbers by 3.\n\n1 × 3 = 3\n4 × 3 = 12\n\nThe new ratio is 3 : 12. Mei makes the same mixture 3 times, so the colour is the same.\n\nNow go back to the first mixture, 1 : 4. What happens if Mei adds 2 cups of each colour?\n\n1 + 2 = 3\n4 + 2 = 6\n\nThe ratio is 3 : 6.\n\nNow compare 3 : 12 with 3 : 6. Both have 3 cups of blue, but 3 : 6 has less white. So 3 : 6 is a darker blue. Adding the same number changed the ratio.\n\nThere is one exception. If the two numbers in the ratio are the same, you can add the same number to both. For example, 4 : 4 and 6 : 6 are both equal to 1 : 1.\n\nTo compare two mixtures of the same two things, choose one of the things. Make its number the same in both ratios. You can multiply each ratio by a different number. But inside one ratio, multiply both numbers by the same number.\n\nExample: Two mixtures use the same blue paint and the same white paint. In mixture A, blue to white is 3 : 4. In mixture B, blue to white is 4 : 7.\n\nThe blue numbers are 3 and 4. You can multiply each of them to get 12.\n\nMultiply both numbers in A by 4. You get 12 : 16.\nMultiply both numbers in B by 3. You get 12 : 21.\n\nNow both ratios have 12 for blue. With the same amount of blue, B has more white, so B is a lighter blue. You can also make the white numbers the same."
+    },
+    {
+      "heading": "To share a total, add the parts first",
+      "body": "The numbers in a ratio count parts. All the parts are the same size.\n\nExample: 84 lamps are divided between a small village and a large village in the ratio 3 : 4. How many lamps does each village get?\n\nThe small village gets 3 parts. The large village gets 4 parts.\n\nStep 1. Add the parts. 3 + 4 = 7\n\nStep 2. Find one part. 84 ÷ 7 = 12\n\nStep 3. Multiply by the number of parts.\n\nSmall village: 3 × 12 = 36 lamps\nLarge village: 4 × 12 = 48 lamps\n\nCheck: 36 + 48 = 84, so all the lamps are shared.\n\nDo not divide 84 by 3 and then 84 by 4. That gives 28 and 21, which is only 49 lamps.\n\nBe careful with fractions. The small village gets 3 of the 7 parts, so it gets 3/7 of all the lamps. It does not get 3/4 of all the lamps.\n\nThe fraction 3/4 compares one village with the other village. 36 is 3/4 of 48.\n\nYou can also go from a fraction to a ratio. The small village gets 3/7, so the other 4/7 goes to the large village. The ratio is 3 : 4."
+    },
+    {
+      "heading": "If you know one amount, find one part first",
+      "body": "First, look at the number you know. Is it the total, or only one of the amounts?\n\nExample: Tomas mixes soil and sand. The ratio of soil to sand is 7 : 3 by mass. \"By mass\" means that we compare the mass of each one, for example in kilograms.\n\nTomas has 35 kg of soil. How much sand does Tomas need?\n\nThe 35 kg is only the soil, and the soil is 7 parts.\n\n7 parts = 35 kg\n1 part = 35 ÷ 7 = 5 kg\n3 parts = 3 × 5 = 15 kg\n\nTomas needs 15 kg of sand.\n\nCheck: Divide both numbers in 35 : 15 by 5. You get 7 : 3, so the answer is right.\n\nYou can find the total too. There are 7 + 3 = 10 parts, and 10 × 5 = 50 kg.\n\nHere are two mistakes to avoid.\n\nMistake 1: Dividing 35 by 10. That is only right if 35 kg is the total.\n\nMistake 2: Subtracting. 7 − 3 = 4, and 35 − 4 = 31. But 31 kg of sand is wrong, because 35 : 31 is not equal to 7 : 3.\n\nTo go from one amount to the other, find one part. Then multiply. Do not subtract."
+    },
+    {
+      "heading": "A map scale is a ratio of map distance to ground distance",
+      "body": "A map scale compares a distance on the map with the real distance on the ground. The first number is for the map, and it is 1.\n\nThe scale 1 : 40000 means that 1 cm on the map is 40000 cm on the ground. Both numbers use the same unit. So 1 cm on the map is not 40000 m.\n\nExample: On a map with this scale, two bridges are 6 cm apart. How far apart are they on the ground, in a straight line?\n\nMultiply to go from the map to the ground. Remember that 1 m is 100 cm and 1 km is 1000 m.\n\n6 × 40000 = 240000 cm\n240000 ÷ 100 = 2400 m\n2400 ÷ 1000 = 2.4 km\n\nThe bridges are 2.4 km apart.\n\nExample: A straight road is 3 km long. How long is it on the same map?\n\nFirst change 3 km to centimetres. Then divide to go from the ground to the map.\n\n3 × 1000 = 3000 m\n3000 × 100 = 300000 cm\n300000 ÷ 40000 = 7.5 cm\nFor an easier sum, divide both numbers by 10000 first: 30 ÷ 4 = 7.5\n\nThe road is 7.5 cm long on the map.\n\nThis method is only for distances. It does not work for areas, such as the size of a lake."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "A parking area has 5 cars and 12 bicycles. What is the ratio of bicycles to cars?",
+      "choices": [
+        "5 : 12",
+        "12 : 5",
+        "12 : 17"
+      ],
+      "answer": 1,
+      "explanation": "The question says bicycles first, so the number of bicycles comes first. The ratio is 12 : 5. If you chose 5 : 12, you wrote cars to bicycles, which is the wrong order. If you chose 12 : 17, you compared the bicycles with the total, because 5 + 12 = 17.",
+      "reviewed": false
+    },
+    {
+      "prompt": "In a group of singers, the ratio of women to men is 7 : 4. You know nothing else about the group. Which sentence must be true?",
+      "choices": [
+        "There are exactly 7 women for every 4 men.",
+        "There are exactly 11 singers in the group.",
+        "There are exactly 3 more women than men."
+      ],
+      "answer": 0,
+      "explanation": "The ratio 7 : 4 means 7 women for every 4 men. It does not tell you how many singers there are. For example, there could be 70 women and 40 men. Then the total is 110, not 11. There are 30 more women than men, not 3.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A small bag holds 600 g of rice. A large bag holds 2 kg of rice. What is the ratio of small to large in simplest form?",
+      "choices": [
+        "300 : 1",
+        "10 : 3",
+        "3 : 10"
+      ],
+      "answer": 2,
+      "explanation": "First use the same unit. 2 kg is 2000 g, so the ratio is 600 : 2000. Divide both numbers by 200 to get 3 : 10. If you chose 300 : 1, you started with 600 : 2, which mixes grams and kilograms. If you chose 10 : 3, you put the large bag first.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A glue needs powder and water in the ratio 4 : 5, measured in cups. Omar wants to make more of the same glue. What should Omar mix?",
+      "choices": [
+        "6 cups of powder and 7 cups of water",
+        "15 cups of powder and 12 cups of water",
+        "12 cups of powder and 15 cups of water"
+      ],
+      "answer": 2,
+      "explanation": "Multiply both numbers by the same number. 4 × 3 = 12 and 5 × 3 = 15. So 12 : 15 is equal to 4 : 5. If you chose 6 and 7, you added 2 to both numbers, and that changes the ratio. If you chose 15 and 12, you multiplied by 3 but changed the order of powder and water.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Drink A has 7 cups of fruit juice and 5 cups of water. Drink B has 5 cups of the same juice and 3 cups of water. Which drink has the stronger taste of fruit?",
+      "choices": [
+        "Drink A",
+        "Drink B",
+        "Both taste the same"
+      ],
+      "answer": 1,
+      "explanation": "Make the water numbers the same. For A, multiply both numbers in 7 : 5 by 3 to get 21 : 15. For B, multiply both numbers in 5 : 3 by 5 to get 25 : 15. With the same amount of water, B has more juice, so B is stronger. If you chose A, you looked only at the cups of juice. If you thought that both taste the same, you saw that A has 2 more cups of juice and 2 more cups of water. But adding the same number usually changes the ratio.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A rope is 90 m long. It is cut into two pieces in the ratio 5 : 4. How long is the longer piece?",
+      "choices": [
+        "50 m",
+        "40 m",
+        "72 m"
+      ],
+      "answer": 0,
+      "explanation": "Add the parts: 5 + 4 = 9. One part is 90 ÷ 9 = 10 m. The longer piece is 5 parts, and 5 × 10 = 50 m. If you chose 40 m, you found the shorter piece, which is 4 parts. If you chose 72 m, you found 4/5 of 90 m. But 4/5 compares the shorter piece with the longer piece, not with the whole rope.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A wall has only grey bricks and red bricks. The ratio of grey bricks to red bricks is 4 : 7. What fraction of all the bricks is grey?",
+      "choices": [
+        "4/7",
+        "4/11",
+        "7/11"
+      ],
+      "answer": 1,
+      "explanation": "The whole wall is 4 + 7 = 11 parts. Grey bricks are 4 of those 11 parts, so the fraction is 4/11. If you chose 4/7, you compared the grey bricks with the red bricks, not with all the bricks. If you chose 7/11, you found the fraction that is red.",
+      "reviewed": false
+    },
+    {
+      "prompt": "On a train, 3/8 of the seats are empty. All the other seats have people in them. What is the ratio of empty seats to seats with people?",
+      "choices": [
+        "3 : 8",
+        "5 : 3",
+        "3 : 5"
+      ],
+      "answer": 2,
+      "explanation": "Think of all the seats as 8 equal parts. 3 parts are empty, so 8 − 3 = 5 parts have people in them. The ratio is 3 : 5. If you chose 3 : 8, you compared the empty seats with all the seats. If you chose 5 : 3, you wrote the seats with people first, which is the wrong order.",
+      "reviewed": false
+    },
+    {
+      "prompt": "On a boat, the ratio of adults to children is 3 : 5. There are 80 children. How many adults are there?",
+      "choices": [
+        "48",
+        "30",
+        "78"
+      ],
+      "answer": 0,
+      "explanation": "The 80 children are 5 parts, so one part is 80 ÷ 5 = 16. The adults are 3 parts, and 3 × 16 = 48. If you chose 30, you used 80 as the total. That gives 80 ÷ 8 = 10, and then 3 × 10 = 30. But 80 is only the children. If you chose 78, you subtracted the difference: 5 − 3 = 2 and 80 − 2 = 78. To go from one amount to the other, find one part and then multiply.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A map has the scale 1 : 60000. Two villages are 5 cm apart on the map. How far apart are they on the ground, in a straight line?",
+      "choices": [
+        "300 m",
+        "3 km",
+        "300 km"
+      ],
+      "answer": 1,
+      "explanation": "Multiply: 5 × 60000 = 300000 cm. Divide by 100 to get 3000 m. Divide by 1000 to get 3 km. If you chose 300 m, you divided the centimetres by 1000, but 1 m is 100 cm. If you chose 300 km, you read 60000 as metres. Both numbers in a scale use the same unit, so 60000 is in centimetres here.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "Australian Mathematical Sciences Institute, Rates and Ratios (TIMES module 21), sections Motivation, Ratios, Ratios and fractions, Using ratios to find quantities, and Reducing a ratio to lowest terms. https://amsi.org.au/teacher_modules/rates_and_ratio.html",
+    "Australian Mathematical Sciences Institute, Fractions (TIMES module 14), sections Simplest form and Comparison of fractions. https://amsi.org.au/teacher_modules/fractions.html",
+    "From siyavula.com: Siyavula, Mathematics Grade 8, section 1.6, Solving problems with whole numbers, part Ratio. https://www.siyavula.com/read/za/mathematics/grade-8/whole-numbers/01-whole-numbers-06",
+    "Department for Education (England), Mathematics guidance: Key Stage 3, September 2021, pages 101, 103, 109 and 290. https://assets.publishing.service.gov.uk/media/621629ac8fa8f5490d52ee78/KS3_NonStatutory_Guidance_Sept_2021_FINAL_NCETM.pdf",
+    "Institute of Education Sciences (United States), Developing Effective Fractions Instruction for Kindergarten Through 8th Grade, 2010, page 41 (PDF page 47), Mixture. https://ies.ed.gov/ncee/wwc/docs/practiceguide/fractions_pg_093010.pdf",
+    "US Geological Survey, Map Scales, Fact Sheet 015-02, February 2002, page 1. https://pubs.usgs.gov/fs/2002/0015/report.pdf",
+    "National Institute of Standards and Technology (United States), Metric (SI) Prefixes, prefix tables. https://www.nist.gov/pml/owm/metric-si-prefixes",
+    "The Siyavula pages are under a Creative Commons Attribution License. We used their facts and wrote our own words.",
+    "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+}

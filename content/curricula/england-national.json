@@ -1,0 +1,13 @@
+{
+  "place": "England",
+  "country": "GB-ENG",
+  "name": "National curriculum in England",
+  "language": "en",
+  "source": "https://www.gov.uk/government/collections/national-curriculum",
+  "checked": "2026-12-30",
+  "courses": [
+    { "id": "ks3-mathematics", "name": "Key stage 3 mathematics", "packs": ["percentages", "simple-equations", "ratio", "averages-and-charts"] },
+    { "id": "ks3-science", "name": "Key stage 3 science", "packs": ["photosynthesis", "electric-circuits", "energy", "plant-and-animal-cells"] },
+    { "id": "ks4-science", "name": "Key stage 4 science", "packs": ["forces-and-motion", "energy", "atoms-and-periodic-table", "motion-graphs", "work-and-power", "chemical-reactions"] }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "place": "Italy",
+  "country": "IT",
+  "name": "Scuola secondaria di primo grado",
+  "language": "it",
+  "source": "https://www.mim.gov.it/documents/20182/10554370/curricolo_web.pdf/f91c31a0-5ed4-65f3-bfea-fb49adaba55f",
+  "checked": "2026-12-30",
+  "courses": [
+    { "id": "matematica", "name": "Matematica", "packs": ["percentages", "simple-equations", "ratio", "averages-and-charts"] },
+    { "id": "scienze", "name": "Scienze", "packs": ["photosynthesis", "plant-and-animal-cells", "electric-circuits", "energy"] }
+  ]
+}

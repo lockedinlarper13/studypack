@@ -1,0 +1,417 @@
+{
+  "formatVersion": 2,
+  "id": "forces-and-motion",
+  "title": "Forces and motion: the full lesson",
+  "language": "en",
+  "subject": "Physics",
+  "level": "Ages 14 to 16",
+  "curriculum": "National curriculum in England",
+  "class": "Key stage 4",
+  "edition": 2,
+  "lesson": [
+    {
+      "heading": "What a force is",
+      "body": "A force is a push or a pull. It can change how fast something moves, which way it moves, or its shape.\n\nWe measure force in newtons. The short form is N.\n\nExample: Mei squeezes a ball of soft clay. Her push changes its shape. Then she throws it. Her push makes it move. A wall stops it. The wall's push changes its speed."
+    },
+    {
+      "heading": "Forces that need touch",
+      "body": "Some forces act only when two things touch.\n\nSupport force: a surface pushes on something that rests on it. Many books call this the normal force.\nFriction: acts when two surfaces slide, or try to slide, over each other.\nTension: the pull in a rope or string.\nAir resistance: air pushes against things that move through it.\n\nExample: Yusuf pulls a box over the floor with a rope. Tension in the rope pulls the box forward. Friction from the floor pulls it back. The floor also pushes up on the box. That is the support force."
+    },
+    {
+      "heading": "Forces that do not need touch",
+      "body": "Some forces act across a gap.\n\nEarth's gravity pulls things towards Earth.\nA magnet can pull a steel clip without touching it.\nElectric charges can push or pull each other.\n\nExample: Diego kicks a ball into the air. His foot pushes it only while it touches the ball. Gravity pulls the ball down the whole time, on the way up and on the way down."
+    },
+    {
+      "heading": "A force has a size and a direction",
+      "body": "To describe a force, say how big it is and which way it points. 10 N to the left is not the same as 10 N to the right.\n\nIn a drawing, use an arrow. The arrow points the way the force points. A longer arrow means a bigger force.\n\nExample: Two friends push a heavy door. Each one pushes with 60 N. If both push the same way, the door opens. If they push from opposite sides at the same place, the door does not move."
+    },
+    {
+      "heading": "Mass and weight are different",
+      "body": "Mass is how much matter is in an object. We measure it in kilograms (kg). It is the same everywhere.\n\nWeight is the pull of gravity on the object. It is a force, so we measure it in newtons (N). It changes from place to place.\n\nOn Earth, gravity pulls each kilogram with about 9.8 N.\nweight = mass × 9.8\n\nSome schools use 10 or 9.81. Use the number that your teacher gives you.\n\nExample: A bag has a mass of 5 kg.\nOn Earth: 5 × 9.8 = 49\nIts weight is 49 N.\n\nThe Moon's gravity is about one sixth of Earth's.\nOn the Moon: 49 ÷ 6 is about 8\nIts weight is about 8 N. Its mass is still 5 kg."
+    },
+    {
+      "heading": "What one newton feels like",
+      "body": "Hold a 100 g object on your open hand. 100 g is 0.1 kg.\n0.1 × 9.8 = 0.98\nIt pushes down on your hand with about 1 N.\n\nNow think about bigger things.\n\nA 1 kg bag of rice weighs about 10 N.\nA child with a mass of 30 kg weighs about 300 N.\nA small car with a mass of 1000 kg weighs about 9800 N.\n\nThese numbers help you check your answers. If you find that a school bag weighs 5000 N, something went wrong.\n\nExample: Nadia works out the weight of a 6 kg box and gets 0.6 N. That is less than the weight of 100 g. She checks her work, and sees that she divided 6 by 9.8. The right answer is 6 × 9.8 = 58.8, so 58.8 N."
+    },
+    {
+      "heading": "The support force",
+      "body": "A book on a table does not fall. Gravity pulls it down, and the table pushes it up. The push from the table is the support force.\n\nA level surface has no slope. In this lesson, a flat floor or road is level. On a level surface, the support force is often the same size as the weight. This is true if the object does not move up or down and no other forces act in those directions.\n\nExample: A 3 kg box rests on a flat floor.\n3 × 9.8 = 29.4\nGravity pulls it down with 29.4 N. The floor pushes it up with 29.4 N.\n\nNow put another 3 kg box on top. The floor pushes up on the bottom box with 58.8 N, because it holds up both boxes."
+    },
+    {
+      "heading": "What friction does",
+      "body": "Friction acts along a surface. It acts against sliding.\n\nThe most friction you can get depends on two things. One is what the surfaces are like. The other is how hard they press together. Rough surfaces can often give more friction than smooth ones. A heavy box can have more friction with the floor than a light one.\n\nFriction can be useful. Without it, your shoes would slip and brakes would not work. It can also be a problem. It makes moving parts warm and wears them down.\n\nExample: Rub your hands together fast. They get warm. That is friction. Now press them together harder and rub again. It is harder to move them, because there is more friction."
+    },
+    {
+      "heading": "Friction can grow, up to a limit",
+      "body": "Push a heavy box gently and it does not move. Friction pushes the box the other way, just as hard as you push. Push harder and friction grows too. But friction has a limit. If you push harder than the limit, the box starts to move.\n\nExample: For one box, the limit is 80 N.\n\nYou push with 30 N. Friction is 30 N. The box stays still.\nYou push with 70 N. Friction is 70 N. The box stays still.\nYou push with 100 N. This is more than the limit, so the box moves. Once it slides, friction is about 80 N or a little less. It does not grow to 100 N.\n\nA common mistake is to say that friction is always 80 N here. When the box is still, friction only matches your push."
+    },
+    {
+      "heading": "How to draw a force diagram",
+      "body": "A force diagram shows all the forces on one object.\n\n1. Draw the object as a box or a dot.\n2. Draw an arrow straight down for its weight.\n3. Ask what touches the object. Draw an arrow for each force from those things. If a magnet or an electric charge is near, draw its force too.\n4. Make the arrows longer for bigger forces.\n5. Write the name and size next to each arrow.\n\nDraw only the forces that act on the object. Leave out the forces that it puts on other things.\n\nExample: A lamp hangs from a cord and does not move. Draw two arrows. Weight points down. Tension in the cord points up. The arrows are the same length, because the lamp stays still."
+    },
+    {
+      "heading": "Add forces that act along one line",
+      "body": "The resultant force is the one force that would do the same job as all the forces together. Some books call it the net force.\n\n1. Add the forces that point one way.\n2. Add the forces that point the other way.\n3. Take the smaller total from the bigger total. The resultant force points the way of the bigger total. If the two totals are equal, it is 0 N.\n\nExample 1: Lina pushes a box to the right with 50 N. Friction pushes it to the left with 20 N.\n50 − 20 = 30\nThe resultant force is 30 N to the right.\n\nExample 2: Lina and Omar both push a cart to the right, with 40 N and 35 N. Friction pushes it to the left with 25 N.\n40 + 35 = 75\n75 − 25 = 50\nThe resultant force is 50 N to the right."
+    },
+    {
+      "heading": "Look at each direction on its own",
+      "body": "Forces up and down do not cancel forces left and right. So work out each line by itself.\n\nExample: A 10 kg box is pulled along a flat floor.\n\nUp and down:\nWeight is 10 × 9.8 = 98, so 98 N down.\nThe support force is 98 N up.\n98 − 98 = 0\n\nLeft and right:\nThe pull is 60 N to the right.\nFriction is 45 N to the left.\n60 − 45 = 15\n\nThe resultant force is 15 N to the right. The box does not move up or down."
+    },
+    {
+      "heading": "Balanced forces: Newton's first law",
+      "body": "If the resultant force is 0 N, the forces are balanced. Then movement does not change.\n\nAn object that is still stays still.\nAn object that is moving keeps the same speed, in a straight line.\n\nThis is Newton's first law.\n\nExample 1: A cup rests on a shelf. Its weight and the support force are balanced. It stays still.\n\nExample 2: A train moves along a straight, flat track at a steady 20 metres per second. Its speed and direction do not change. So the forces on it must be balanced too."
+    },
+    {
+      "heading": "Why moving things slow down and stop",
+      "body": "When you stop pushing a moving object, it often slows down and stops. Many people think that its force is used up. This is wrong. An object does not carry a force inside it. If no force acts against it, it keeps moving without a push.\n\nMost things around us slow down because friction and air resistance act against them.\n\nExample 1: A ball rolls over grass and stops soon. On smooth ice it rolls much further, because there is less friction.\n\nExample 2: Mariam rides her bicycle along a straight, flat road at a steady speed. Friction and air resistance together push backward on her and the bicycle with 20 N. When she pedals, the road pushes the bicycle forward with 20 N. The forces are balanced, so her speed stays the same. If she stops pedalling, the backward forces are not balanced any more. She slows down."
+    },
+    {
+      "heading": "Inertia: why we wear seat belts",
+      "body": "Objects keep doing what they are doing while the resultant force on them is 0 N. This is called inertia.\n\nAn object with more mass has more inertia. It is harder to start, stop or turn.\n\nExample: A car moves at 15 metres per second. The people inside move at 15 metres per second too. The car hits something and stops. No force has stopped the people yet, so they keep moving forward. A seat belt pulls them back and slows them down.\n\nNothing throws them forward. They were already moving."
+    },
+    {
+      "heading": "What acceleration means",
+      "body": "Acceleration tells you how quickly speed or direction changes.\n\nFor movement in a straight line:\nacceleration = change in speed ÷ time\n\nSpeed is in metres per second (m/s). Time is in seconds (s). So acceleration is in m/s².\n\nExample 1: A bus starts from 0 m/s. After 6 seconds it moves at 12 m/s.\n12 − 0 = 12\n12 ÷ 6 = 2\nIts acceleration is 2 m/s². It gains 2 m/s of speed every second.\n\nExample 2: A bicycle slows from 10 m/s to 0 m/s in 5 seconds.\n10 − 0 = 10\n10 ÷ 5 = 2\nIt loses 2 m/s of speed every second. Its acceleration is 2 m/s², pointing backwards.\n\nMany books write this as −2 m/s². Here forwards is plus, so the minus sign means backwards."
+    },
+    {
+      "heading": "Unbalanced forces: Newton's second law",
+      "body": "If the resultant force is not 0 N, the object accelerates. It accelerates in the direction of the resultant force.\n\nresultant force = mass × acceleration\n\nForce is in N. Mass is in kg. Acceleration is in m/s².\n\nA short way to write it is F = ma. F is the resultant force, m is the mass and a is the acceleration.\n\nExample: A 10 kg box has a resultant force of 30 N to the right.\nacceleration = resultant force ÷ mass\n30 ÷ 10 = 3\nThe box accelerates at 3 m/s² to the right.\n\nIf the resultant force on the same box is twice as big, its acceleration is twice as big.\n60 ÷ 10 = 6\nNow it is 6 m/s²."
+    },
+    {
+      "heading": "Turning needs a force too",
+      "body": "Acceleration can be a change of direction. So an object that goes around a corner is accelerating, even if its speed stays the same. To do this, it needs a resultant force that is not 0 N.\n\nExample: A car goes around a corner to the right at a steady speed. The road pushes on the tyres, to the right. This push is friction. It turns the car.\n\nIf the road is covered in ice, there is very little friction. The car may slide straight on, even if the driver turns the wheel. That is the first law again.\n\nThe people in the car feel as if something pushes them to the left. Nothing does. Their bodies try to keep going straight on while the car turns to the right."
+    },
+    {
+      "heading": "Find the force, the mass or the acceleration",
+      "body": "If you know two of these numbers, you can find the third.\n\nTo find the resultant force, multiply: mass × acceleration.\nTo find the acceleration, divide: resultant force ÷ mass.\nTo find the mass, divide: resultant force ÷ acceleration.\n\nIf the mass is in grams, change it to kilograms first. 500 g is 0.5 kg.\n\nExample 1: What resultant force gives a 4 kg object an acceleration of 2.5 m/s²?\n4 × 2.5 = 10\nIt is 10 N.\n\nExample 2: A resultant force of 45 N acts on a 15 kg object. What is its acceleration?\n45 ÷ 15 = 3\nIt is 3 m/s².\n\nExample 3: A resultant force of 60 N gives an object an acceleration of 1.5 m/s². What is its mass?\n60 ÷ 1.5 = 40\nIts mass is 40 kg."
+    },
+    {
+      "heading": "More mass means less acceleration",
+      "body": "The same resultant force gives a smaller acceleration to an object with more mass.\n\nExample: The resultant force on a cart is 60 N.\n\nThe empty cart has a mass of 20 kg.\n60 ÷ 20 = 3\nIts acceleration is 3 m/s².\n\nThe full cart has a mass of 60 kg.\n60 ÷ 60 = 1\nIts acceleration is 1 m/s².\n\nThe mass is 3 times as big, so the acceleration is one third as big. This is why a full cart is slow to start."
+    },
+    {
+      "heading": "When there is friction, use two steps",
+      "body": "Newton's second law uses the resultant force. It does not use only your push.\n\nStep 1: Find the resultant force.\nStep 2: Divide it by the mass.\n\nExample: Priya pulls a 20 kg box straight forward along a flat floor with 90 N. Friction is 50 N.\n\nStep 1: 90 − 50 = 40\nThe resultant force is 40 N.\n\nStep 2: 40 ÷ 20 = 2\nThe acceleration is 2 m/s².\n\nA common mistake is to do 90 ÷ 20 = 4.5. That forgets friction."
+    },
+    {
+      "heading": "Slowing down",
+      "body": "To slow something down, the resultant force must point against its movement.\n\nExample: Chen and his bicycle have a total mass of 80 kg. He moves at 8 m/s and uses the brakes. The resultant force is 160 N backwards.\n\n160 ÷ 80 = 2\nHe loses 2 m/s of speed every second.\n\n8 ÷ 2 = 4\nHe stops after 4 seconds.\n\nWith a heavy bag, the total mass is 100 kg. The resultant force is still 160 N backwards.\n160 ÷ 100 = 1.6\n8 ÷ 1.6 = 5\nNow he needs 5 seconds. From the same speed and with the same force, more mass takes longer to stop."
+    },
+    {
+      "heading": "Falling when there is no air",
+      "body": "If there is no air, all objects fall with the same acceleration. On Earth it is about 9.8 m/s². Mass does not matter.\n\nWhy? A heavy object has a bigger weight pulling it down. But it also has more mass, so it needs a bigger force for the same acceleration. These two effects cancel out, so the acceleration is the same.\n\nExample: Compare two stones. With no air, weight is the only force on each stone. So weight is the resultant force.\n\n2 kg stone: weight is 2 × 9.8 = 19.6, so 19.6 N.\n19.6 ÷ 2 = 9.8\n\n10 kg stone: weight is 10 × 9.8 = 98, so 98 N.\n98 ÷ 10 = 9.8\n\nBoth accelerate at 9.8 m/s². Dropped together from the same height, they land together."
+    },
+    {
+      "heading": "Falling through air",
+      "body": "Air resistance pushes up on a falling object. It gets bigger as the object goes faster.\n\nAt first the object speeds up. Air resistance grows. In time it can be as big as the weight. Then the forces are balanced, and the speed stays the same. This steady speed is called terminal velocity. Velocity means speed in a given direction.\n\nExample: Ana jumps from a plane. Her mass with her equipment is 80 kg.\n80 × 9.8 = 784\nHer weight is 784 N.\n\nWhen air resistance is 300 N:\n784 − 300 = 484\nThe resultant force is 484 N down, so she is still speeding up. But her acceleration gets smaller as air resistance grows.\n\nWhen air resistance is 784 N, the resultant force is 0 N. She falls at a steady speed.\n\nTry this: Drop a flat sheet of paper. Then crush the same sheet into a ball and drop it from the same height. The ball takes less time to land. At the same speed, the ball has less air resistance than the flat sheet."
+    },
+    {
+      "heading": "Forces come in pairs: Newton's third law",
+      "body": "When you push something, it pushes you back. Every force has a partner. Many books call the two forces action and reaction.\n\nThe two forces are the same size.\nThey point in opposite directions.\nThey act on two different objects.\nThey act at the same time.\nThey are the same kind of force.\n\nTo name the pair, swap the two objects. \"The hand pushes the wall\" becomes \"the wall pushes the hand\".\n\nExample: Jamal stands on ice and pushes a wall with 40 N. The wall pushes Jamal with 40 N the other way. The push on Jamal makes him slide away from the wall."
+    },
+    {
+      "heading": "How pairs of forces make things move",
+      "body": "To move forward, push something backward. At the same time, that thing pushes you forward. The two pushes are a third law pair.\n\nWalking: your foot pushes the ground backward. The ground pushes you forward. This needs friction. On ice your foot slips.\n\nSwimming: your hands push the water backward. The water pushes you forward.\n\nRockets: the engine pushes hot gas out of the back. The gas pushes the rocket forward. This works in space too. A rocket does not need air to push against.\n\nExample: Blow up a balloon and let it go without tying it. Air rushes out one way. The balloon flies the other way."
+    },
+    {
+      "heading": "Why a crash changes the lighter object more",
+      "body": "In a crash, the two objects push each other with forces of the same size. But these forces do not have the same effect on each object. The object with less mass gets the bigger acceleration.\n\nExample: A small cart of 10 kg and a big cart of 50 kg hit each other. Each pushes the other with 100 N. There is no friction, so this push is the resultant force on each cart.\n\nSmall cart: 100 ÷ 10 = 10\nIts acceleration is 10 m/s².\n\nBig cart: 100 ÷ 50 = 2\nIts acceleration is 2 m/s².\n\nThe forces are equal. The movement of the small cart changes more, because it has less mass."
+    },
+    {
+      "heading": "A pair is not the same as balanced forces",
+      "body": "These two ideas are easy to mix up.\n\nBalanced forces act on one object. They cancel out, so the movement of that object does not change.\nIn a third law pair, each force acts on a different object. So the two forces cannot cancel out.\n\nExample: A book rests on a table.\n\nEarth pulls the book down. The table pushes the book up. Both act on the book, and they are balanced. They are not a third law pair.\n\nThese are the real pairs:\nEarth pulls the book down, and the book pulls Earth up.\nThe table pushes the book up, and the book pushes the table down.\n\nAsk one question: do both forces act on the same object? If they do, they are not a third law pair."
+    },
+    {
+      "heading": "How to solve a force problem",
+      "body": "1. Draw a force diagram.\n2. Look at each direction on its own. The forces up and down are often balanced.\n3. Find the resultant force along the line of movement.\n4. Use resultant force = mass × acceleration.\n5. Write the unit and the direction.\n6. Ask if the answer makes sense.\n\nExample: Carlos pulls a 25 kg crate to the right with 130 N. Friction is 55 N. The floor is flat.\n\nUp and down: the weight and the support force are balanced.\nLeft and right: 130 − 55 = 75\nThe resultant force is 75 N to the right.\n\n75 ÷ 25 = 3\nThe crate accelerates at 3 m/s² to the right.\n\nDoes it make sense? The pull is bigger than friction, so yes, it should speed up to the right."
+    },
+    {
+      "heading": "What to remember",
+      "body": "A force is a push or a pull, measured in newtons.\nMass is in kg and stays the same. Weight is in N and depends on gravity.\nThe resultant force is the one force that would do the same job as all the forces together.\n\nFirst law: if the resultant force is 0 N, movement does not change.\nSecond law: resultant force = mass × acceleration.\nThird law: forces come in pairs, equal and opposite, on two different objects.\n\nExample: A bicycle at a steady speed on a straight road shows the first law. The same bicycle speeding up shows the second. The tyre pushing the road back, and the road pushing the tyre forward, shows the third."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Which of these forces can act without touch?",
+      "choices": [
+        "Gravity",
+        "Friction",
+        "Tension in a rope"
+      ],
+      "answer": 0,
+      "explanation": "Gravity pulls things towards Earth even when nothing touches them. Friction needs two surfaces that touch. Tension needs a rope that is joined to the object.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Rosa has a mass of 50 kg on Earth. She travels to the Moon. What changes?",
+      "choices": [
+        "Her mass changes",
+        "Her weight changes",
+        "Her mass and weight both change"
+      ],
+      "answer": 1,
+      "explanation": "Mass is how much matter is in her body, so it stays 50 kg. Weight is the pull of gravity. The Moon's gravity is weaker, so her weight is less there.",
+      "reviewed": false
+    },
+    {
+      "prompt": "On Earth, gravity pulls each kilogram with 9.8 N. What is the weight of a 4 kg bag?",
+      "choices": [
+        "4 N",
+        "13.8 N",
+        "39.2 N"
+      ],
+      "answer": 2,
+      "explanation": "Weight = mass × 9.8, so 4 × 9.8 = 39.2. You get 13.8 if you add the numbers when you should multiply.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A box with a weight of 30 N rests on a flat floor. How hard does the floor push up on it?",
+      "choices": [
+        "30 N",
+        "15 N",
+        "0 N, because the floor does not move"
+      ],
+      "answer": 0,
+      "explanation": "The box stays still, so the forces on it are balanced. The floor must push up with the same size as the weight. A surface can push without moving.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A heavy box does not move until you push it with more than 80 N. You push it with 50 N. How big is the friction on it?",
+      "choices": [
+        "80 N",
+        "50 N",
+        "0 N"
+      ],
+      "answer": 1,
+      "explanation": "The box stays still, so the forces are balanced. Friction matches your push of 50 N. 80 N is only the most that friction can be before the box moves.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A box is pushed to the right with 80 N. Friction pushes it to the left with 30 N. What is the resultant force?",
+      "choices": [
+        "110 N to the right",
+        "50 N to the left",
+        "50 N to the right"
+      ],
+      "answer": 2,
+      "explanation": "The forces are in opposite directions, so take the smaller force from the bigger one: 80 − 30 = 50. The bigger force points right, so the resultant force points right.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Two people push a car to the right with 200 N and 250 N. Friction pushes it to the left with 150 N. What is the resultant force?",
+      "choices": [
+        "600 N to the right",
+        "300 N to the right",
+        "100 N to the right"
+      ],
+      "answer": 1,
+      "explanation": "Add the forces that point right: 200 + 250 = 450. Then take away friction: 450 − 150 = 300. The resultant force points right.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A bus is moving along a straight road. The forces on it are balanced. What happens to the bus?",
+      "choices": [
+        "It keeps the same speed",
+        "It slows down and stops",
+        "It moves faster and faster"
+      ],
+      "answer": 0,
+      "explanation": "Balanced forces do not change how something moves. The bus is already moving, so it keeps the same speed in a straight line. It would only slow down if the forces were not balanced.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Someone kicks a ball. It rolls across grass and stops. Why does it stop?",
+      "choices": [
+        "The force from the kick is used up",
+        "Moving things stop when nothing pushes them",
+        "Friction and air resistance act against it"
+      ],
+      "answer": 2,
+      "explanation": "Things do not need a force to keep moving, and a ball does not carry a force inside it. It stops because friction and air resistance act against it.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A bus stops suddenly. A person standing inside falls forward. Why?",
+      "choices": [
+        "The bus pushes the person forward",
+        "The person's body keeps moving forward",
+        "The person's weight gets bigger"
+      ],
+      "answer": 1,
+      "explanation": "The person was moving at the same speed as the bus. The bus stops, but the person's body keeps moving. This is inertia. Nothing pushes the person forward.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A bicycle speeds up from 2 m/s to 10 m/s in 4 seconds. What is its acceleration?",
+      "choices": [
+        "2 m/s²",
+        "2.5 m/s²",
+        "3 m/s²"
+      ],
+      "answer": 0,
+      "explanation": "First find the change in speed: 10 − 2 = 8. Then divide by the time: 8 ÷ 4 = 2. You get 2.5 if you forget to take away the starting speed.",
+      "reviewed": false
+    },
+    {
+      "prompt": "The resultant force on a 6 kg object is 24 N. What is its acceleration?",
+      "choices": [
+        "144 m/s²",
+        "18 m/s²",
+        "4 m/s²"
+      ],
+      "answer": 2,
+      "explanation": "Acceleration = resultant force ÷ mass, so 24 ÷ 6 = 4. You get 144 if you multiply when you should divide.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A cart has a mass of 5 kg. What resultant force gives it an acceleration of 3 m/s²?",
+      "choices": [
+        "8 N",
+        "15 N",
+        "2 N"
+      ],
+      "answer": 1,
+      "explanation": "Resultant force = mass × acceleration, so 5 × 3 = 15. You get 8 if you add the numbers when you should multiply.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A resultant force of 90 N gives an object an acceleration of 3 m/s². What is its mass?",
+      "choices": [
+        "270 kg",
+        "87 kg",
+        "30 kg"
+      ],
+      "answer": 2,
+      "explanation": "Mass = resultant force ÷ acceleration, so 90 ÷ 3 = 30. Check: 30 × 3 = 90. You get 270 if you multiply when you should divide.",
+      "reviewed": false
+    },
+    {
+      "prompt": "The same resultant force acts on an empty cart and on a full cart. Which one has the bigger acceleration?",
+      "choices": [
+        "The empty cart",
+        "The full cart",
+        "They are the same"
+      ],
+      "answer": 0,
+      "explanation": "The empty cart has less mass. The same resultant force gives a bigger acceleration to an object with less mass.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Priya pulls a 20 kg box straight forward along a flat floor with 100 N. Friction is 40 N. What is the acceleration of the box?",
+      "choices": [
+        "5 m/s²",
+        "3 m/s²",
+        "7 m/s²"
+      ],
+      "answer": 1,
+      "explanation": "First find the resultant force: 100 − 40 = 60. Then divide by the mass: 60 ÷ 20 = 3. You get 5 if you forget friction, and 7 if you add it.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A car moves forward and slows down. Which way does the resultant force on it point?",
+      "choices": [
+        "Forwards",
+        "Straight down",
+        "Backwards"
+      ],
+      "answer": 2,
+      "explanation": "To slow something down, the resultant force must point against its movement. The car moves forward, so the resultant force points backwards.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A tall glass tube has no air in it. A stone and a feather are dropped inside it, from the same height and at the same moment. What happens?",
+      "choices": [
+        "They land together",
+        "The stone lands first",
+        "The feather lands first"
+      ],
+      "answer": 0,
+      "explanation": "With no air, all objects fall with the same acceleration. In air, the feather is slower because air resistance has a big effect on it.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Ana falls through the air at a steady speed. How big is the air resistance on her?",
+      "choices": [
+        "Smaller than her weight",
+        "The same size as her weight",
+        "Bigger than her weight"
+      ],
+      "answer": 1,
+      "explanation": "A steady speed in a straight line means the forces are balanced. So air resistance is the same size as her weight. If air resistance were smaller than her weight, she would speed up.",
+      "reviewed": false
+    },
+    {
+      "prompt": "You push a wall with 40 N. What does the wall do?",
+      "choices": [
+        "It does not push, because it cannot move",
+        "It pushes you back with less than 40 N",
+        "It pushes you back with 40 N"
+      ],
+      "answer": 2,
+      "explanation": "Forces come in pairs of the same size. The wall pushes back with 40 N, even though it does not move.",
+      "reviewed": false
+    },
+    {
+      "prompt": "You start to walk forward. Which force pushes you forward?",
+      "choices": [
+        "The ground pushes your foot forward",
+        "Your foot pushes the ground backward",
+        "Your weight pulls you forward"
+      ],
+      "answer": 0,
+      "explanation": "Your foot pushes the ground backward, but that force acts on the ground. Its partner is the push of the ground on your foot. That one acts on you, so it moves you forward.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A rocket is in space, where there is no air. Its engine pushes out hot gas. How does this speed up the rocket?",
+      "choices": [
+        "The gas pushes against the air behind the rocket",
+        "The gas pushes the rocket forward",
+        "It does not, because there is no air"
+      ],
+      "answer": 1,
+      "explanation": "The engine pushes gas backward, and the gas pushes the rocket forward. This is a third law pair. It needs no air.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Jamal pushes a wall, and the wall pushes Jamal. Why do these two forces not cancel out?",
+      "choices": [
+        "The wall's push is bigger",
+        "They act at different times",
+        "They act on different objects"
+      ],
+      "answer": 2,
+      "explanation": "Forces can only cancel out if they act on the same object. One of these acts on the wall, and the other acts on Jamal. They are the same size and act at the same time.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A book rests on a table. Its weight pulls it down, and the table pushes it up with a force of the same size. Why are these two forces not a third law pair?",
+      "choices": [
+        "Both of them act on the book",
+        "The book is not moving",
+        "One of them is not a real force"
+      ],
+      "answer": 0,
+      "explanation": "The two forces of a third law pair act on two different objects. The weight and the support force both act on the book. They are balanced forces.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A big truck hits a small car. Which one is pushed with the bigger force in the crash?",
+      "choices": [
+        "The small car",
+        "Both the same",
+        "The big truck"
+      ],
+      "answer": 1,
+      "explanation": "The truck pushes the car, and the car pushes the truck. These are a third law pair, so they are the same size. The car's movement changes more because it has less mass.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "NASA Glenn Research Center, Beginner's Guide to Aeronautics: Newton's Laws of Motion; Weight Equation; Motion of Free Falling Object; Falling Object with Air Resistance. www1.grc.nasa.gov/beginners-guide-to-aeronautics",
+    "Siyavula, Physical Sciences Grade 11, chapter 2, Newton's laws, sections 2.2 to 2.4. siyavula.com",
+    "NASA Science, Moon Facts (the Moon's gravity). science.nasa.gov/moon/facts",
+    "Uses information from NASA pages. NASA has not checked this lesson.",
+    "England, Department for Education, National curriculum: science programmes of study, key stages 3 and 4, physics (used to choose what to teach). gov.uk"
+  ]
+}

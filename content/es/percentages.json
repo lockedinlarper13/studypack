@@ -1,0 +1,105 @@
+{
+  "formatVersion": 2,
+  "id": "percentages-es",
+  "translationOf": "percentages",
+  "title": "Cómo usar los porcentajes",
+  "language": "es",
+  "subject": "Matemáticas",
+  "level": "De 11 a 16 años",
+  "edition": 2,
+  "lesson": [
+    {
+      "heading": "«Por ciento» significa «de cada 100»",
+      "body": "«Por ciento» significa «de cada 100». El signo es %.\n\nUna caja tiene 100 bolígrafos. 8 son rojos. Entonces, el 8 % de los bolígrafos son rojos.\n\nEl 100 % es el total.\nEl 50 % es la mitad, porque 50 es la mitad de 100.\nEl 25 % es la cuarta parte, porque 25 es la cuarta parte de 100."
+    },
+    {
+      "heading": "Escribe una parte como porcentaje",
+      "body": "Usa este método cuando conozcas la parte y el total.\n\n1. Multiplica la parte por 100.\n2. Divide el resultado entre el total.\n\nEjemplo: Amina responde bien 14 de las 20 preguntas. La parte es 14. El total es 20.\n\n14 · 100 = 1400\n1400 : 20 = 70\n\nAmina acertó el 70 % de las preguntas."
+    },
+    {
+      "heading": "Calcula el porcentaje de una cantidad",
+      "body": "Empieza por el 10 % o por el 1 %, porque los dos son fáciles de calcular.\n\nPara calcular el 10 %, divide entre 10.\nPara calcular el 1 %, divide entre 100.\n\nEjemplo: ¿Cuánto es el 30 % de 250 litros?\n\nEl 10 % de 250 es 25.\nEl 30 % es 3 veces el 10 %.\n3 · 25 = 75\n\nEntonces, el 30 % de 250 litros son 75 litros.\n\nEjemplo: ¿Cuánto es el 7 % de 300 gramos?\n\nEl 1 % de 300 es 3.\nEl 7 % es 7 veces el 1 %.\n7 · 3 = 21\n\nEntonces, el 7 % de 300 gramos son 21 gramos."
+    },
+    {
+      "heading": "Cómo aumentar o disminuir una cantidad en un porcentaje",
+      "body": "Un aumento hace más grande una cantidad. Una disminución la hace más pequeña.\n\n1. Calcula cuánto es ese porcentaje de la cantidad inicial.\n2. Si es un aumento, suma el resultado a la cantidad inicial. Si es una disminución, réstale el resultado a la cantidad inicial.\n\nEjemplo: En una finca hay 400 árboles. Una tormenta derriba el 15 %. ¿Cuántos siguen en pie?\n\nEl 10 % de 400 es 40.\nEl 5 % es la mitad del 10 %, es decir, 20.\n40 + 20 = 60\nEntonces, el 15 % de 400 es 60.\n\n400 − 60 = 340\n\nSiguen en pie 340 árboles.\n\nCompruébalo de otra manera. Si cayó el 15 %, sigue en pie el 85 %. El 85 % de 400 también es 340."
+    },
+    {
+      "heading": "Calcula la variación porcentual",
+      "body": "La variación porcentual compara un cambio con la cantidad inicial.\n\n1. Calcula cuánto cambió la cantidad.\n2. Multiplica el cambio por 100.\n3. Divide el resultado entre la cantidad inicial.\n\nEjemplo: Una planta medía 50 cm. Ahora mide 60 cm.\n\n60 − 50 = 10\n10 · 100 = 1000\n1000 : 50 = 20\n\nLa planta creció un 20 %.\n\nDivide siempre entre la cantidad inicial, no entre la cantidad nueva."
+    },
+    {
+      "heading": "Subir un 10 % y luego bajar un 10 % no lleva al número inicial",
+      "body": "Cuanto mayor es un número, mayor es su 10 %.\n\nEjemplo: Una escuela tiene 200 estudiantes. El número de estudiantes sube un 10 %.\n\nEl 10 % de 200 es 20.\n200 + 20 = 220\n\nAl año siguiente, el número de estudiantes baja un 10 %. Ahora hay que calcular el 10 % de 220, no el 10 % de 200.\n\nEl 10 % de 220 es 22.\n220 − 22 = 198\n\nAl final, la escuela tiene 198 estudiantes, no 200."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "¿Qué significa «40 %»?",
+      "choices": ["1 de cada 40", "40 de cada 100", "100 de cada 40"],
+      "answer": 1,
+      "explanation": "«Por ciento» significa «de cada 100». Así que «40 %» significa 40 de cada 100.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Diego responde bien 18 de las 25 preguntas. ¿Qué porcentaje de las preguntas acertó?",
+      "choices": ["18 %", "28 %", "72 %"],
+      "answer": 2,
+      "explanation": "Multiplica la parte por 100 y divide el resultado entre el total. 18 · 100 = 1800, y 1800 : 25 = 72. Así que acertó el 72 %. El 28 % restante son las preguntas que falló.",
+      "reviewed": false
+    },
+    {
+      "prompt": "¿Cuánto es el 30 % de 90 kg?",
+      "choices": ["27 kg", "60 kg", "3 kg"],
+      "answer": 0,
+      "explanation": "El 10 % de 90 es 9. El 30 % es 3 veces el 10 %, y 3 · 9 = 27. Si elegiste 60 kg, le restaste 30 a 90 en vez de calcular el 30 %.",
+      "reviewed": false
+    },
+    {
+      "prompt": "¿Cuánto es el 6 % de 200 metros?",
+      "choices": ["120 metros", "12 metros", "6 metros"],
+      "answer": 1,
+      "explanation": "El 1 % de 200 es 2, y 6 · 2 = 12. Si elegiste 120 metros, calculaste el 60 % en vez del 6 %.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un depósito tiene 500 litros de agua. Se gasta el 20 %. ¿Cuánta agua queda?",
+      "choices": ["100 litros", "480 litros", "400 litros"],
+      "answer": 2,
+      "explanation": "El 10 % de 500 es 50, así que el 20 % es 100. Esos 100 litros son el agua que se gastó. Réstaselos a los 500 litros iniciales para saber cuánta queda: 500 − 100 = 400.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una biblioteca tiene 300 libros. El número de libros sube un 15 %. ¿Cuántos libros tiene ahora?",
+      "choices": ["345", "315", "45"],
+      "answer": 0,
+      "explanation": "El 10 % de 300 es 30, y el 5 % es la mitad del 10 %, es decir, 15. Entonces, el 15 % es 45. Súmalo a la cantidad inicial: 300 + 45 = 345. Si elegiste 45, calculaste solo el aumento.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una clase pasa de 20 a 25 estudiantes. ¿Cuál es el aumento porcentual?",
+      "choices": ["5 %", "25 %", "20 %"],
+      "answer": 1,
+      "explanation": "El cambio es de 5 estudiantes. Multiplícalo por 100 y divide el resultado entre la cantidad inicial. 5 · 100 = 500, y 500 : 20 = 25. Así que el aumento es del 25 %. Si elegiste 20 %, dividiste entre la cantidad nueva.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un saco de arroz pesaba 50 kg. Ahora pesa 40 kg. ¿Cuál es la disminución porcentual?",
+      "choices": ["20 %", "25 %", "10 %"],
+      "answer": 0,
+      "explanation": "El cambio es de 10 kg. Multiplícalo por 100 y divide el resultado entre el peso inicial. 10 · 100 = 1000, y 1000 : 50 = 20. Así que la disminución es del 20 %. Si elegiste 25 %, dividiste entre el peso nuevo.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Empieza con 100. Auméntalo un 20 %. Después, disminuye el resultado un 20 %. ¿Cuánto te queda?",
+      "choices": ["100", "80", "96"],
+      "answer": 2,
+      "explanation": "El 20 % de 100 es 20, así que el primer resultado es 120. Después, el 20 % de 120 es 24, y 120 − 24 = 96. La segunda vez, el 20 % es una cantidad mayor porque se calcula sobre 120, no sobre 100.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "Siyavula, Mathematics Grade 8, section 13.4, Calculations using percentages. siyavula.com/read/za/mathematics/grade-8/fractions/13-fractions-04",
+    "Australian Mathematical Sciences Institute, Percentages: A guide for teachers, Years 7 to 8, 2011, pages 4 to 13. amsi.org.au/teacher_modules/pdfs/Percentages.pdf"
+  ]
+}

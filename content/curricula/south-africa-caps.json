@@ -1,0 +1,18 @@
+{
+  "place": "South Africa",
+  "country": "ZA",
+  "name": "Curriculum and Assessment Policy Statement (CAPS)",
+  "language": "en",
+  "source": "https://www.education.gov.za/Curriculum/CurriculumAssessmentPolicyStatements(CAPS).aspx",
+  "checked": "2026-12-30",
+  "courses": [
+    { "id": "grade-7-mathematics", "name": "Grade 7 Mathematics", "packs": ["percentages", "ratio", "averages-and-charts"] },
+    { "id": "grade-7-natural-sciences", "name": "Grade 7 Natural Sciences", "packs": ["energy"] },
+    { "id": "grade-8-mathematics", "name": "Grade 8 Mathematics", "packs": ["simple-equations", "ratio", "averages-and-charts"] },
+    { "id": "grade-8-natural-sciences", "name": "Grade 8 Natural Sciences", "packs": ["photosynthesis", "electric-circuits"] },
+    { "id": "grade-9-mathematics", "name": "Grade 9 Mathematics", "packs": ["averages-and-charts", "probability", "straight-line-graphs", "quadratic-equations"] },
+    { "id": "grade-9-natural-sciences", "name": "Grade 9 Natural Sciences", "packs": ["forces-and-motion", "plant-and-animal-cells", "electric-circuits", "chemical-reactions"] },
+    { "id": "grade-10-physical-sciences", "name": "Grade 10 Physical Sciences", "packs": ["atoms-and-periodic-table", "motion-graphs", "chemical-reactions"] },
+    { "id": "grade-11-physical-sciences", "name": "Grade 11 Physical Sciences", "packs": ["forces-and-motion"] }
+  ]
+}

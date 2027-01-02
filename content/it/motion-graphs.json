@@ -1,0 +1,119 @@
+{
+  "formatVersion": 2,
+  "id": "motion-graphs-it",
+  "translationOf": "motion-graphs",
+  "title": "Velocità, accelerazione e grafici del movimento",
+  "language": "it",
+  "subject": "Fisica",
+  "level": "Dai 14 ai 16 anni",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "La velocità media è la distanza totale divisa per il tempo totale",
+      "body": "La velocità ti dice quanta distanza percorre un oggetto in ogni unità di tempo, per esempio in ogni secondo.\n\nIn fisica la parola «velocità» può indicare due idee diverse. In questa lezione «velocità», da sola, dice soltanto quanto velocemente ci si muove (molti libri scrivono «velocità scalare»). Quando contano anche la direzione e il verso, scriviamo sempre «velocità vettoriale».\n\nvelocità media = distanza percorsa : tempo\n\nMisuriamo la distanza in metri (m) e il tempo in secondi (s). Allora la velocità è in metri al secondo (m/s). «Al secondo» vuol dire «in ogni secondo».\n\nEsempio: Tariq va in bicicletta per 30 minuti e percorre 5400 metri.\nPrima trasforma il tempo in secondi. Sono 30 × 60 = 1800 s.\nLa velocità media è 5400 : 1800 = 3 m/s.\n\nPer i viaggi lunghi usiamo spesso i kilometri all'ora (km/h). In un'ora ci sono 3600 secondi. Quindi a 1 m/s percorri 3600 metri in un'ora. 1 kilometro è uguale a 1000 metri, quindi 3600 metri sono 3,6 kilometri. Per passare da m/s a km/h, moltiplica per 3,6.\n3 × 3,6 = 10,8, quindi 3 m/s e 10,8 km/h sono la stessa velocità.\n\nQuesta è una velocità media, cioè calcolata su tutto il viaggio. Su una strada Tariq può andare più veloce, e su un'altra può fermarsi per un po'.\n\nSe un viaggio ha più parti, prima somma tutte le distanze e tutti i tempi. Poi dividi. Non fare la media delle velocità."
+    },
+    {
+      "heading": "La velocità vettoriale ha anche una direzione e un verso",
+      "body": "La distanza percorsa è la lunghezza di tutto il percorso. Lo spostamento, invece, si misura in linea retta, dal punto di partenza al punto di arrivo. Lo spostamento ha un valore (nei libri: modulo), una direzione e un verso.\n\nLa direzione è la linea lungo cui ti muovi, per esempio la linea est-ovest. Il verso ti dice da che parte vai su quella linea, per esempio a est.\n\nLa velocità vettoriale ti dice quanto rapidamente cambia la posizione, e in quale direzione e verso. Per esempio, «5 m/s verso nord» è una velocità vettoriale.\n\nvelocità vettoriale media = spostamento : tempo\n\nEsempio: Ana esce di casa e cammina per 80 m verso est, fino a un negozio. Poi cammina per 80 m verso ovest e torna a casa. In tutto impiega 160 s.\nLa distanza percorsa è 80 + 80 = 160 m.\nLo spostamento è 0 m, perché Ana è di nuovo al punto di partenza.\nLa velocità media è 160 : 160 = 1 m/s.\nLa velocità vettoriale media è 0 : 160 = 0 m/s.\n\nAna si è mossa, ma la velocità vettoriale media è 0. Non è un errore. Con 80 m verso est e 80 m verso ovest, Ana torna al punto di partenza.\n\nNelle prossime sezioni, tutto si muove in linea retta e niente torna indietro. In questo caso la velocità è il valore (il modulo) della velocità vettoriale."
+    },
+    {
+      "heading": "L'accelerazione ti dice quanto rapidamente cambia la velocità vettoriale",
+      "body": "Quando la velocità vettoriale cambia, c'è un'accelerazione.\n\naccelerazione = variazione della velocità vettoriale : tempo\nvariazione della velocità vettoriale = velocità vettoriale finale − velocità vettoriale iniziale\n\nSe la velocità vettoriale cambia in modo uniforme, ogni secondo cambia della stessa quantità. Se la variazione non è uniforme, questa regola ti dà l'accelerazione media.\n\nL'unità di misura è il metro al secondo quadrato (m/s²). Ti dice di quanti m/s cambia la velocità vettoriale ogni secondo.\n\nEsempio: uno scooter si muove in avanti. Prendiamo come positivo il verso in avanti. La sua velocità aumenta in modo uniforme da 2 m/s a 8 m/s in 3 s.\nLa variazione della velocità vettoriale è 8 − 2 = 6 m/s.\nL'accelerazione è 6 : 3 = 2 m/s².\nQuindi ogni secondo la velocità aumenta di 2 m/s. Prima è 2, poi 4, poi 6, poi 8.\n\nPoi lo scooter rallenta in modo uniforme da 8 m/s a 0 in 4 s.\nLa variazione della velocità vettoriale è 0 − 8 = −8 m/s.\nL'accelerazione è −8 : 4 = −2 m/s².\nLo scooter si muove in avanti. Il segno meno ti dice che sta rallentando, non che va all'indietro.\n\nUna velocità alta non vuol dire un'accelerazione alta. Un aereo può volare dritto a una velocità costante di 240 m/s. La sua velocità vettoriale non cambia, quindi la sua accelerazione è 0."
+    },
+    {
+      "heading": "Su un grafico spazio-tempo, la pendenza indica la velocità",
+      "body": "Un grafico ha due assi, cioè due linee con i numeri. In un grafico spazio-tempo, il tempo è sull'asse orizzontale, in basso. Sull'asse verticale, di lato, c'è lo spazio, cioè la distanza percorsa. Il grafico mostra, in ogni momento, quanta distanza ha percorso un oggetto dall'inizio.\n\nEcco la camminata di una persona che si chiama Li. Immagina il grafico, oppure disegnalo con questi numeri. Il grafico ha tre tratti dritti.\nDa 0 a 40 s, la linea sale da 0 m a 60 m.\nDa 40 a 60 s, la linea è orizzontale, a 60 m.\nDa 60 a 80 s, la linea sale da 60 m a 100 m.\n\nLa pendenza (in matematica, coefficiente angolare) ti dice quanto è ripida la linea.\npendenza = variazione in verticale : variazione in orizzontale\nSu questo grafico, dividi la variazione della distanza percorsa per la variazione del tempo. Quindi la pendenza è la velocità.\n\nNel primo tratto la velocità è 60 : 40 = 1,5 m/s.\nNel tratto orizzontale la velocità è 0 : 20 = 0 m/s. Il tempo passa, ma la distanza percorsa non cambia. Vuol dire che Li si ferma.\nNell'ultimo tratto la velocità è (100 − 60) : (80 − 60) = 40 : 20 = 2 m/s.\n\nSullo stesso grafico, una linea più ripida indica una velocità più alta. Se la linea è una curva che diventa sempre più ripida, la velocità sta aumentando.\n\nIl grafico non è un disegno della strada. Una linea che sale non vuol dire che Li cammina in salita."
+    },
+    {
+      "heading": "Su un grafico velocità-tempo, la pendenza indica l'accelerazione",
+      "body": "Anche in un grafico velocità-tempo il tempo è sull'asse orizzontale. Ma adesso sull'asse verticale c'è la velocità. Quindi la stessa forma ha un altro significato. Prima di tutto, leggi sempre che cosa c'è scritto sui due assi.\n\nEcco il viaggio di un autobus tra due fermate. Immagina o disegna anche questo grafico. Anche qui ci sono tre tratti dritti. Una linea dritta che sale indica che la velocità aumenta in modo uniforme.\nDa 0 a 5 s, la linea sale da 0 a 10 m/s.\nDa 5 a 15 s, la linea è orizzontale, a 10 m/s.\nDa 15 a 20 s, la linea scende da 10 m/s a 0.\n\nNel primo tratto l'accelerazione è 10 : 5 = 2 m/s². La velocità dell'autobus aumenta.\nNel tratto orizzontale la velocità resta 10 m/s. L'accelerazione è 0, ma l'autobus si sta ancora muovendo.\nNell'ultimo tratto la variazione è 0 − 10 = −10 m/s, e −10 : 5 = −2 m/s². L'autobus rallenta. Non va all'indietro.\n\nConfronta i due tipi di grafico.\nLinea orizzontale su un grafico spazio-tempo: l'oggetto è fermo.\nLinea orizzontale su un grafico velocità-tempo: l'oggetto si muove a velocità costante. Qui la linea orizzontale vuol dire «fermo» soltanto se si trova a 0."
+    },
+    {
+      "heading": "L'area sotto un grafico velocità-tempo è la distanza percorsa",
+      "body": "A velocità costante, distanza percorsa = velocità × tempo. Su un grafico velocità-tempo, questa è l'area tra la linea e l'asse orizzontale. L'asse orizzontale deve trovarsi dove la velocità è 0. L'area ti dà la distanza percorsa anche quando la velocità cambia.\n\nUsiamo lo stesso autobus.\n\nNel tratto orizzontale, da 5 a 15 s, la figura è un rettangolo. La base è 10 s e l'altezza è 10 m/s.\nLa distanza percorsa è 10 × 10 = 100 m.\n\nNel primo tratto, da 0 a 5 s, la figura è un triangolo. La base è 5 s e l'altezza è 10 m/s. Questo triangolo è la metà di un rettangolo con la stessa base e la stessa altezza.\nLa distanza percorsa è 5 × 10 : 2 = 25 m.\n\nNell'ultimo tratto, da 15 a 20 s, c'è un triangolo grande quanto il primo.\nLa distanza percorsa è 25 m.\n\nLa distanza totale è 25 + 100 + 25 = 150 m.\nTutto il viaggio dura 20 s, quindi la velocità media è 150 : 20 = 7,5 m/s.\n\nIl risultato ha senso. La velocità più alta è 10 m/s, ma all'inizio e alla fine l'autobus è più lento."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Una persona percorre di corsa 1200 m in 5 minuti. Qual è la sua velocità media in metri al secondo?",
+      "choices": ["4 m/s", "240 m/s", "0,25 m/s"],
+      "answer": 0,
+      "explanation": "Prima trasforma il tempo. Sono 5 × 60 = 300 s. Poi dividi e ottieni 1200 : 300 = 4 m/s. Se dividi per 5, ottieni 240, ma questi sono metri al minuto. Se dividi il tempo per la distanza, ottieni 0,25.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un autobus percorre 60 km nella prima ora. Poi, nelle 2 ore successive, percorre soltanto 36 km. Qual è la velocità media per tutto il viaggio?",
+      "choices": ["48 km/h", "39 km/h", "32 km/h"],
+      "answer": 2,
+      "explanation": "Prima somma, poi dividi. La distanza è 60 + 36 = 96 km, e il tempo è 1 + 2 = 3 ore. 96 : 3 = 32 km/h. Le velocità medie nelle due parti del viaggio sono 60 e 18 km/h, e la loro media è 39. Questo risultato è sbagliato, perché l'autobus viaggia per più tempo alla velocità più bassa. Se calcoli 96 : 2, ottieni 48, ma le ore sono 3.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Kofi fa di corsa un giro intorno a un campo. Il percorso è lungo 400 m e Kofi impiega 80 s. Alla fine si ferma al punto di partenza. Quale frase è giusta?",
+      "choices": ["La velocità media e la velocità vettoriale media sono tutte e due 5 m/s", "La velocità media è 5 m/s e la velocità vettoriale media è 0", "La velocità media e la velocità vettoriale media sono tutte e due 0"],
+      "answer": 1,
+      "explanation": "La distanza percorsa è 400 m, quindi la velocità media è 400 : 80 = 5 m/s. Kofi torna al punto di partenza, quindi lo spostamento è 0. Allora la velocità vettoriale media è 0 : 80 = 0. Per la velocità media conta tutto il percorso. Per la velocità vettoriale media conta lo spostamento, non la lunghezza del percorso.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un treno viaggia su un binario dritto. La sua velocità aumenta in modo uniforme da 5 m/s a 20 m/s in 10 s. Qual è l'accelerazione del treno?",
+      "choices": ["1,5 m/s²", "2 m/s²", "15 m/s²"],
+      "answer": 0,
+      "explanation": "La variazione della velocità vettoriale è 20 − 5 = 15 m/s. Dividi per il tempo e ottieni 15 : 10 = 1,5 m/s². Se calcoli 20 : 10, ottieni 2, ma così dimentichi che il treno si stava già muovendo. Il numero 15 è soltanto la variazione della velocità vettoriale, prima di dividere.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Questi tre mezzi si muovono in linea retta. Se la velocità di un mezzo cambia, cambia in modo uniforme. Quale mezzo ha l'accelerazione più grande?",
+      "choices": ["Un aereo che vola a una velocità costante di 240 m/s", "Un'auto che passa da 20 m/s a 30 m/s in 10 s", "Una bicicletta che passa da 0 a 6 m/s in 3 s"],
+      "answer": 2,
+      "explanation": "La velocità della bicicletta cambia di 6 m/s in 3 s, quindi l'accelerazione è 6 : 3 = 2 m/s². La velocità dell'auto cambia di 10 m/s in 10 s, quindi l'accelerazione è 10 : 10 = 1 m/s². L'aereo è il più veloce, ma la sua velocità vettoriale non cambia, quindi la sua accelerazione è 0. Per l'accelerazione conta quanto rapidamente cambia la velocità vettoriale, non quanto è alta la velocità.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un grafico spazio-tempo mostra la camminata di una persona. Il grafico ha tre tratti dritti. La linea sale, poi è orizzontale, poi sale in modo più ripido. Che cosa ha fatto la persona?",
+      "choices": ["Ha camminato in salita, poi in piano, poi su una salita più ripida", "Ha camminato, poi si è fermata, poi ha camminato più veloce di prima", "Ha camminato, poi ha tenuto una velocità costante, poi è andata sempre più veloce"],
+      "answer": 1,
+      "explanation": "Su questo grafico la pendenza è la velocità. Una linea orizzontale vuol dire che la distanza percorsa non cambia, quindi la persona si è fermata. L'ultimo tratto è più ripido, quindi la velocità è più alta. Il grafico non è un disegno delle salite. Nell'ultimo tratto, una linea dritta indica una sola velocità costante. Se la persona andasse sempre più veloce, la linea sarebbe una curva.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Su un grafico spazio-tempo, tra 10 s e 30 s c'è una linea dritta. A 10 s la distanza percorsa è 20 m. A 30 s è 80 m. Qual è la velocità tra questi due momenti?",
+      "choices": ["2 m/s", "2,7 m/s", "3 m/s"],
+      "answer": 2,
+      "explanation": "Usa le variazioni. La distanza percorsa cambia di 80 − 20 = 60 m. Il tempo cambia di 30 − 10 = 20 s. 60 : 20 = 3 m/s. Se calcoli 80 : 30, ottieni circa 2,7, ma così dimentichi il primo punto. Se calcoli 60 : 30, ottieni 2, ma così dimentichi che l'intervallo di tempo comincia a 10 s.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un grafico velocità-tempo descrive il movimento di un oggetto. Da 0 a 10 s la linea è orizzontale, a 12 m/s. Che cosa ti dice il grafico?",
+      "choices": ["L'oggetto è fermo", "L'oggetto si muove a una velocità costante di 12 m/s", "La velocità dell'oggetto aumenta di 12 m/s ogni secondo"],
+      "answer": 1,
+      "explanation": "Sull'asse verticale di questo grafico c'è la velocità. Una linea orizzontale vuol dire che la velocità resta uguale, a 12 m/s. Una linea orizzontale vuol dire «fermo» su un grafico spazio-tempo, non qui. Se la velocità dell'oggetto aumentasse, la linea salirebbe.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una persona in bicicletta parte da 0 m/s. La sua velocità aumenta in modo uniforme e arriva a 8 m/s in 10 s. Quanta distanza percorre la persona in questi 10 s?",
+      "choices": ["0,8 m", "40 m", "80 m"],
+      "answer": 1,
+      "explanation": "Sul grafico velocità-tempo la figura sotto la linea è un triangolo. La base è 10 s e l'altezza è 8 m/s. L'area è 10 × 8 : 2 = 40 m. Se usi tutto il rettangolo, ottieni 80, ma la velocità arriva a 8 m/s soltanto alla fine. Se calcoli 8 : 10, ottieni 0,8. Questa è l'accelerazione, non la distanza.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Il grafico velocità-tempo di un'auto è una linea dritta che scende fino a 0. Che cosa fa l'auto?",
+      "choices": ["Rallenta fino a fermarsi", "Torna al punto da cui è partita", "Va in discesa a velocità costante"],
+      "answer": 0,
+      "explanation": "La velocità diminuisce fino a 0, quindi l'auto rallenta e si ferma. Il grafico non mostra che l'auto cambia verso. La linea scende perché la velocità diminuisce. Non indica che l'auto torna indietro o che va in discesa. A velocità costante, la linea sarebbe orizzontale.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "From siyavula.com: Physical Sciences Grade 10, section 21.2, Reference frame, part on displacement and distance. https://www.siyavula.com/read/za/physical-sciences/grade-10/motion-in-one-dimension/21-motion-in-one-dimension-02 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 21.3, Speed and velocity. https://www.siyavula.com/read/za/physical-sciences/grade-10/motion-in-one-dimension/21-motion-in-one-dimension-03 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 21.4, Acceleration. https://www.siyavula.com/read/za/physical-sciences/grade-10/motion-in-one-dimension/21-motion-in-one-dimension-04 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 21.6, Description of motion. https://www.siyavula.com/read/za/physical-sciences/grade-10/motion-in-one-dimension/21-motion-in-one-dimension-06 (CC BY 3.0)",
+    "NASA Glenn Research Center, Displacement, Velocity, Acceleration. https://www.grc.nasa.gov/WWW/K-12/airplane/disvelac.html",
+    "Department for Education, England, Biology, chemistry and physics GCSE subject content, Forces and motion. https://assets.publishing.service.gov.uk/media/5cd2b951ed915d50c208b4d5/GCSE_single_science_updated_May_2019.pdf",
+    "The Siyavula pages are under a Creative Commons Attribution License. We used their facts and wrote our own words.",
+    "Contains public sector information licensed under the Open Government Licence v3.0.",
+    "Uses information from NASA pages. NASA has not checked this lesson."
+  ]
+}

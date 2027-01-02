@@ -1,0 +1,152 @@
+{
+  "formatVersion": 2,
+  "id": "quadratic-equations",
+  "title": "Quadratic equations",
+  "language": "en",
+  "subject": "Maths",
+  "level": "Ages 14 to 16",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "A quadratic equation has x² in it",
+      "body": "x² means x × x. We say \"x squared\". If x is 5, then x² is 5 × 5 = 25.\n\nA quadratic equation has x² in it, but nothing higher, such as x³ (x × x × x). Here is one:\nx² − 7x + 12 = 0\n\"7x\" means 7 × x, and \"−x\" means −1 × x.\n\nTo solve it means to find every x that makes it true. Let us test some numbers.\n\nx = 3: 9 − 21 + 12 = 0. This is true, so 3 is a solution.\nx = 4: 16 − 28 + 12 = 0. This is true, so 4 is a solution too.\nx = 5: 25 − 35 + 12 = 2. This is not 0, so 5 is not a solution.\n\nAn equation such as 2x + 6 = 0 has only one solution. A quadratic equation can have two. It can also have one, or none. It never has more than two.\n\nSolutions are also called roots."
+    },
+    {
+      "heading": "A square root can be positive or negative",
+      "body": "The easiest quadratic equations have only x² and a number.\n\nx² = 49\n\n7 × 7 = 49, so x = 7 is a solution. But there is one more. A negative number times a negative number is positive:\n(−7) × (−7) = 49\nSo x = −7 is a solution too. We write x = 7 or x = −7. These are the two square roots of 49.\n\nDo not forget the negative one.\n\nWhat about x² = −9? A number times itself is never negative. So no number on the number line works. We say that the equation has no real solutions. In this lesson, we look only for real solutions."
+    },
+    {
+      "heading": "If a product is 0, one of its parts is 0",
+      "body": "When you multiply numbers, the answer is called the product. If the product of two numbers is 0, then at least one of them must be 0. This helps us to solve quadratic equations.\n\n(x − 3)(x − 4) = 0\n\nThis is the equation from the first part, written in another way. To multiply the brackets, multiply each part of the first by each part of the second:\nx² − 4x − 3x + 12 = x² − 7x + 12\n\nThe brackets stand next to each other, so we multiply them. At least one of them must be 0.\nx − 3 = 0, so x = 3\nor\nx − 4 = 0, so x = 4\n\nLook at the signs. The bracket (x − 3) gives +3. The bracket (x + 2) gives −2, because −2 + 2 = 0.\n\nThis works only with 0. Many pairs of numbers have the product 6, such as 1 and 6, or 2 and 3. So (x − 3)(x − 4) = 6 does not tell you what each bracket is. First multiply the brackets, then get 0 on one side."
+    },
+    {
+      "heading": "To factorise, look for two numbers",
+      "body": "To factorise means to write something as a product. Then you can use the rule about 0.\n\nx² + 8x + 15 = 0\n\nFind two numbers. Multiplied, they give 15. Added, they give 8.\n1 and 15: the sum is 16. No.\n3 and 5: the sum is 8. Yes.\n\nSo (x + 3)(x + 5) = 0, and x = −3 or x = −5.\nCheck x = −3: 9 − 24 + 15 = 0. This is right.\n\nBe careful when the last number is negative.\nx² − 2x − 8 = 0\nThe product is −8, so one number is positive and one is negative. The sum is −2.\n2 and −4: the product is −8 and the sum is −2. Yes.\nSo (x + 2)(x − 4) = 0, and x = −2 or x = 4.\n\nIf the equation is x² + 4x = 21, first take 21 from both sides:\nx² + 4x − 21 = 0\nThe numbers are 7 and −3. So x = −7 or x = 3.\n\nTry this way when x² has no number and no minus sign in front of it. For 2x² or 3x², use the formula in the next part."
+    },
+    {
+      "heading": "The quadratic formula works for every quadratic equation",
+      "body": "Sometimes you cannot find the two numbers. Then use the quadratic formula.\n\nFirst write the equation as ax² + bx + c = 0. Here a, b and c are numbers, and a is not 0. Then:\nx = (−b ± √(b² − 4ac)) ÷ (2a)\n\nThe sign ± means \"plus or minus\". Do it once with + and once with −. The sign √ means the square root that is not negative. 4ac means 4 × a × c, and 2a means 2 × a. If x² has no number and no minus sign in front, a is 1.\n\nExample: 2x² + 7x − 4 = 0. So a = 2, b = 7 and c = −4.\nb² − 4ac = 49 − 4 × 2 × (−4) = 49 + 32 = 81\n√81 = 9\nx = (−7 + 9) ÷ 4 = 0.5\nx = (−7 − 9) ÷ 4 = −4\n\nTake care with signs. If b is −5, then b² is 25, not −25.\n\nThe part b² − 4ac tells you how many real solutions there are.\nIf it is more than 0, there are two.\nIf it is 0, there is one.\nIf it is less than 0, there are none, because a negative number has no real square root."
+    },
+    {
+      "heading": "In a real problem, ask which solution makes sense",
+      "body": "A garden is a rectangle. Its length is 3 metres more than its width. Its area is 40 square metres. How wide is it?\n\nLet the width be w. Then the length is w + 3.\nw × (w + 3) = 40\nw² + 3w = 40\nw² + 3w − 40 = 0\n\nFind two numbers with the product −40 and the sum 3. They are 8 and −5.\n(w + 8)(w − 5) = 0\nSo w = −8 or w = 5.\n\nBoth numbers solve the equation. But a width cannot be −8 metres. So the width is 5 metres, and the length is 5 + 3 = 8 metres.\n\nCheck: 5 × 8 = 40. This is right.\n\nAlways do two checks. Does the number solve the equation? Does it make sense in the problem?"
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Which of these is a quadratic equation?",
+      "choices": [
+        "2x + 6 = 0",
+        "x² + 6x = 0",
+        "x + 6² = 0"
+      ],
+      "answer": 1,
+      "explanation": "A quadratic equation has x² in it, and nothing higher. Only x² + 6x = 0 has x². In x + 6² = 0, the number 6 is squared, not x. 6² is only the number 36. The 2 in 2x means 2 × x, not x × x.",
+      "reviewed": false
+    },
+    {
+      "prompt": "What are the solutions of x² = 64?",
+      "choices": [
+        "Only 8",
+        "32 and −32",
+        "8 and −8"
+      ],
+      "answer": 2,
+      "explanation": "8 × 8 = 64, and (−8) × (−8) = 64 too. So there are two solutions. If you write only 8, you lose the negative one. You get 32 if you divide 64 by 2, but x² means x × x, not 2 × x.",
+      "reviewed": false
+    },
+    {
+      "prompt": "What are the solutions of (x + 3)(x − 7) = 0?",
+      "choices": [
+        "−3 and 7",
+        "3 and −7",
+        "3 and 7"
+      ],
+      "answer": 0,
+      "explanation": "At least one of the brackets must be 0. x + 3 = 0 gives x = −3, and x − 7 = 0 gives x = 7. The sign changes, because you need the number that makes the bracket 0. Check x = 3: (3 + 3) × (3 − 7) = −24, which is not 0.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Which one is equal to x² + 7x + 12?",
+      "choices": [
+        "(x + 7)(x + 12)",
+        "(x + 2)(x + 6)",
+        "(x + 3)(x + 4)"
+      ],
+      "answer": 2,
+      "explanation": "You need two numbers with the product 12 and the sum 7. 3 × 4 = 12 and 3 + 4 = 7. The numbers 2 and 6 have the product 12, but their sum is 8. You cannot simply put 7 and 12 in the brackets. Their product is 84.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Solve x² − x − 20 = 0.",
+      "choices": [
+        "x = −5 or x = 4",
+        "x = 5 or x = −4",
+        "x = 1 or x = 20"
+      ],
+      "answer": 1,
+      "explanation": "−x means −1 × x. So the two numbers have the product −20 and the sum −1. They are −5 and 4. So (x − 5)(x + 4) = 0, and x = 5 or x = −4. Check x = 5: 25 − 5 − 20 = 0. If you take −5 and 4 as the solutions, you forget that the signs change. Check x = 1: 1 − 1 − 20 = −20, not 0.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Omar must solve x(x − 4) = 12. Omar writes: \"x = 12 or x − 4 = 12.\" What is the mistake?",
+      "choices": [
+        "This step works only when the product is 0",
+        "The second part should be x + 4 = 12",
+        "There is no mistake, so x is 12 or 16"
+      ],
+      "answer": 0,
+      "explanation": "If a product is 0, at least one part must be 0. But 12 can be 2 × 6, or 3 × 4, or many other pairs. So Omar must first write x² − 4x − 12 = 0. This is (x − 6)(x + 2) = 0, so x = 6 or x = −2. Check x = 12: 12 × 8 = 96, not 12.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Look at 2x² − 5x + 2 = 0. What is b² − 4ac?",
+      "choices": [
+        "41",
+        "9",
+        "−41"
+      ],
+      "answer": 1,
+      "explanation": "Here a = 2, b = −5 and c = 2. b² is (−5) × (−5) = 25, and 4ac is 4 × 2 × 2 = 16. So the answer is 25 − 16 = 9. You get 41 if you add 16. You get −41 if you use −25 for b², but a square is never negative.",
+      "reviewed": false
+    },
+    {
+      "prompt": "For one quadratic equation, b² − 4ac = −8. How many real solutions does it have?",
+      "choices": [
+        "Two, because the formula has ±",
+        "One, because there is only one value",
+        "None, because −8 has no real square root"
+      ],
+      "answer": 2,
+      "explanation": "The formula needs the square root of b² − 4ac. A number times itself is never negative, so −8 has no real square root. The sign ± gives two real solutions only when b² − 4ac is more than 0. There is one solution only when it is 0.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A rectangle is 2 metres longer than it is wide. Its area is 35 square metres. Let w be the width in metres. The equation w² + 2w − 35 = 0 has the solutions 5 and −7. How wide is the rectangle?",
+      "choices": [
+        "5 metres",
+        "7 metres",
+        "−7 metres"
+      ],
+      "answer": 0,
+      "explanation": "A width cannot be negative, so −7 makes no sense here. The width is 5 metres. The length is 5 + 2 = 7 metres, and 5 × 7 = 35. So 7 is the length, not the width.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Is x = 4 a solution of x² + 2x − 24 = 0?",
+      "choices": [
+        "Yes, because the left side is 0 when x is 4",
+        "No, because the left side is −8 when x is 4",
+        "No, because a solution must be negative"
+      ],
+      "answer": 0,
+      "explanation": "Put 4 in the place of x: 4² + 2 × 4 − 24 = 16 + 8 − 24 = 0. So it is a solution. You get −8 if you use 8 for 4², but 4² is 4 × 4 = 16. Solutions can be positive or negative. The other one here is −6.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "From siyavula.com: Everything Maths Grade 10 Mathematics, chapter 4, sections 4.3 Solving quadratic equations and 4.5 Word problems. https://www.siyavula.com/downloads/books/maths/Gr10_Mathematics_Learner_Eng_CC-BY.epub (CC BY 4.0)",
+    "From siyavula.com: Everything Maths Grade 11 Mathematics, chapter 2, sections 2.1 Revision, 2.3 Quadratic formula and 2.6 Nature of roots, and the chapter summary. https://www.siyavula.com/downloads/books/maths/Gr11_Mathematics_Learner_Eng_CC-BY.epub (CC BY 4.0)",
+    "The Everything Maths books are by Siyavula Education and are free to download at www.siyavula.com. They are under a Creative Commons Attribution License. We used their facts and wrote our own words."
+  ]
+}

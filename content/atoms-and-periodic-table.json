@@ -1,0 +1,164 @@
+{
+  "formatVersion": 2,
+  "id": "atoms-and-periodic-table",
+  "title": "Atoms and the periodic table",
+  "language": "en",
+  "subject": "Chemistry",
+  "level": "Ages 14 to 16",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "An atom has a tiny nucleus and electrons around it",
+      "body": "Every object is made of atoms. An atom is far too small to see with your eyes.\n\nThe centre of an atom is called the nucleus. It holds two kinds of particle: protons and neutrons. The most common hydrogen atom is an exception: it has no neutrons. Electrons are a third kind of particle. They are around the nucleus.\n\nCharge is an electrical property. It can be positive (+) or negative (−). Equal amounts of + and − balance, so the total is 0.\n\nProton: in the nucleus. Its charge is +1. Its mass is about 1.\nNeutron: in the nucleus. It has no charge. Its mass is about 1.\nElectron: around the nucleus. Its charge is −1. Its mass is almost 0.\n\nThese numbers compare the masses. On this scale, the mass of one proton is about 1. You would need more than 1800 electrons to match the mass of one proton. So almost all the mass of an atom is in its nucleus.\n\nBut the nucleus is very small. The whole atom is about 10000 (ten thousand) to 100000 (a hundred thousand) times wider, depending on the atom. Imagine that the nucleus is a ball 1 centimetre wide. Then the atom would be at least 100 metres wide. A small thing can hold most of the mass."
+    },
+    {
+      "heading": "The number of protons tells you the element",
+      "body": "An element is a substance whose atoms all have the same number of protons. Gold, oxygen and carbon are elements. Atoms of different elements have different numbers of protons.\n\nThe atomic number is the number of protons. Every atom with 13 protons is aluminium. An atom with 14 protons is not aluminium. It is silicon.\n\nThe mass number is the number of protons and neutrons together. Electrons are not counted, because they are not in the nucleus and their mass is so small.\n\nSo you can find the neutrons by subtracting:\nneutrons = mass number − atomic number\n\nHere is an aluminium atom. Its atomic number is 13 and its mass number is 27.\nProtons: 13.\nNeutrons: 27 − 13 = 14.\nCheck: 13 + 14 = 27.\n\nThe mass number is not the number of neutrons. It already has the protons in it, so subtract the protons.\n\nHow many electrons does this atom have? An atom has no charge overall, so its electrons must balance its protons. There are 13 protons, so there are 13 electrons. +13 and −13 make 0."
+    },
+    {
+      "heading": "Ions have a charge, and isotopes have different numbers of neutrons",
+      "body": "An atom can lose or gain electrons. Then it has a charge, and we call it an ion. The nucleus does not change. So it is still the same element.\n\nA magnesium atom has 12 protons and 12 electrons. Atoms can react. This means that atoms separate and join in new ways, and a new substance is made. When a magnesium atom reacts, it can lose 2 electrons.\nProtons: 12, so +12.\nElectrons: 10, so −10.\nCharge of the ion: +2.\nIt lost something, but its charge is positive. This is because electrons are negative.\n\nAn oxygen atom has 8 protons and 8 electrons. It can gain 2 electrons. Then it has +8 and −10, so the charge of the ion is −2.\n\nIsotopes are different. They are atoms of one element with different numbers of neutrons. The number of protons is the same. Natural magnesium has three isotopes.\nMass number 24: 12 protons and 12 neutrons.\nMass number 25: 12 protons and 13 neutrons.\nMass number 26: 12 protons and 14 neutrons.\nAll three are magnesium, and they react in almost exactly the same way.\n\nPrinted tables of the elements often show a mass with a decimal part, such as 24.3 for magnesium. The 24.3 is an average. Common isotopes count more in it than rare ones, and most magnesium atoms have the mass number 24. No single atom has 24.3 particles in its nucleus. The mass number of one atom is always a whole number."
+    },
+    {
+      "heading": "Electrons fill shells, starting near the nucleus",
+      "body": "Here is a simple model. Electrons are in layers around the nucleus. We call these layers shells. The first shell is closest to the nucleus, and it fills first.\n\nShell 1 holds up to 2 electrons.\nShell 2 holds up to 8 electrons.\nOnce shell 3 has 8 electrons, the next 2 go into shell 4.\n\nA phosphorus atom has 15 electrons. Put 2 in shell 1. Then 13 are left. Put 8 in shell 2. Then 5 are left, and they go into shell 3. We write 2, 8, 5. Each number is one shell. The commas are not decimal points.\nCheck: 2 + 8 + 5 = 15.\n\nA calcium atom has 20 electrons. We write 2, 8, 8, 2.\n\nThe electrons in the last shell that is used are the outer electrons. Phosphorus has 5 outer electrons. Calcium has 2.\n\nThis model has limits. The pattern 2, 8, 8 works for atomic numbers 1 to 20. After that, the pattern is not so simple. Also, a shell is not a path. Planets move along fixed paths round the Sun. Electrons do not follow fixed paths round the nucleus. Scientists describe a space around the nucleus where the electrons may be found. They call it a cloud."
+    },
+    {
+      "heading": "The periodic table puts the elements in order",
+      "body": "The periodic table is a chart of all the elements. They are in order of atomic number. Start at the top. Go from left to right, then down to the next row.\n\nA row is called a period. There are 7 periods. Many tables also have two long rows below the others. They belong inside the table, but this keeps it narrow.\nA column, from top to bottom, is called a group. There are 18 groups. Some tables give the groups other numbers.\n\nHere are the first 20 elements in order.\nPeriod 1: hydrogen, helium.\nPeriod 2: lithium, beryllium, boron, carbon, nitrogen, oxygen, fluorine, neon.\nPeriod 3: sodium, magnesium, aluminium, silicon, phosphorus, sulfur, chlorine, argon.\nPeriod 4 begins with potassium and calcium.\n\nShells help you to find an element. For atomic numbers 1 to 20:\nThe number of shells in use is the number of the period.\nElements in the same group have the same number of outer electrons. Helium is an exception. It has 2 outer electrons, but it is in group 18, where the others have 8.\n\nNitrogen is 2, 5. It uses two shells, so it is in period 2.\nPhosphorus is 2, 8, 5. It uses three shells, so it is in period 3.\nBoth have 5 outer electrons, so they are in the same group. Phosphorus is just below nitrogen.\n\nMetals fill most of the table. Most non-metals are at the top right. Between them are a few elements that are partly like metals and partly like non-metals. Hydrogen is a special case. It is usually on the left, in group 1, but it is a non-metal."
+    },
+    {
+      "heading": "Elements in one group often react in similar ways",
+      "body": "When atoms react, it is mostly the outer electrons that move or are shared. So elements with the same number of outer electrons often react in similar ways. You see this best at the left and right sides of the table. In the middle, there are more exceptions.\n\nLook at three metals in group 1.\nLithium: 2, 1.\nSodium: 2, 8, 1.\nPotassium: 2, 8, 8, 1.\nEach has 1 outer electron. All three react with water, and they make the same kinds of new substances. But the reaction gets stronger as you go down the group. Going down, the atoms are larger, and the outer electron is easier to remove. These reactions can explode, so never try them.\n\nNow look at group 18, the noble gases.\nHelium: 2.\nNeon: 2, 8.\nArgon: 2, 8, 8.\nHelium has a full first shell. Neon and argon have 8 outer electrons. These arrangements are very stable. This means that the atoms do not easily lose, gain or share electrons. So the noble gases react very little.\n\nYou can use the table to predict. Suppose you know how one element in a group reacts. Then you can often make a good guess about the element below it. It is a guess, so scientists still test it."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Nearly all the mass of an atom is in its nucleus. Ravi says: \"So the nucleus must be nearly as wide as the atom.\" What is the best reply?",
+      "choices": [
+        "Ravi is right, because a heavy thing must be large",
+        "Ravi is wrong, because a small thing can have most of the mass",
+        "Ravi is wrong, because the electrons have most of the mass"
+      ],
+      "answer": 1,
+      "explanation": "Mass and size are different things. The protons and neutrons are much heavier than the electrons, so the nucleus has nearly all the mass. But the atom is about 10000 to 100000 times wider than its nucleus. Most of the atom is the space around the nucleus, where the electrons are. They have almost no mass.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A silver atom has atomic number 47 and mass number 109. How many neutrons does it have?",
+      "choices": [
+        "62",
+        "109",
+        "156"
+      ],
+      "answer": 0,
+      "explanation": "The mass number counts protons and neutrons together. Take away the 47 protons: 109 − 47 = 62. The mass number, 109, is not the number of neutrons alone. 156 comes from adding 109 and 47, which counts the protons twice.",
+      "reviewed": false
+    },
+    {
+      "prompt": "An atom has 7 protons, 8 neutrons and 7 electrons. The atomic number of nitrogen is 7, of oxygen 8, and of phosphorus 15. Which element is it?",
+      "choices": [
+        "Oxygen",
+        "Phosphorus",
+        "Nitrogen"
+      ],
+      "answer": 2,
+      "explanation": "Only the number of protons tells you the element. There are 7 protons, so this is nitrogen. The 8 neutrons do not make it oxygen. 15 is the mass number, 7 + 8. It is not the atomic number, so this is not phosphorus.",
+      "reviewed": false
+    },
+    {
+      "prompt": "An atom or ion has 16 protons, 16 neutrons and 18 electrons. What is its charge?",
+      "choices": [
+        "+2",
+        "0",
+        "−2"
+      ],
+      "answer": 2,
+      "explanation": "The protons give +16 and the electrons give −18. Together this is −2. More electrons than protons makes the charge negative, because electrons are negative. Neutrons have no charge, so equal numbers of protons and neutrons do not make the charge 0.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A calcium atom has 20 protons, 20 neutrons and 20 electrons. Which of these is another isotope of calcium?",
+      "choices": [
+        "20 protons, 24 neutrons, 20 electrons",
+        "20 protons, 20 neutrons, 18 electrons",
+        "19 protons, 20 neutrons, 19 electrons"
+      ],
+      "answer": 0,
+      "explanation": "Isotopes have the same number of protons and different numbers of neutrons. With 18 electrons, the atom has lost 2 electrons. It is an ion with the same number of neutrons, not another isotope. With 19 protons, it is a different element.",
+      "reviewed": false
+    },
+    {
+      "prompt": "An atom has 14 electrons. How are they arranged in its shells?",
+      "choices": [
+        "8, 6",
+        "2, 8, 4",
+        "2, 12"
+      ],
+      "answer": 1,
+      "explanation": "Shell 1 holds only 2, so 12 are left. Shell 2 holds only 8, so 4 are left for shell 3. Check: 2 + 8 + 4 = 14. The choice 8, 6 puts too many in shell 1. The choice 2, 12 puts too many in shell 2.",
+      "reviewed": false
+    },
+    {
+      "prompt": "The electrons of an atom are arranged 2, 6. Which other atom is in the same group?",
+      "choices": [
+        "An atom with 2, 7",
+        "An atom with 2, 8",
+        "An atom with 2, 8, 6"
+      ],
+      "answer": 2,
+      "explanation": "Atoms in the same group usually have the same number of outer electrons. Here that number is 6, so 2, 8, 6 is right. The atom 2, 7 has the same number of shells, so it is in the same period. The atom 2, 8 has 8 outer electrons. Adding 2 and 6 to get 8 does not tell you the group.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Rubidium is just below potassium in group 1. What do you expect when rubidium touches water?",
+      "choices": [
+        "A stronger reaction than potassium gives",
+        "A weaker reaction than potassium gives",
+        "No reaction, because its atoms are too large"
+      ],
+      "answer": 0,
+      "explanation": "In group 1, the reaction with water gets stronger as you go down. Rubidium also has 1 outer electron, so it reacts in a similar way. Its atoms are larger, and this makes the outer electron easier to remove, not harder. So the reaction should be stronger. This can explode, so never try it.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A printed table shows 63.5 for copper. What does this number tell you?",
+      "choices": [
+        "Every copper atom has 63.5 particles in its nucleus",
+        "It is the average mass of copper atoms",
+        "A copper atom has 63.5 protons in its nucleus"
+      ],
+      "answer": 1,
+      "explanation": "Copper has isotopes with different mass numbers. The table shows an average, and common isotopes count more in it. An average can have a decimal part. You cannot have half a proton or half a neutron. So the mass number of one atom is always a whole number.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Periodic tables show a mass of 58.9 for cobalt and 58.7 for nickel. But cobalt comes before nickel. Why?",
+      "choices": [
+        "The table is in order of mass, and this is a mistake",
+        "The table is in order of proton number, and cobalt has fewer",
+        "The table is in order of neutron number, and cobalt has fewer"
+      ],
+      "answer": 1,
+      "explanation": "The table is in order of atomic number, which is the number of protons. Cobalt has 27 protons and nickel has 28, so cobalt comes first. Mass usually gets larger along the table too, but not always. Neutrons and mass do not decide the order.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "From siyavula.com: Physical Sciences Grade 10, section 4.4, Structure of the atom. https://www.siyavula.com/read/za/physical-sciences/grade-10/the-atom/04-the-atom-04 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 4.5, Isotopes. https://www.siyavula.com/read/za/physical-sciences/grade-10/the-atom/04-the-atom-05 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 4.6, Electronic configuration. https://www.siyavula.com/read/za/physical-sciences/grade-10/the-atom/04-the-atom-06 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 5.1, The arrangement of the elements. https://www.siyavula.com/read/za/physical-sciences/grade-10/the-periodic-table/05-the-periodic-table-01 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 5.2, Chemical properties of the groups. https://www.siyavula.com/read/za/physical-sciences/grade-10/the-periodic-table/05-the-periodic-table-02 (CC BY 3.0)",
+    "From siyavula.com: Natural Sciences Grade 8, chapter 5, Atoms. https://www.siyavula.com/read/za/natural-sciences/grade-8/atoms/05-atoms (CC BY 3.0)",
+    "From siyavula.com: Natural Sciences Grade 9, chapter 7, Compounds, parts on the Periodic Table and the alkali metals. https://www.siyavula.com/read/za/natural-sciences/grade-9/compounds/07-compounds (CC BY 3.0)",
+    "From siyavula.com: Natural Sciences Grade 9, section 17.1, What is resistance?, part on electric charge. https://www.siyavula.com/read/za/natural-sciences/grade-9/resistance/17-resistance (CC BY 3.0)",
+    "U.S. Department of Energy, Fundamentals Handbook: Chemistry, volume 1, DOE-HDBK-1015/1-93, PDF pages 25, 36, 38 to 40, 42 and 43. https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1015-93_VOL1.pdf",
+    "U.S. Department of Energy, Fundamentals Handbook: Nuclear Physics and Reactor Theory, volume 1, DOE-HDBK-1019/1-93, PDF pages 28, 30 and 31. https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1019-93_VOL1.pdf",
+    "U.S. Department of Energy, DOE Explains...Nuclei. https://www.energy.gov/science/doe-explainsnuclei",
+    "National Institute of Standards and Technology (NIST), Atomic Weights and Isotopic Compositions for All Elements. https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ele=&ascii=html&isotype=some",
+    "National Institute of Standards and Technology (NIST), Atomic Spectra Database, Ground States and Ionization Energies, hydrogen to scandium. https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Sc+I&submit=Retrieve+Data&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&seq_out=on&shells_out=on&level_out=on&ion_conf_out=on&e_out=0&unc_out=on&biblio=on",
+    "National Institute of Standards and Technology (NIST), Proton-electron mass ratio, 2022 CODATA value. https://physics.nist.gov/cgi-bin/cuu/Value?mpsme",
+    "The Siyavula pages are under a Creative Commons Attribution License. We used their facts and wrote our own words."
+  ]
+}

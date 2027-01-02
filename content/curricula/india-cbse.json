@@ -1,0 +1,15 @@
+{
+  "place": "India",
+  "country": "IN",
+  "name": "Central Board of Secondary Education (CBSE)",
+  "language": "en",
+  "source": "https://cbseacademic.nic.in/curriculum_2027.html",
+  "checked": "2026-12-30",
+  "board": "CBSE",
+  "courses": [
+    { "id": "class-9-mathematics", "name": "Class IX Mathematics", "packs": ["averages-and-charts", "probability", "straight-line-graphs"] },
+    { "id": "class-9-science", "name": "Class IX Science", "packs": ["forces-and-motion", "plant-and-animal-cells", "energy", "atoms-and-periodic-table", "motion-graphs", "work-and-power", "chemical-reactions"] },
+    { "id": "class-10-mathematics", "name": "Class X Mathematics", "packs": ["probability", "quadratic-equations"] },
+    { "id": "class-10-science", "name": "Class X Science", "packs": ["electric-circuits", "chemical-reactions"] }
+  ]
+}

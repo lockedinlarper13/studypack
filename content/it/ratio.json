@@ -1,0 +1,119 @@
+{
+  "formatVersion": 2,
+  "id": "ratio-it",
+  "translationOf": "ratio",
+  "title": "I rapporti: confrontare, mescolare, distribuire e usare la scala di una mappa",
+  "language": "it",
+  "subject": "Matematica",
+  "level": "Dagli 11 ai 16 anni",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "Un rapporto confronta delle quantità, e l'ordine è importante",
+      "body": "In matematica, un rapporto confronta due o più quantità. In questa lezione usiamo rapporti tra due quantità.\n\nEsempio: in una fattoria ci sono 4 capre e 9 galline.\n\nIl rapporto tra capre e galline è 4 : 9. Si legge «4 a 9». In questa lezione i due punti (:) tra due numeri indicano sempre un rapporto. La divisione si scrive con il segno ÷. Nelle altre lezioni, e spesso anche a scuola, i due punti vogliono dire «diviso». Le due idee sono collegate, ma qui non devi calcolare 4 diviso 9. Lascia scritto 4 : 9.\n\nIl rapporto 4 : 9 vuol dire che per ogni 4 capre ci sono 9 galline.\n\nI numeri devono essere nello stesso ordine delle parole.\n\ncapre : galline = 4 : 9\ngalline : capre = 9 : 4\n\nPer questa fattoria sono vere tutte e due le righe. Ma è sbagliato dire che il rapporto tra galline e capre è 4 : 9. Vorrebbe dire che ci sono meno galline che capre.\n\nUn rapporto non ti dice qual è il totale. Anche in una fattoria più grande il rapporto può essere 4 : 9. Per esempio, potrebbero esserci 40 capre e 90 galline. Sono 10 gruppi, ciascuno con 4 capre e 9 galline."
+    },
+    {
+      "heading": "Usa la stessa unità di misura, poi riduci il rapporto ai minimi termini",
+      "body": "Per confrontare due misure dello stesso tipo, per esempio due lunghezze, prima scrivile entrambe nella stessa unità di misura. A quel punto puoi scrivere il rapporto senza l'unità di misura.\n\nQueste uguaglianze ti aiutano.\n\n1 metro (m) = 100 centimetri (cm)\n1 kilometro (km) = 1000 metri (m)\n1 kilogrammo (kg) = 1000 grammi (g)\n\nEsempio: un bastone corto misura 40 cm. Un bastone lungo misura 2 m. Qual è il rapporto tra il bastone corto e il bastone lungo?\n\nNon scrivere 40 : 2. Vorrebbe dire che il bastone corto misura 20 volte il bastone lungo.\n\nPassaggio 1. Usa la stessa unità di misura. Siccome 2 m sono 200 cm, il rapporto è 40 : 200.\n\nPassaggio 2. Dividi entrambi i numeri per lo stesso numero. Qui puoi dividerli entrambi per 40.\n\n40 ÷ 40 = 1\n200 ÷ 40 = 5\n\ncorto : lungo = 1 : 5\n\nIl risultato ha senso. Immagina dei pezzi lunghi 40 cm. Il bastone corto corrisponde a 1 pezzo, e il bastone lungo a 5 pezzi.\n\nIl rapporto 1 : 5 è ridotto ai minimi termini. Questo vuol dire che entrambi i numeri sono interi, e che nessun numero intero maggiore di 1 li divide entrambi senza resto.\n\nPuoi anche dividere in più passaggi. Il rapporto 40 : 200 diventa 4 : 20, e poi 1 : 5."
+    },
+    {
+      "heading": "Moltiplicando ottieni un rapporto uguale, aggiungendo lo stesso numero di solito no",
+      "body": "Puoi moltiplicare entrambi i numeri per lo stesso numero, oppure dividerli entrambi per lo stesso numero. Non usare lo zero. Il nuovo rapporto è uguale a quello di partenza, cioè confronta le quantità nello stesso modo.\n\nEsempio: Mei mescola 1 tazza di pittura blu con 4 tazze di pittura bianca. Il rapporto tra blu e bianco è 1 : 4.\n\nA Mei serve altra pittura dello stesso colore. Moltiplica entrambi i numeri per 3.\n\n1 × 3 = 3\n4 × 3 = 12\n\nIl nuovo rapporto è 3 : 12. Mei prepara 3 volte la stessa miscela, quindi il colore è lo stesso.\n\nAdesso torniamo alla prima miscela, 1 : 4. Che cosa succede se Mei aggiunge 2 tazze di ciascun colore?\n\n1 + 2 = 3\n4 + 2 = 6\n\nIl rapporto è 3 : 6.\n\nAdesso confronta la miscela 3 : 12 con la miscela 3 : 6. In entrambe ci sono 3 tazze di blu, ma nella miscela 3 : 6 c'è meno bianco. Quindi la miscela 3 : 6 è di un blu più scuro. Aggiungere lo stesso numero ha cambiato il rapporto.\n\nC'è un'eccezione. Se i due numeri del rapporto sono uguali tra loro, puoi aggiungere lo stesso numero a entrambi e il rapporto resta uguale. Per esempio, 4 : 4 e 6 : 6 sono entrambi uguali a 1 : 1.\n\nPer confrontare due miscele con gli stessi due ingredienti, scegli un ingrediente e rendi uguale il suo numero nei due rapporti. Puoi moltiplicare i due rapporti per numeri diversi. Ma dentro lo stesso rapporto moltiplica entrambi i numeri per lo stesso numero.\n\nEsempio: due miscele sono fatte con la stessa pittura blu e la stessa pittura bianca. Nella miscela A il rapporto tra blu e bianco è 3 : 4. Nella miscela B il rapporto tra blu e bianco è 4 : 7.\n\nI numeri del blu sono 3 e 4. Con una moltiplicazione puoi ottenere 12 da ciascuno dei due.\n\nPer la miscela A, moltiplica entrambi i numeri per 4. Ottieni 12 : 16.\nPer la miscela B, moltiplica entrambi i numeri per 3. Ottieni 12 : 21.\n\nAdesso in entrambi i rapporti il numero del blu è 12. Con la stessa quantità di blu, nella miscela B c'è più bianco, quindi la miscela B è di un blu più chiaro. Puoi anche rendere uguali i numeri del bianco."
+    },
+    {
+      "heading": "Per distribuire un totale, prima somma le parti",
+      "body": "I numeri di un rapporto indicano quante parti ci sono. Sono parti uguali, cioè tutte della stessa grandezza.\n\nEsempio: ci sono 84 lampade da distribuire tra un villaggio piccolo e un villaggio grande, nel rapporto 3 : 4. Quante lampade riceve ciascun villaggio?\n\nIl villaggio piccolo riceve 3 parti. Il villaggio grande riceve 4 parti.\n\nPassaggio 1. Somma le parti. 3 + 4 = 7\n\nPassaggio 2. Trova quanto vale una parte. 84 ÷ 7 = 12\n\nPassaggio 3. Moltiplica il risultato per il numero di parti.\n\nAl villaggio piccolo vanno 3 × 12 = 36 lampade.\nAl villaggio grande vanno 4 × 12 = 48 lampade.\n\nControlla il risultato. 36 + 48 = 84, quindi tutte le lampade sono state distribuite.\n\nNon calcolare 84 ÷ 3 per il villaggio piccolo e 84 ÷ 4 per il villaggio grande. Otterresti 28 e 21 lampade, cioè soltanto 49 in tutto.\n\nFai attenzione alle frazioni. Il villaggio piccolo riceve 3 delle 7 parti, quindi riceve i 3/7 di tutte le lampade. Non riceve i 3/4 di tutte le lampade.\n\nLa frazione 3/4 confronta il villaggio piccolo con il villaggio grande. Infatti 36 lampade sono i 3/4 di 48 lampade.\n\nPuoi anche passare da una frazione a un rapporto. Il villaggio piccolo riceve i 3/7 delle lampade, quindi gli altri 4/7 vanno al villaggio grande. Il rapporto tra villaggio piccolo e villaggio grande è 3 : 4."
+    },
+    {
+      "heading": "Se conosci una delle due quantità, trova prima quanto vale una parte",
+      "body": "Per prima cosa, guarda il numero che conosci. È il totale, oppure è soltanto una delle due quantità?\n\nEsempio: Tomas mescola terra e sabbia. Il rapporto tra la massa della terra e la massa della sabbia è 7 : 3. Qui confrontiamo le masse, per esempio in kilogrammi.\n\nTomas ha 35 kg di terra. Quanta sabbia serve a Tomas?\n\nI 35 kg riguardano soltanto la terra, e la terra corrisponde a 7 parti.\n\n7 parti = 35 kg\n1 parte = 35 ÷ 7 = 5 kg\n3 parti = 3 × 5 = 15 kg\n\nA Tomas servono 15 kg di sabbia.\n\nControlla il risultato. Dividi per 5 entrambi i numeri del rapporto 35 : 15. Ottieni 7 : 3, quindi la risposta è giusta.\n\nPuoi trovare anche il totale. Le parti sono 7 + 3 = 10, e 10 × 5 = 50 kg.\n\nEcco due errori da evitare.\n\nIl primo errore è dividere 35 per 10. Questo è giusto soltanto se il totale è 35 kg.\n\nIl secondo errore è sottrarre. 7 − 3 = 4, e 35 − 4 = 31. Ma 31 kg di sabbia è una risposta sbagliata, perché il rapporto 35 : 31 non è uguale a 7 : 3.\n\nPer passare da una quantità all'altra, trova quanto vale una parte. Poi moltiplica. Non sottrarre."
+    },
+    {
+      "heading": "La scala di una carta geografica è il rapporto tra distanza sulla carta e distanza sul terreno",
+      "body": "La scala di una carta geografica (o mappa) confronta una distanza sulla carta con la distanza reale sul terreno. Il primo numero si riferisce alla carta, ed è 1.\n\nLa scala 1 : 40000 vuol dire che 1 cm sulla carta corrisponde a 40000 cm sul terreno. Entrambi i numeri usano la stessa unità di misura. Quindi 1 cm sulla carta non corrisponde a 40000 m sul terreno.\n\nEsempio: su una carta con questa scala, la distanza tra due ponti è di 6 cm. Sul terreno, qual è la distanza tra i ponti in linea d'aria, cioè in linea retta?\n\nPer passare dalla carta al terreno, moltiplica. Ricorda che 1 m è uguale a 100 cm e 1 km è uguale a 1000 m.\n\n6 × 40000 = 240000 cm sul terreno\n240000 ÷ 100 = 2400 m sul terreno\n2400 ÷ 1000 = 2,4 km sul terreno\n\nSul terreno, la distanza tra i ponti è di 2,4 km.\n\nEsempio: una strada diritta è lunga 3 km sul terreno. Quanto è lunga sulla stessa carta?\n\nPrima trasforma i 3 km in centimetri. Poi, per passare dal terreno alla carta, dividi.\n\n3 × 1000 = 3000 m sul terreno\n3000 × 100 = 300000 cm sul terreno\n300000 ÷ 40000 = 7,5 cm sulla carta\nPer un calcolo più facile, puoi prima dividere entrambi i numeri per 10000. Il calcolo diventa 30 ÷ 4 = 7,5.\n\nSulla carta, la strada è lunga 7,5 cm.\n\nQuesto metodo vale soltanto per le distanze. Non funziona per le aree, per esempio quando vuoi sapere quanto è grande un lago."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "In un parcheggio ci sono 5 auto e 12 biciclette. Qual è il rapporto tra biciclette e auto?",
+      "choices": ["5 : 12", "12 : 5", "12 : 17"],
+      "answer": 1,
+      "explanation": "La domanda nomina prima le biciclette, quindi il numero delle biciclette va per primo. Il rapporto è 12 : 5. Se hai scelto 5 : 12, hai scritto il rapporto tra auto e biciclette, cioè nell'ordine sbagliato. Se hai scelto 12 : 17, hai confrontato le biciclette con il totale, perché 5 + 12 = 17.",
+      "reviewed": false
+    },
+    {
+      "prompt": "In un gruppo di cantanti, il rapporto tra donne e uomini è 7 : 4. Non sai nient'altro del gruppo. Quale frase è sicuramente vera?",
+      "choices": ["Ci sono esattamente 7 donne per ogni 4 uomini.", "Ci sono esattamente 11 cantanti nel gruppo.", "Ci sono esattamente 3 donne in più degli uomini."],
+      "answer": 0,
+      "explanation": "Il rapporto 7 : 4 vuol dire che ci sono 7 donne per ogni 4 uomini. Non ti dice quante persone ci sono nel gruppo. Per esempio, potrebbero esserci 70 donne e 40 uomini. In questo caso il totale è 110, non 11, e le donne sono 30 in più degli uomini, non 3.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un sacchetto piccolo contiene 600 g di riso. Un sacchetto grande contiene 2 kg di riso. Qual è il rapporto tra il sacchetto piccolo e quello grande, ridotto ai minimi termini?",
+      "choices": ["300 : 1", "10 : 3", "3 : 10"],
+      "answer": 2,
+      "explanation": "Prima usa la stessa unità di misura. Siccome 2 kg sono 2000 g, il rapporto è 600 : 2000. Dividi entrambi i numeri per 200 e ottieni 3 : 10. Se hai scelto 300 : 1, hai cominciato da 600 : 2, che mescola grammi e kilogrammi. Se hai scelto 10 : 3, hai messo per primo il sacchetto grande.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Per fare una colla servono polvere e acqua nel rapporto 4 : 5, misurate in tazze. Omar vuole preparare una quantità più grande della stessa colla. Che cosa deve mescolare Omar?",
+      "choices": ["6 tazze di polvere e 7 tazze d'acqua", "15 tazze di polvere e 12 tazze d'acqua", "12 tazze di polvere e 15 tazze d'acqua"],
+      "answer": 2,
+      "explanation": "Moltiplica entrambi i numeri per lo stesso numero. 4 × 3 = 12 e 5 × 3 = 15. Quindi 12 : 15 è uguale a 4 : 5. Se hai scelto 6 e 7, hai aggiunto 2 a entrambi i numeri, e così il rapporto cambia. Se hai scelto 15 e 12, hai moltiplicato per 3, ma hai scambiato l'ordine di polvere e acqua.",
+      "reviewed": false
+    },
+    {
+      "prompt": "La bevanda A contiene 7 tazze di succo di frutta e 5 tazze d'acqua. La bevanda B contiene 5 tazze dello stesso succo e 3 tazze d'acqua. Quale bevanda ha il sapore di frutta più forte?",
+      "choices": ["La bevanda A", "La bevanda B", "Hanno lo stesso sapore"],
+      "answer": 1,
+      "explanation": "Il rapporto tra succo e acqua è 7 : 5 nella bevanda A e 5 : 3 nella bevanda B. Rendi uguali i numeri dell'acqua. Per la bevanda A, moltiplica entrambi i numeri per 3 e ottieni 21 : 15. Per la bevanda B, moltiplica entrambi i numeri per 5 e ottieni 25 : 15. Con la stessa quantità d'acqua, nella bevanda B c'è più succo, quindi il suo sapore è più forte. Se hai scelto la bevanda A, hai guardato soltanto le tazze di succo. Se hai scelto «Hanno lo stesso sapore», forse hai guardato le differenze. La bevanda A ha 2 tazze di succo in più e 2 tazze d'acqua in più. Ma aggiungere lo stesso numero di solito cambia il rapporto.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una corda è lunga 90 m. Viene tagliata in due pezzi nel rapporto 5 : 4. Quanto misura il pezzo più lungo?",
+      "choices": ["50 m", "40 m", "72 m"],
+      "answer": 0,
+      "explanation": "Somma le parti e ottieni 5 + 4 = 9. Una parte misura 90 ÷ 9 = 10 m. Il pezzo più lungo corrisponde a 5 parti, e 5 × 10 = 50 m. Se hai scelto 40 m, hai trovato il pezzo più corto, che corrisponde a 4 parti. Se hai scelto 72 m, hai trovato i 4/5 di 90 m. Ma 4/5 confronta il pezzo più corto con il pezzo più lungo, non con tutta la corda.",
+      "reviewed": false
+    },
+    {
+      "prompt": "In un muro ci sono soltanto mattoni grigi e mattoni rossi. Il rapporto tra mattoni grigi e mattoni rossi è 4 : 7. Quale frazione di tutti i mattoni è di colore grigio?",
+      "choices": ["4/7", "4/11", "7/11"],
+      "answer": 1,
+      "explanation": "Tutto il muro corrisponde a 4 + 7 = 11 parti. I mattoni grigi sono 4 di queste 11 parti, quindi la frazione è 4/11. Se hai scelto 4/7, hai confrontato i mattoni grigi con i mattoni rossi, non con tutti i mattoni. Se hai scelto 7/11, hai trovato la frazione dei mattoni rossi.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Su un treno, i 3/8 dei posti a sedere sono liberi. Tutti gli altri posti sono occupati dai passeggeri. Qual è il rapporto tra posti liberi e posti occupati?",
+      "choices": ["3 : 8", "5 : 3", "3 : 5"],
+      "answer": 2,
+      "explanation": "Immagina tutti i posti come 8 parti uguali. I posti liberi sono 3 parti, quindi i posti occupati sono 8 − 3 = 5 parti. Il rapporto è 3 : 5. Se hai scelto 3 : 8, hai confrontato i posti liberi con tutti i posti. Se hai scelto 5 : 3, hai scritto per primi i posti occupati, cioè nell'ordine sbagliato.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Su un battello, il rapporto tra adulti e bambini è 3 : 5. I bambini sono 80. Quanti sono gli adulti?",
+      "choices": ["48", "30", "78"],
+      "answer": 0,
+      "explanation": "Gli 80 bambini corrispondono a 5 parti, quindi una parte è 80 ÷ 5 = 16. Gli adulti corrispondono a 3 parti, e 3 × 16 = 48. Se hai scelto 30, hai usato 80 come totale. Così ottieni 80 ÷ 8 = 10, e poi 3 × 10 = 30. Ma 80 è soltanto il numero dei bambini. Se hai scelto 78, hai sottratto la differenza. Infatti 5 − 3 = 2 e 80 − 2 = 78. Per passare da una quantità all'altra, trova quanto vale una parte e poi moltiplica.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una carta geografica ha la scala 1 : 60000. Sulla carta, la distanza tra due villaggi è di 5 cm. Sul terreno, qual è la distanza tra i due villaggi in linea d'aria?",
+      "choices": ["300 m", "3 km", "300 km"],
+      "answer": 1,
+      "explanation": "Moltiplica e ottieni 5 × 60000 = 300000 cm sul terreno. Dividi per 100 e ottieni 3000 m. Dividi per 1000 e ottieni 3 km sul terreno. Se hai scelto 300 m, hai diviso i centimetri per 1000, ma 1 m è uguale a 100 cm. Se hai scelto 300 km, hai letto 60000 come se fossero metri. Entrambi i numeri di una scala usano la stessa unità di misura, quindi qui 60000 è in centimetri.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "Australian Mathematical Sciences Institute, Rates and Ratios (TIMES module 21), sections Motivation, Ratios, Ratios and fractions, Using ratios to find quantities, and Reducing a ratio to lowest terms. https://amsi.org.au/teacher_modules/rates_and_ratio.html",
+    "Australian Mathematical Sciences Institute, Fractions (TIMES module 14), sections Simplest form and Comparison of fractions. https://amsi.org.au/teacher_modules/fractions.html",
+    "From siyavula.com: Siyavula, Mathematics Grade 8, section 1.6, Solving problems with whole numbers, part Ratio. https://www.siyavula.com/read/za/mathematics/grade-8/whole-numbers/01-whole-numbers-06",
+    "Department for Education (England), Mathematics guidance: Key Stage 3, September 2021, pages 101, 103, 109 and 290. https://assets.publishing.service.gov.uk/media/621629ac8fa8f5490d52ee78/KS3_NonStatutory_Guidance_Sept_2021_FINAL_NCETM.pdf",
+    "Institute of Education Sciences (United States), Developing Effective Fractions Instruction for Kindergarten Through 8th Grade, 2010, page 41 (PDF page 47), Mixture. https://ies.ed.gov/ncee/wwc/docs/practiceguide/fractions_pg_093010.pdf",
+    "US Geological Survey, Map Scales, Fact Sheet 015-02, February 2002, page 1. https://pubs.usgs.gov/fs/2002/0015/report.pdf",
+    "National Institute of Standards and Technology (United States), Metric (SI) Prefixes, prefix tables. https://www.nist.gov/pml/owm/metric-si-prefixes",
+    "The Siyavula pages are under a Creative Commons Attribution License. We used their facts and wrote our own words.",
+    "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+}

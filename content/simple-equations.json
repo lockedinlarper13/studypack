@@ -1,0 +1,143 @@
+{
+  "formatVersion": 2,
+  "id": "simple-equations",
+  "title": "How to solve simple equations",
+  "language": "en",
+  "subject": "Maths",
+  "level": "Ages 11 to 14",
+  "curriculum": "National curriculum in England",
+  "class": "Key stage 3",
+  "edition": 2,
+  "lesson": [
+    {
+      "heading": "An equation says two sides are equal",
+      "body": "We can write a letter for a number we do not know yet. Here the letter is x.\n\nx + 6 = 15\n\nThis is an equation. It says that the left side and the right side are equal. A number plus 6 is equal to 15.\n\nTo solve an equation, find the number that makes it true. This number is called the solution.\n\nTo test a number, write it in place of x.\n\nTest 8. The left side is 8 + 6 = 14. The right side is 15, so x is not 8.\n\nTest 9. The left side is 9 + 6 = 15. The two sides are equal, so x = 9."
+    },
+    {
+      "heading": "Do the same to both sides",
+      "body": "Think of a balance scale with the same mass on each side. The two sides are at the same height. Take 2 kg off each side, and they stay at the same height.\n\nAn equation works like this too. Do the same thing to both sides, and they stay equal.\n\nAdding and subtracting undo each other. Start with 20. Add 7, then subtract 7. You have 20 again.\n\nExample: Solve x + 7 = 18.\n\n7 is added to x. To undo this, subtract 7 from both sides.\n\nx + 7 − 7 = 18 − 7\nx = 11\n\nExample: Solve x − 4 = 9.\n\n4 is subtracted from x. To undo this, add 4 to both sides.\n\nx − 4 + 4 = 9 + 4\nx = 13"
+    },
+    {
+      "heading": "Undo multiplying and dividing",
+      "body": "3x means 3 × x. If x is 5, then 3x is 3 × 5 = 15. It is not 35.\n\nx/4 means x ÷ 4. In books, x is often above a line, with 4 below it.\n\nMultiplying and dividing undo each other. Start with 10. Multiply by 3, then divide by 3. You have 10 again.\n\nExample: Solve 6x = 48.\n\nx is multiplied by 6. To undo this, divide both sides by 6.\n\n6x ÷ 6 = 48 ÷ 6\nx = 8\n\nExample: Solve x/5 = 4.\n\nx is divided by 5. To undo this, multiply both sides by 5.\n\nx ÷ 5 × 5 = 4 × 5\nx = 20"
+    },
+    {
+      "heading": "Equations with two steps",
+      "body": "Example: Solve 4x + 3 = 31.\n\nFirst, x is multiplied by 4. Then 3 is added to 4x. The adding came last, so undo the adding first.\n\n1. Subtract 3 from both sides.\n4x + 3 − 3 = 31 − 3\n4x = 28\n\n2. Divide both sides by 4.\n4x ÷ 4 = 28 ÷ 4\nx = 7\n\nWhy not divide first? You would have to divide 4x, 3 and 31 by 4. That is harder.\n\nNow check. Put 7 in place of x in the first equation, 4x + 3 = 31.\n4 × 7 + 3 = 28 + 3 = 31\nThe right side is also 31, so x = 7 is correct.\n\nAlways check in the first equation. A later line may already have a mistake in it."
+    },
+    {
+      "heading": "When x is on both sides",
+      "body": "Sometimes x is on both sides. It is the same number in both places.\n\nExample: Solve 7x + 2 = 4x + 20.\n\n1. Get x on one side only. There is less x on the right: 4x, not 7x. So subtract 4x from both sides.\n\n7x means x + x + x + x + x + x + x. Take away four of these, and three are left. So 7x − 4x = 3x.\n\n7x + 2 − 4x = 4x + 20 − 4x\n3x + 2 = 20\n\n2. Subtract 2 from both sides.\n3x = 18\n\n3. Divide both sides by 3.\nx = 6\n\nCheck both sides of the first equation.\nLeft side: 7 × 6 + 2 = 42 + 2 = 44\nRight side: 4 × 6 + 20 = 24 + 20 = 44\nThey are equal, so x = 6 is correct."
+    },
+    {
+      "heading": "Turn a story into an equation",
+      "body": "1. Decide which number the story asks you to find. Call it x.\n2. Write the story as an equation and solve it.\n3. Say what the answer means. Check it with the story.\n\nExample: A tank has 20 litres of water in it. Kofi pours in more water with a bucket. Each full bucket holds 8 litres. Now the tank has 60 litres in it. How many full buckets did he pour in?\n\nx is the number of full buckets. So x buckets hold 8x litres. The tank already had 20 litres, so add 20 to 8x.\n\n8x + 20 = 60\n\nSubtract 20 from both sides.\n8x = 40\n\nDivide both sides by 8.\nx = 5\n\nKofi poured in 5 full buckets.\n\nCheck: 5 buckets hold 5 × 8 = 40 litres, and 40 + 20 = 60. The answer fits the story.\n\nEquations help in daily life too, when you know a total but one number in it is missing.\n\nExample: 4 pens cost 60 coins, and each pen costs the same. Call the price of one pen x. Then 4x = 60, so x = 15. One pen costs 15 coins.\n\nWhat if the pens had different prices? Then 4x would not fit, because x must be the same number each time.\n\nNow think of your own day. Where do you know a total, but one number in it is missing? Write an equation for it, and solve it."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Which equation is true when x is 5?",
+      "choices": [
+        "x + 7 = 5",
+        "x + 8 = 13",
+        "x − 3 = 8"
+      ],
+      "answer": 1,
+      "explanation": "Put 5 in place of x. 5 + 8 = 13, so x + 8 = 13 is true. If you chose x + 7 = 5, you looked for a 5 on the right side. But 5 + 7 = 12, not 5.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Solve x − 6 = 15.",
+      "choices": [
+        "21",
+        "9",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "6 is subtracted from x. To undo this, add 6 to both sides. 15 + 6 = 21, so x = 21. If you chose 9, you subtracted 6 from 15 instead of adding 6 to 15.",
+      "reviewed": false
+    },
+    {
+      "prompt": "What is 5x when x is 4?",
+      "choices": [
+        "9",
+        "54",
+        "20"
+      ],
+      "answer": 2,
+      "explanation": "5x means 5 × x. When x is 4, that is 5 × 4 = 20. If you chose 54, you wrote 5 and 4 next to each other instead of multiplying them.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Solve x/3 = 15.",
+      "choices": [
+        "5",
+        "45",
+        "18"
+      ],
+      "answer": 1,
+      "explanation": "x is divided by 3. To undo this, multiply both sides by 3. 15 × 3 = 45, so x = 45. If you chose 5, you divided 15 by 3 instead of multiplying 15 by 3.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Solve 3x + 6 = 30.",
+      "choices": [
+        "8",
+        "4",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "6 is added to 3x, so subtract 6 from both sides. Now 3x = 24. Divide both sides by 3, so x = 8. If you chose 4, you divided 30 by 3 first, but not the 6. Then 10 − 6 gave you 4. If you chose 12, you added 6 to 30.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Leila solves 4x + 9 = 29. Line 1 says 4x = 20. Line 2 says x = 16. But 16 does not work in the first equation. How can Leila correct the work?",
+      "choices": [
+        "Change line 1: add 9 to both sides of the first equation",
+        "Change line 2: multiply both sides of line 1 by 4",
+        "Change line 2: divide both sides of line 1 by 4"
+      ],
+      "answer": 2,
+      "explanation": "Line 1 is right, because 29 − 9 = 20. In line 2, Leila subtracted 4 from 20. But 4x means 4 × x, so divide both sides of 4x = 20 by 4. 20 ÷ 4 = 5, so x = 5. Check it in the first equation: 4 × 5 + 9 = 29. If you chose line 1, remember that subtracting 9 undoes + 9.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Solve 5x + 4 = 3x + 28.",
+      "choices": [
+        "12",
+        "3",
+        "24"
+      ],
+      "answer": 0,
+      "explanation": "Subtract 3x from both sides. Now 2x + 4 = 28. Subtract 4 from both sides, so 2x = 24. Divide both sides by 2, so x = 12. If you chose 3, you added 3x to 5x instead of subtracting 3x from 5x. If you chose 24, you did not divide by 2.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Sofia has 55 seeds. She plants 4 rows, with x seeds in each row. Then 7 seeds are left over. Which equation fits this story?",
+      "choices": [
+        "4x − 7 = 55",
+        "4x + 7 = 55",
+        "7x + 4 = 55"
+      ],
+      "answer": 1,
+      "explanation": "4 rows of x seeds are 4x seeds. Add the 7 seeds left over to 4x, and you get all 55. So 4x + 7 = 55. If you chose 4x − 7 = 55, you took 7 away from the planted seeds. But the 7 seeds were never planted.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Arjun reads the same number of pages each day for 4 days. On day 5 he reads 8 pages. In these 5 days he reads 64 pages. How many pages did he read on day 1?",
+      "choices": [
+        "56 pages",
+        "18 pages",
+        "14 pages"
+      ],
+      "answer": 2,
+      "explanation": "x is the number of pages on day 1. He reads x pages on each of the first 4 days, so that is 4x pages. Add 8 to 4x to get all the pages: 4x + 8 = 64. Subtract 8 from both sides, so 4x = 56. Divide both sides by 4, so x = 14. If you chose 56, you found the pages for the first 4 days together.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "Siyavula, Mathematics Grade 8, sections 7.2, 7.3, 9.2, 9.3 and 9.5, and Mathematics Grade 9, chapter 9, Equations. From siyavula.com",
+    "Australian Mathematical Sciences Institute, Linear Equations: A guide for teachers, Years 7 to 8, June 2011, pages 1 to 9. amsi.org.au/teacher_modules",
+    "England, Department for Education, National curriculum: mathematics programmes of study, key stage 3 (used to choose what to teach). gov.uk"
+  ]
+}

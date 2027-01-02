@@ -1,0 +1,16 @@
+{
+  "place": "Spain",
+  "country": "ES",
+  "name": "Educación Secundaria Obligatoria (ESO)",
+  "language": "es",
+  "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-4975",
+  "checked": "2026-12-30",
+  "courses": [
+    { "id": "matematicas-1-3", "name": "Matemáticas, cursos de primero a tercero", "packs": ["percentages", "simple-equations", "ratio", "averages-and-charts", "probability", "straight-line-graphs", "quadratic-equations"] },
+    { "id": "matematicas-a-4", "name": "Matemáticas A, cuarto curso", "packs": ["percentages", "probability", "straight-line-graphs", "quadratic-equations"] },
+    { "id": "matematicas-b-4", "name": "Matemáticas B, cuarto curso", "packs": ["probability", "straight-line-graphs"] },
+    { "id": "biologia-geologia-1-3", "name": "Biología y Geología, cursos de primero a tercero", "packs": ["plant-and-animal-cells"] },
+    { "id": "fisica-quimica-1-3", "name": "Física y Química, cursos de primero a tercero", "packs": ["forces-and-motion", "electric-circuits", "energy", "atoms-and-periodic-table", "motion-graphs", "chemical-reactions"] },
+    { "id": "fisica-quimica-4", "name": "Física y Química, cuarto curso", "packs": ["forces-and-motion", "energy", "atoms-and-periodic-table", "motion-graphs", "work-and-power", "chemical-reactions"] }
+  ]
+}

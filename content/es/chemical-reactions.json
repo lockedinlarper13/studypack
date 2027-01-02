@@ -1,0 +1,156 @@
+{
+  "formatVersion": 2,
+  "id": "chemical-reactions-es",
+  "translationOf": "chemical-reactions",
+  "title": "Las reacciones químicas y cómo balancear (ajustar) ecuaciones",
+  "language": "es",
+  "subject": "Química",
+  "level": "De 14 a 16 años",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "Una reacción química produce una sustancia nueva",
+      "body": "Algunos cambios producen una sustancia nueva. Otros no.\n\nCuando el agua hierve, se convierte en vapor. El vapor sigue siendo agua. Solo cambia el estado del agua, de líquido a gas. Echa sal en agua fría y mezcla bien. Parece que la sal desaparece. Pero la sal y el agua siguen ahí. Estos son cambios físicos.\n\nEn una reacción química se forman una o más sustancias nuevas. La sustancia nueva puede ser muy diferente de las sustancias que había antes.\n\nEjemplo: cuando un objeto de hierro se oxida, el hierro reacciona con el oxígeno del aire. Así se forma la herrumbre, que mucha gente llama «óxido». La herrumbre es una sustancia nueva, llamada óxido de hierro. (Para que se forme herrumbre también hace falta agua, pero nuestra ecuación corta no incluye el agua). La herrumbre ya no es hierro, y tampoco es oxígeno.\n\nLas sustancias del principio son los reactivos (o reactantes). Las sustancias del final son los productos. Entre los reactivos y los productos escribimos una flecha. La flecha significa «se transforman en».\n\nhierro + oxígeno → óxido de hierro\nAquí los reactivos son el hierro y el oxígeno. El producto es el óxido de hierro."
+    },
+    {
+      "heading": "Los átomos siguen ahí, pero se unen de otra manera",
+      "body": "Todas las sustancias están formadas por partes muy pequeñas llamadas átomos. En muchas sustancias, los átomos están unidos entre sí. Esas uniones se llaman enlaces. Una molécula es un grupo de átomos unidos entre sí.\n\nEn una reacción, se rompen enlaces y se forman enlaces nuevos. No se crea ningún átomo, y no se destruye ningún átomo. Un elemento tiene átomos de un solo tipo. Un átomo de un elemento no se convierte en un átomo de otro elemento. Los átomos son los mismos, pero están unidos de otra manera.\n\nPor eso, la masa total tampoco cambia. Esto se llama conservación de la masa.\n\nEjemplo: 35 gramos de una sustancia reaccionan con 20 gramos de otra. Las dos sustancias se gastan por completo, y hay un solo producto.\n35 + 20 = 55 gramos del producto.\n\nA veces parece que la masa cambia. Si se forma un gas en una botella abierta, una parte del gas sale, y la botella pesa menos. No se pierde masa. El gas también tiene masa, y el gas que salió está ahora en el aire. Nunca cierres una botella mientras se está formando un gas dentro de la botella, porque la botella puede estallar."
+    },
+    {
+      "heading": "Una fórmula indica qué átomos hay y cuántos hay",
+      "body": "Cada elemento tiene un símbolo. H es el hidrógeno, O es el oxígeno, C es el carbono y Mg es el magnesio. Dos letras, como Mg, pueden ser el símbolo de un solo elemento. Cada letra mayúscula empieza un símbolo nuevo, así que CO₂ tiene dos símbolos: C y O.\n\nLa fórmula del agua es H₂O. El 2 pequeño, escrito abajo, corresponde a la H que está justo antes. Un número pequeño como ese se llama subíndice. Así que una molécula de agua tiene 2 átomos de hidrógeno y 1 átomo de oxígeno. Si un símbolo no tiene número pequeño, hay 1 átomo.\n\nUn número grande delante de la fórmula indica cuántas moléculas enteras hay. Se llama coeficiente. 3H₂O significa 3 moléculas de agua. El número grande vale para toda la fórmula. Si no hay número grande, hay 1 molécula.\nEn esta lección y en sus preguntas usamos el signo · para multiplicar y el signo : para dividir. Así se cuentan los átomos de 3H₂O.\nHidrógeno: 3 · 2 = 6 átomos.\nOxígeno: 3 · 1 = 3 átomos.\n\nPor lo tanto, los dos tipos de número tienen funciones distintas.\nNúmero pequeño: indica cuántos átomos de un elemento hay en una molécula.\nNúmero grande: indica cuántas moléculas hay. En un metal como Mg, el número grande cuenta átomos, así que 2Mg significa 2 átomos. MgO es una sola estructura muy grande, no moléculas separadas. Pero se cuenta de la misma manera: en 2MgO hay 2 átomos de Mg y 2 átomos de O.\n\nLa fórmula del gas oxígeno es O₂, y la del gas hidrógeno es H₂. En estos gases, los átomos van unidos en parejas."
+    },
+    {
+      "heading": "En una ecuación balanceada, los dos lados tienen los mismos átomos",
+      "body": "Podemos escribir una reacción con fórmulas. El hidrógeno reacciona con el oxígeno y se forma agua. Nunca intentes hacer esta reacción, porque el hidrógeno mezclado con oxígeno o con aire puede explotar.\nH₂ + O₂ → H₂O\n\nUna ecuación está balanceada (o ajustada) cuando cada elemento tiene el mismo número de átomos en los dos lados.\n\nCuenta los átomos de cada lado.\nIzquierda: 2 átomos de H y 2 átomos de O.\nDerecha: 2 átomos de H y 1 átomo de O.\nA la derecha falta un átomo de oxígeno. Pero los átomos nunca se destruyen en una reacción. Así que la ecuación todavía no está balanceada.\n\nSolo puedes cambiar los números grandes que van delante (los coeficientes). Pon un 2 grande delante de H₂O.\nH₂ + O₂ → 2H₂O\nIzquierda: 2 átomos de H y 2 átomos de O. Derecha: 4 átomos de H y 2 átomos de O.\nAhora los dos lados tienen el mismo número de átomos de oxígeno, pero no de hidrógeno. Pon un 2 grande delante de H₂.\n2H₂ + O₂ → 2H₂O\nIzquierda: 4 átomos de H y 2 átomos de O. Derecha: 4 átomos de H y 2 átomos de O.\nLa ecuación está balanceada.\n\nNunca cambies un número pequeño (un subíndice), y nunca añadas un número pequeño. Mira otra vez H₂ + O₂ → H₂O. Si cambias H₂O por H₂O₂, los dos lados tienen los mismos átomos. Pero H₂O₂ no es agua. Es peróxido de hidrógeno, una sustancia diferente que puede quemarte la piel. Nunca bebas peróxido de hidrógeno."
+    },
+    {
+      "heading": "Balancea los elementos uno por uno",
+      "body": "Nunca hagas experimentos con metano ni con hidrógeno. Mezclados con aire, estos gases pueden explotar si entran en contacto con una llama o una chispa.\n\nEl metano, CH₄, es un gas que arde (se quema) en oxígeno. Si hay suficiente oxígeno, los productos son dióxido de carbono, CO₂, y agua.\nCH₄ + O₂ → CO₂ + H₂O\n\nPaso 1: cuenta los átomos.\nIzquierda: 1 átomo de C, 4 de H y 2 de O.\nDerecha: 1 átomo de C, 2 de H y 3 de O. El oxígeno está en los dos productos: 2 + 1 = 3.\n\nPaso 2: el carbono ya está igual en los dos lados. El hidrógeno no. Pon un 2 grande delante de H₂O.\nCH₄ + O₂ → CO₂ + 2H₂O\nDerecha: 1 átomo de C, 4 de H y 4 de O. El oxígeno está en los dos productos: 2 + 2 = 4.\n\nPaso 3: ahora, el oxígeno. A la izquierda hay 2 átomos y a la derecha hay 4. Pon un 2 grande delante de O₂.\nCH₄ + 2O₂ → CO₂ + 2H₂O\n\nPaso 4: cuenta todos los átomos otra vez.\nIzquierda: 1 átomo de C, 4 de H y 4 de O.\nDerecha: 1 átomo de C, 4 de H y 4 de O.\nLa ecuación está balanceada.\n\nDeja para el final una sustancia como O₂. Esa sustancia tiene un solo elemento. Por eso, al cambiar su número grande, no cambia el número de átomos de los demás elementos.\n\nNunca intentes hacer ninguna de las reacciones de esta lección ni de sus preguntas. Algunas de estas reacciones pueden quemarte o causar una explosión."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "¿Cuál de estos cambios es una reacción química?",
+      "choices": [
+        "El agua hierve y se convierte en vapor.",
+        "La sal se mezcla con el agua y parece que desaparece.",
+        "El carbono y el oxígeno se convierten en dióxido de carbono."
+      ],
+      "answer": 2,
+      "explanation": "En una reacción química se forma una sustancia nueva. El dióxido de carbono no es carbono y tampoco es oxígeno. El vapor sigue siendo agua, pero en forma de gas. La sal sigue siendo sal, y el agua sigue siendo agua. La sal solo está repartida por el agua, y por eso no podemos verla.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una botella abierta y las sustancias que contiene tienen una masa de 120 g. Las sustancias reaccionan y se forma un gas. Ahora la masa es de 118 g. ¿Qué pasó con los 2 g que faltan?",
+      "choices": [
+        "Salieron al aire en forma de gas.",
+        "Se destruyeron en la reacción.",
+        "Se convirtieron en calor."
+      ],
+      "answer": 0,
+      "explanation": "En una reacción no se crea ni se destruye ningún átomo. Un gas también tiene masa. Una parte del gas salió de la botella abierta, así que ahora hay 120 − 118 = 2 g de gas en el aire. Los átomos no se convirtieron en calor. Los átomos todavía existen y están en el gas.",
+      "reviewed": false
+    },
+    {
+      "prompt": "¿Cuántos átomos de hidrógeno hay en 4H₂O?",
+      "choices": [
+        "6",
+        "8",
+        "2"
+      ],
+      "answer": 1,
+      "explanation": "Una molécula de H₂O tiene 2 átomos de hidrógeno. El 4 grande que va delante significa 4 moléculas, así que hay 4 · 2 = 8 átomos. Si sumas 4 y 2, obtienes 6, pero tienes que multiplicar. El número 2 es el número de átomos de hidrógeno que hay en una sola molécula.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Mira la ecuación 2H₂ + O₂ → 2H₂O. ¿Cuáles son los reactivos?",
+      "choices": [
+        "El hidrógeno y el oxígeno",
+        "Solo el agua",
+        "El hidrógeno, el oxígeno y el agua"
+      ],
+      "answer": 0,
+      "explanation": "Los reactivos son las sustancias del principio, a la izquierda de la flecha. Aquí son el hidrógeno, H₂, y el oxígeno, O₂. El agua está a la derecha, así que es el producto. El agua no está al principio.",
+      "reviewed": false
+    },
+    {
+      "prompt": "¿Qué ecuación está balanceada?",
+      "choices": [
+        "Mg + O₂ → MgO",
+        "2Mg + O₂ → 2MgO",
+        "Mg + O₂ → 2MgO"
+      ],
+      "answer": 1,
+      "explanation": "En 2Mg + O₂ → 2MgO, cada lado tiene 2 átomos de magnesio y 2 átomos de oxígeno. En Mg + O₂ → MgO, el número de átomos de oxígeno no es igual: hay 2 a la izquierda y 1 a la derecha. En Mg + O₂ → 2MgO, el número de átomos de magnesio no es igual: hay 1 a la izquierda y 2 a la derecha.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Ravi tiene que balancear H₂ + O₂ → H₂O. Ravi escribe H₂ + O₂ → H₂O₂. ¿Cuál es el mejor comentario?",
+      "choices": [
+        "Está bien, porque los dos lados tienen los mismos átomos.",
+        "Está mal, porque los dos lados tienen átomos distintos.",
+        "Está mal, porque ahora el producto es otra sustancia."
+      ],
+      "answer": 2,
+      "explanation": "Es verdad que los dos lados tienen los mismos átomos: 2 de hidrógeno y 2 de oxígeno. Pero H₂O₂ es peróxido de hidrógeno, no agua. Ravi añadió un 2 pequeño después de la O, y eso cambia la sustancia. Para balancear, debes cambiar únicamente los números grandes que van delante: 2H₂ + O₂ → 2H₂O.",
+      "reviewed": false
+    },
+    {
+      "prompt": "El nitrógeno y el hidrógeno forman amoníaco, NH₃. ¿Qué número falta? N₂ + 3H₂ → ?NH₃",
+      "choices": [
+        "1",
+        "3",
+        "2"
+      ],
+      "answer": 2,
+      "explanation": "A la izquierda hay 2 átomos de nitrógeno y 3 · 2 = 6 átomos de hidrógeno. Con 2NH₃, a la derecha hay 2 átomos de nitrógeno y 2 · 3 = 6 átomos de hidrógeno. Con el número 1, hay muy pocos átomos a la derecha. Con el número 3, hay 3 átomos de nitrógeno y 9 átomos de hidrógeno, y son demasiados.",
+      "reviewed": false
+    },
+    {
+      "prompt": "¿Qué les pasa a los átomos en una reacción química?",
+      "choices": [
+        "Los mismos átomos se unen de otra manera.",
+        "Los átomos viejos se destruyen y se crean átomos nuevos.",
+        "Los átomos se convierten en átomos de otros elementos."
+      ],
+      "answer": 0,
+      "explanation": "Se rompen enlaces entre los átomos y se forman enlaces nuevos. Los átomos siguen siendo los mismos. Por eso, los dos lados de una ecuación tienen los mismos átomos. El producto es diferente porque los átomos están unidos de otra manera, no porque sean átomos nuevos.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un clavo de hierro se oxida. Ahora el clavo con su herrumbre tiene más masa que antes de oxidarse. ¿Por qué?",
+      "choices": [
+        "Porque al oxidarse se crean átomos de hierro nuevos.",
+        "Porque ahora la herrumbre contiene oxígeno del aire.",
+        "Porque los átomos de hierro se hacen más grandes y pesados."
+      ],
+      "answer": 1,
+      "explanation": "El hierro reacciona con el oxígeno del aire y se forma óxido de hierro. Esa sustancia es la herrumbre. La herrumbre tiene los átomos de hierro y también átomos de oxígeno, así que la masa es mayor. No se crean átomos nuevos, y los átomos de hierro siguen siendo átomos de hierro. Si cuentas también el oxígeno del aire, la masa total es la misma antes y después.",
+      "reviewed": false
+    },
+    {
+      "prompt": "El aluminio, Al, reacciona con el oxígeno y se forma Al₂O₃. ¿Qué número falta? 4Al + ?O₂ → 2Al₂O₃",
+      "choices": [
+        "6",
+        "3",
+        "2"
+      ],
+      "answer": 1,
+      "explanation": "A la derecha, 2Al₂O₃ tiene 2 · 3 = 6 átomos de oxígeno. Cada O₂ tiene 2 átomos de oxígeno. Divide 6 entre 2. Necesitas 6 : 2 = 3 moléculas. El número 6 es el número de átomos de oxígeno, pero la pregunta pide el número de moléculas de O₂. Con el número 2, a la izquierda hay solamente 4 átomos de oxígeno.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "From siyavula.com: Natural Sciences Grade 9, chapter 8, Chemical reactions. https://www.siyavula.com/read/za/natural-sciences/grade-9/chemical-reactions/08-chemical-reactions (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 13.1, Introduction, parts on physical and chemical changes, with the safety notes. https://www.siyavula.com/read/za/physical-sciences/grade-10/physical-and-chemical-change/13-physical-and-chemical-change-01 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 13.2, Conservation of atoms and mass in reactions. https://www.siyavula.com/read/za/physical-sciences/grade-10/physical-and-chemical-change/13-physical-and-chemical-change-02 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 14.1, Introduction. https://www.siyavula.com/read/za/physical-sciences/grade-10/representing-chemical-change/14-representing-chemical-change-01 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 14.2, Balancing chemical equations. https://www.siyavula.com/read/za/physical-sciences/grade-10/representing-chemical-change/14-representing-chemical-change-02 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, chapter 14, End of chapter exercises. https://www.siyavula.com/read/za/physical-sciences/grade-10/representing-chemical-change/14-representing-chemical-change-04 (CC BY 3.0)",
+    "UK Health and Safety Executive, About dangerous substances. https://www.hse.gov.uk/fireandexplosion/about.htm",
+    "UK Health and Safety Executive, Introduction to pressure equipment. https://www.hse.gov.uk/pressure-systems/about.htm",
+    "The Siyavula pages are under a Creative Commons Attribution License. We used their facts and wrote our own words.",
+    "Contains public sector information published by the Health and Safety Executive and licensed under the Open Government Licence."
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "formatVersion": 2,
+  "id": "work-and-power",
+  "title": "Work and power",
+  "language": "en",
+  "subject": "Physics",
+  "level": "Ages 14 to 16",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "Work is energy that a force transfers",
+      "body": "In daily life, \"work\" can mean a job, or homework. In physics it has one exact meaning.\n\nA force is a push or a pull. We measure it in newtons, N. A thing with energy can move other things or lift them. When a force makes something move, the force transfers energy. To transfer means to pass from one thing to another. This energy is called work.\n\nwork = force × distance\n\nThe distance must be along the line of the force. Energy is measured in joules, J, so work is too. A force of 1 N that moves something 1 metre in the direction of the force does 1 J of work.\n\nExample: Hana pushes a box across a floor with a force of 30 N. The box moves 4 metres, m, in the direction of the push.\nWork: 30 × 4 = 120 J.\n\nThis means that the push transfers 120 J of energy. Over the same distance, a bigger force does more work. With the same force, a longer distance means more work."
+    },
+    {
+      "heading": "A force that moves nothing does no work",
+      "body": "Look for two things: a force, and movement along the line of that force. If one is missing, that force does no work.\n\nA force can also act against the movement. For example, you slow down a cart that is rolling. That force does work too, but it takes energy away from the cart.\n\nTariq pushes a wall as hard as possible. The wall does not move. The distance is 0, so the push does no work on the wall. Tariq still gets tired. The muscles use energy, but this energy does not go to the wall.\n\nNow Tariq carries a heavy bag across a flat room at a steady speed. Steady means that the speed stays the same. The hand pulls up on the bag, to hold it. But the bag moves forward, not up or down. So the upward force does no work on the bag.\n\nThis feels wrong, because the bag is heavy. But \"I am tired\" and \"I did work on the bag\" are two different things in physics.\n\nWhen Tariq lifts the bag from the floor, the force is up and the movement is up. Then the force does work.\n\nOn stairs, the bag moves forward and up at the same time. For the upward force, only the height counts."
+    },
+    {
+      "heading": "To lift something, you work against its weight",
+      "body": "Mass is the amount of matter (material) in a thing. We measure it in kilograms, kg. Weight is the force that pulls a thing down to Earth. On Earth, each kilogram has a weight of about 10 N. The more exact number is 9.8 N.\n\nOn Earth: weight in newtons = mass in kilograms × 10\n\nTo lift a thing slowly and steadily, you need an upward force as large as its weight.\n\nExample: Mei steadily lifts a bucket of water by 2 m. The bucket and the water together have a mass of 15 kg.\nWeight: 15 × 10 = 150 N.\nWork: 150 × 2 = 300 J.\n\nDo not use 15 as the force. Kilograms tell you the mass. First change the mass to a weight in newtons.\n\nWhere are the 300 J now? The bucket has them, because it is higher than before. If the bucket falls, this energy becomes energy of movement."
+    },
+    {
+      "heading": "Power tells you how fast the energy is transferred",
+      "body": "Two people can do the same work in different times. Power compares how fast they do it.\n\npower = work ÷ time\n\nWork is in joules and time is in seconds, s. Power is in watts, W. 1 watt means 1 joule in each second.\n\nExample: Two people each lift an equal load of boxes onto a truck, to the same height. Each person does 1200 J of work.\nAna needs 20 s: 1200 ÷ 20 = 60 W.\nJuma needs 60 s: 1200 ÷ 60 = 20 W.\n\nThe work is the same, because the force and the distance are the same. But Ana does it in less time, so Ana's power is higher.\n\nIf the time is in minutes, change it to seconds first. Suppose Juma does 1800 J in 2 minutes.\nTime: 2 × 60 = 120 s.\nPower: 1800 ÷ 120 = 15 W.\n\nFor big numbers we use kilowatts, kW. 1 kW is 1000 W."
+    },
+    {
+      "heading": "Energy is power multiplied by time",
+      "body": "Machines often show their power in watts. This number tells you how fast the machine transfers energy when it works at this power. It does not tell you how much energy it has.\n\nIf you know the power and the time, you can find the energy.\nenergy = power × time\n\nExample: A 60 W fan runs for 5 minutes.\nTime: 5 × 60 = 300 s.\nEnergy: 60 × 300 = 18000 J. 1 kilojoule, kJ, is 1000 J, so this is 18 kJ.\n\nHere, to use energy means to transfer it. The energy does not disappear.\n\nA machine with a high power can still use little energy, if you use it for a short time.\nA 2000 W kettle for 2 minutes: 2000 × 120 = 240000 J.\nA 50 W television for 3 hours: 1 hour is 3600 s, so 3 hours is 10800 s, and 50 × 10800 = 540000 J.\nThe kettle has much more power. But the television uses more energy, because it is on for much longer.\n\nSo power alone does not tell you the energy. You also need the time."
+    },
+    {
+      "heading": "Put the steps together",
+      "body": "A motor steadily lifts a 40 kg load from the ground to a roof. The roof is 6 m high. The lift takes 12 s. What power goes into lifting the load?\n\nStep 1: find the weight.\n40 × 10 = 400 N.\nStep 2: find the work.\n400 × 6 = 2400 J.\nStep 3: find the power.\n2400 ÷ 12 = 200 W.\n\nNow check the answer. In 1 second the motor transfers 200 J to the load. In 12 seconds that is 200 × 12 = 2400 J. This is the same as in step 2.\n\nWhat if a more powerful motor steadily does the same lift in 6 s? The work is still 2400 J.\n2400 ÷ 6 = 400 W.\nFor the same work, half the time means twice the power.\n\nA real motor takes in more power than this, because some energy is wasted. It warms the motor and makes sound."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Lina pushes a cart with a force of 40 N. The cart moves 6 m in the direction of the push. How much work does the push do?",
+      "choices": [
+        "46 J",
+        "240 J",
+        "6.7 J"
+      ],
+      "answer": 1,
+      "explanation": "Work is force × distance: 40 × 6 = 240 J. You get 46 if you add the two numbers. You get about 6.7 if you divide 40 by 6. With the same force, a longer distance must give more work, so dividing by the distance cannot be right.",
+      "reviewed": false
+    },
+    {
+      "prompt": "In which case does the person do work on the thing?",
+      "choices": [
+        "Ravi lifts a book from the floor to a table",
+        "Ravi holds a heavy box still for 5 minutes",
+        "Ravi pushes a locked door, and it does not move"
+      ],
+      "answer": 0,
+      "explanation": "Work needs a force and movement along the line of the force. The book moves up, and the force is up. The box and the door do not move, so the distance is 0 and no work is done on them. Ravi gets tired, but that is not the same as work.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Eva carries a 12 kg bag along a flat floor for 20 m, at a steady speed. How much work does Eva's upward force do on the bag?",
+      "choices": [
+        "2400 J",
+        "240 J",
+        "0 J"
+      ],
+      "answer": 2,
+      "explanation": "The force is up, but the bag moves forward. It does not move up or down, so the upward force does no work. You get 2400 from 120 N × 20 m. That would be right if the bag went 20 m up. 240 comes from 12 × 20, which also uses kilograms as a force.",
+      "reviewed": false
+    },
+    {
+      "prompt": "You lift a 5 kg box slowly and steadily by 2 m. How much work do you do on the box? Use 10 N for each kilogram.",
+      "choices": [
+        "100 J",
+        "10 J",
+        "50 J"
+      ],
+      "answer": 0,
+      "explanation": "First find the weight: 5 × 10 = 50 N. Then work = 50 × 2 = 100 J. You get 10 if you use 5 kg as the force. 50 is the weight in newtons, before you multiply by the distance.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Sara and Diego each carry the same load up the same stairs. Both climb steadily. Sara takes 20 s, and Diego takes 40 s. Compare the work they do on the load, and the power that goes into the load.",
+      "choices": [
+        "Sara does more work, and has more power",
+        "Diego does more work, and they have the same power",
+        "They do the same work, and Sara has more power"
+      ],
+      "answer": 2,
+      "explanation": "The load has the same weight and goes up by the same height. So the work on the load is the same. Power is work ÷ time. Sara takes half the time, so the power that goes into the load is twice as high. Taking longer does not mean more work.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A pump does 6000 J of work in 2 minutes. What is its power?",
+      "choices": [
+        "3000 W",
+        "50 W",
+        "12000 W"
+      ],
+      "answer": 1,
+      "explanation": "Watts need seconds. 2 minutes is 2 × 60 = 120 s. Then 6000 ÷ 120 = 50 W. You get 3000 if you divide by 2 minutes and forget to change to seconds. You get 12000 if you multiply by 2, but power is work divided by time.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A 600 W heater is on for 10 minutes. A 10 W lamp is on for 10 hours. Which one uses more energy?",
+      "choices": [
+        "The heater, because its power is much higher",
+        "The lamp, because it is on for much longer",
+        "Neither, because both use the same energy"
+      ],
+      "answer": 2,
+      "explanation": "Energy is power × time, so look at both numbers. Heater: 10 minutes is 600 s, and 600 × 600 = 360000 J. Lamp: 1 hour is 3600 s, so 10 hours is 36000 s, and 10 × 36000 = 360000 J. The heater has 60 times the power, but the lamp is on for 60 times as long.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A sign on a motor says 2 kW. What does this tell you about the motor when it works at this power?",
+      "choices": [
+        "It transfers 2000 J of energy in each second",
+        "It has 2000 J of energy stored inside it",
+        "It pushes with a force of 2000 N"
+      ],
+      "answer": 0,
+      "explanation": "1 kW is 1000 W, so 2 kW is 2000 W. One watt is one joule in each second. Power tells you how fast energy is transferred. It does not tell you about stored energy, and it is not a force. Force is measured in newtons.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A machine steadily lifts a 200 kg load by 9 m in 30 s. What power goes into lifting the load? Use 10 N for each kilogram.",
+      "choices": [
+        "60 W",
+        "600 W",
+        "18000 W"
+      ],
+      "answer": 1,
+      "explanation": "Weight: 200 × 10 = 2000 N. Work: 2000 × 9 = 18000 J. Power: 18000 ÷ 30 = 600 W. You get 60 if you use 200 kg as the force. 18000 is the work in joules, before you divide by the time.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Two motors steadily lift the same load from the ground to the same height. The old motor takes 12 s, and the new motor takes 4 s. Compare the power that goes into the lift.",
+      "choices": [
+        "The new motor gives 3 times the power",
+        "Both motors give the same power",
+        "The new motor gives one third of the power"
+      ],
+      "answer": 0,
+      "explanation": "The load and the height are the same, so the work is the same. Power is work ÷ time. The old motor takes 12 ÷ 4 = 3 times as long. So the power of the new motor is 3 times as high. The same work does not mean the same power.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "From siyavula.com: Physical Sciences Grade 12, section 5.1, Introduction. https://www.siyavula.com/read/za/physical-sciences/grade-12/work-energy-and-power/05-work-energy-and-power-01 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 12, section 5.2, Work. https://www.siyavula.com/read/za/physical-sciences/grade-12/work-energy-and-power/05-work-energy-and-power-02 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 12, section 5.5, Power. https://www.siyavula.com/read/za/physical-sciences/grade-12/work-energy-and-power/05-work-energy-and-power-05 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 12, section 5.6, Chapter summary. https://www.siyavula.com/read/za/physical-sciences/grade-12/work-energy-and-power/05-work-energy-and-power-06 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 22.2, Potential energy. https://www.siyavula.com/read/za/physical-sciences/grade-10/mechanical-energy/22-mechanical-energy-02 (CC BY 3.0)",
+    "From siyavula.com: Natural Sciences Grade 9, section 22.1, Energy and Change Glossary, entry for mass. https://www.siyavula.com/read/za/natural-sciences/grade-9/energy-and-change-glossary/22-energy-and-change-glossary (CC BY 3.0)",
+    "NASA Glenn Research Center, Work. https://www.grc.nasa.gov/WWW/K-12/airplane/work.html",
+    "Department for Education, England, Biology, chemistry and physics GCSE subject content, Energy, Forces, and the list of equations. https://assets.publishing.service.gov.uk/media/5cd2b951ed915d50c208b4d5/GCSE_single_science_updated_May_2019.pdf",
+    "The Siyavula pages are under a Creative Commons Attribution License. We used their facts and wrote our own words.",
+    "Contains public sector information licensed under the Open Government Licence v3.0.",
+    "Uses information from NASA pages. NASA has not checked this lesson."
+  ]
+}

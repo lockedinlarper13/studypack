@@ -1,0 +1,129 @@
+{
+  "formatVersion": 2,
+  "id": "electric-circuits-es",
+  "translationOf": "electric-circuits",
+  "title": "Circuitos eléctricos sencillos",
+  "language": "es",
+  "subject": "Física",
+  "level": "De 11 a 16 años",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "Para encenderse, una bombilla necesita un camino completo",
+      "body": "Un circuito eléctrico es un camino para la electricidad. Una bombilla se enciende solo cuando ese camino está completo. El camino tiene que dar toda la vuelta, sin ningún corte (ninguna interrupción). Según el país, la bombilla también se llama foco, bombillo, ampolleta o lamparita.\n\nUna pila es una pequeña fuente de energía para un circuito. Una AA (doble A) es una pila. Dos o más pilas conectadas entre sí forman una batería. En la vida diaria, mucha gente usa las dos palabras sin hacer esa diferencia.\n\nLas bombillas de esta lección tienen por dentro un hilo delgado de metal, llamado filamento. El filamento brilla cuando la bombilla está encendida. Un LED es un tipo de bombilla diferente. Algunas reglas de esta lección no se cumplen con los LED.\n\nEjemplo: Ana tiene una pila, una bombilla y dos cables de metal.\n\nLa bombilla tiene dos contactos de metal. Ana conecta un cable a cada contacto.\n\nLuego Ana conecta el primer cable a un extremo de la pila. La bombilla no se enciende, porque en el camino todavía hay un corte.\n\nAna conecta el segundo cable al otro extremo de la pila. Ahora el camino está completo, y la bombilla se enciende.\n\nUn camino completo, sin cortes, se llama circuito cerrado. Un camino con un corte se llama circuito abierto. Un corte en cualquier punto del camino hace que la bombilla se apague.\n\nUn interruptor (apagador) abre y cierra el circuito. Cuando el interruptor está en la posición de apagado, hay un corte. Cuando está en la posición de encendido, no hay ningún corte.\n\nEl camino tiene que estar hecho de materiales conductores. Un conductor es un material que deja pasar la electricidad con facilidad. Los metales suelen dejar pasar bien la electricidad.\n\nEl plástico, la goma (caucho o hule) y el vidrio son aislantes. En un circuito sencillo, no dejan pasar la electricidad. Por eso, la mayoría de los cables tienen una cubierta de plástico."
+    },
+    {
+      "heading": "La corriente no se gasta en la bombilla",
+      "body": "Un cable de metal contiene muchas partículas diminutas llamadas electrones. Cada electrón lleva una cantidad muy pequeña de carga eléctrica. La carga no se puede ver. Algunos electrones pueden moverse por el metal, y su carga se mueve con ellos.\n\nLa corriente eléctrica es un flujo de carga. Su valor indica cuánta carga pasa por un punto cada segundo. La medimos en amperios (o amperes). El símbolo es A. Aquí escribimos los decimales con coma, como en 0,3 A. En algunos países se escriben con punto: 0.3 A.\n\nUn amperímetro mide la corriente. La corriente tiene que pasar por el amperímetro. Por eso, abre el circuito y conecta el amperímetro en el lugar del corte. Así, el amperímetro forma parte del camino, y el camino vuelve a estar completo.\n\nEjemplo: En un circuito de un solo camino hay una pila y una bombilla. A cada lado de la bombilla hay un amperímetro. Un amperímetro marca 0,3 A. ¿Cuánto marca el otro?\n\nQuizás esperes un número menor. Pero el otro amperímetro también marca 0,3 A.\n\nLa bombilla no destruye la carga. Cada segundo, la cantidad de carga que entra en la bombilla es igual a la que sale de ella. En un circuito de un solo camino, la corriente es la misma en todas partes.\n\nEntonces, ¿qué toma la bombilla? Toma energía. Las sustancias químicas de la pila dan esa energía. La carga en movimiento le pasa la energía a la bombilla, y la bombilla da luz y calor.\n\nDespués de mucho uso, las sustancias químicas ya no pueden dar suficiente energía. Entonces la bombilla se apaga. La carga no se ha gastado."
+    },
+    {
+      "heading": "El voltaje se mide entre dos puntos",
+      "body": "El voltaje es la diferencia de energía entre dos puntos de un circuito, por cada unidad de carga. Una unidad de carga es una cantidad fija de carga. El voltaje también se llama tensión o diferencia de potencial. Con un voltaje más alto, cada unidad de carga recibe más energía de la pila. Entonces cada unidad de carga puede darle más energía a la bombilla. Medimos el voltaje en voltios (o volts). El símbolo es V.\n\nEntre los dos extremos de una pila hay un voltaje. Cuando el circuito está cerrado, sin cortes, este voltaje hace que la carga se mueva. Muchas pilas AA tienen un voltaje de alrededor de 1,5 V.\n\nUna pila tiene un extremo + (positivo) y un extremo − (negativo). Para tener un voltaje más alto, conecta las pilas en fila, una detrás de otra. El extremo + de una pila toca el extremo − de la siguiente. Así, los voltajes se suman.\n\nEjemplo: Dos pilas de 1,5 V están conectadas de esta manera.\n\n1,5 + 1,5 = 3\n\nEl voltaje total es de 3 V. Una bombilla brilla más con dos pilas que con una. Pero un voltaje demasiado alto puede fundir (quemar) la bombilla.\n\nUn voltímetro mide el voltaje. El voltaje es una diferencia entre dos puntos, así que el voltímetro tiene que tocar dos puntos.\n\nEjemplo: Omar quiere medir el voltaje de una bombilla. El circuito sigue cerrado, sin cortes. Un cable del voltímetro toca un contacto de metal de la bombilla. El otro cable del voltímetro toca el otro contacto.\n\nDecimos que el voltímetro está conectado entre los contactos de la bombilla.\n\nCompara los dos aparatos de medida. Un amperímetro va en el camino de la corriente, como una parte más. Un voltímetro se conecta a los dos extremos de una parte del camino."
+    },
+    {
+      "heading": "La misma pila puede dar corrientes diferentes",
+      "body": "La resistencia indica lo difícil que es para la corriente pasar por algo. La medimos en ohmios (u ohms). El símbolo es Ω.\n\nSi el voltaje no cambia, más resistencia significa menos corriente.\n\nEjemplo: En un circuito de un solo camino hay una pila, un amperímetro y la bombilla P. El amperímetro marca 0,3 A. Después, la bombilla Q ocupa el lugar de la bombilla P. Ahora el amperímetro marca 0,1 A.\n\nLa pila es la misma. La bombilla Q tiene más resistencia que la bombilla P, así que la corriente es menor.\n\nEste ejemplo muestra que una pila no siempre da la misma corriente. La corriente depende del voltaje y también de la resistencia de todo el circuito.\n\nCuando pasa más corriente por una bombilla, esa bombilla brilla más.\n\nLos cables también tienen resistencia. Compara cables del mismo metal. Si tienen el mismo grosor, el cable más largo tiene más resistencia. Si tienen el mismo largo, el cable más delgado tiene más resistencia. La mayoría de los cables de metal tienen más resistencia cuando están calientes.\n\nEl material también importa. Un cable de hierro tiene más resistencia que un cable de cobre del mismo largo y del mismo grosor.\n\nLa resistencia también explica por qué un voltímetro no debe ir en el camino de la corriente. Un voltímetro tiene una resistencia muy alta. En ese lugar, el voltímetro haría que la corriente fuera muy pequeña, y la bombilla no se encendería."
+    },
+    {
+      "heading": "En serie hay un solo camino, en paralelo hay más de uno",
+      "body": "Puedes conectar dos bombillas a una pila de dos maneras. Aquí, las dos bombillas son del mismo tipo. Con una sola bombilla, la corriente es de 0,2 A.\n\nEn serie, las bombillas están una detrás de otra en un solo camino.\n\nLas dos bombillas son del mismo tipo, y por las dos pasa la misma corriente. Por eso, las dos brillan igual. Pero dos bombillas en un solo camino tienen más resistencia que una sola bombilla. Ahora la corriente es menor que 0,2 A. Cada bombilla brilla menos que una bombilla sola.\n\nSi una bombilla se funde (se quema), en su filamento queda un corte. No hay otro camino, así que se apagan las dos bombillas.\n\nEn paralelo, cada bombilla tiene su propio camino hasta los dos extremos de la pila. Cada camino se llama rama.\n\nEntre los contactos de cada bombilla está todo el voltaje de la pila. Por eso, cada bombilla brilla más o menos igual que una bombilla sola. Las corrientes de las ramas se suman.\n\n0,2 + 0,2 = 0,4\n\nAhora la pila da alrededor de 0,4 A, no 0,2 A.\n\nSi una bombilla se funde, el corte está únicamente en su propia rama. La otra bombilla todavía tiene un camino completo, así que sigue encendida.\n\nAhora ya puedes nombrar las dos formas de conectar los aparatos de medida. Un amperímetro se conecta en serie. Un voltímetro se conecta en paralelo con la parte que mide.\n\nEstas reglas son para circuitos sencillos. El voltaje de una pila real baja un poco cuando la pila da más corriente. Además, algunas tiras de luces de adorno tienen una pieza adicional. Cuando una bombilla se funde, esa pieza vuelve a cerrar el circuito."
+    },
+    {
+      "heading": "Un cortocircuito puede causar quemaduras e incendios",
+      "body": "Un cortocircuito es un camino no deseado con muy poca resistencia. No es lo mismo que un corte, que no deja pasar la corriente. Muy poca resistencia puede significar una corriente muy grande.\n\nEjemplo: Una pila mantiene encendida una bombilla. Después, un cable pelado, es decir, sin cubierta de plástico, toca los dos contactos de la bombilla.\n\nEl cable pelado es un camino mucho más fácil que la bombilla. Casi toda la corriente pasa por el cable. Esta corriente es tan grande que el voltaje de la pila baja mucho. Casi no queda voltaje entre los contactos de la bombilla, así que la bombilla se apaga.\n\nPero la corriente no se ha detenido. Ahora la pila da una corriente muy grande. El cable y la pila pueden calentarse mucho. Pueden quemarte o provocar un incendio. Algunas pilas y baterías pueden incluso explotar.\n\nAlgunos circuitos tienen un fusible. Un fusible tiene un hilo delgado de metal que se derrite cuando la corriente es demasiado grande. Así se produce un corte, y la corriente se detiene.\n\nSigue estas reglas cuando trabajes con pilas:\n\nUsa únicamente pilas pequeñas, como las pilas AA. No uses nunca la batería de un coche (carro o auto) ni la batería de un teléfono.\n\nPrimero, conecta los cables a la bombilla. Conecta las pilas al circuito en último lugar.\n\nNo dejes nunca que un cable o cualquier otro objeto de metal conecte directamente los dos extremos de una pila o de una batería.\n\nConecta un amperímetro únicamente en el camino de la corriente. No conectes nunca un amperímetro directamente entre los dos extremos de una pila o de una batería.\n\nUsa una bombilla hecha para el voltaje total de tus pilas.\n\nSi un cable o una pila se pone caliente, suelta ese cable o esa pila. No vuelvas a tocar ningún cable ni ninguna pila del circuito. Si hay un interruptor y puedes llegar a él sin peligro, pon el interruptor en la posición de apagado. Después, en todos los casos, aléjate y avisa a un adulto. No toques el cable ni la pila para comprobar si siguen calientes.\n\nNo hagas nunca experimentos con los enchufes de la pared (tomacorrientes) ni con los cables de una casa o de otro edificio. El voltaje de esos enchufes y cables es mucho más alto que el voltaje de una pila pequeña. Una descarga eléctrica (o choque eléctrico) es una corriente que pasa por tu cuerpo. Una descarga eléctrica puede detener tu corazón y causar quemaduras profundas. Los cables que hay dentro de una casa o de otro edificio pueden hacerte daño incluso cuando el interruptor está en la posición de apagado. El interruptor produce un corte, pero el cable que está a un lado del corte sigue conectado a la fuente de energía. Si tocas ese cable, puede pasar una corriente por tu cuerpo. Por eso, no toques nunca un cable pelado, ni siquiera cuando el interruptor está en la posición de apagado. Tampoco toques nunca un enchufe (tomacorriente) roto o sin tapa, ni siquiera cuando el interruptor está en la posición de apagado."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "En un circuito de un solo camino hay una pila, una bombilla y un interruptor. Kofi quita el interruptor y lo conecta al otro lado de la bombilla. La bombilla se enciende de nuevo. Después, Kofi pone el interruptor en la posición de apagado. ¿Qué le pasa a la bombilla?",
+      "choices": ["Sigue encendida, porque la corriente llega primero a la bombilla.", "Se apaga, porque ahora hay un corte en el circuito.", "Brilla menos, porque solo funciona la mitad del circuito."],
+      "answer": 1,
+      "explanation": "Cuando el interruptor está en la posición de apagado, hay un corte en el circuito. No importa a qué lado de la bombilla esté el corte. Sin un camino completo, no hay corriente en ninguna parte del circuito. Por eso, la corriente no puede llegar primero a la bombilla, y medio circuito no puede encender la bombilla.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una pila, la bombilla 1 y la bombilla 2 están en un circuito de un solo camino. En el cable que une la pila con la bombilla 1, la corriente es de 0,4 A. ¿Cuál es la corriente en el cable que une la bombilla 2 con la pila?",
+      "choices": ["0 A", "0,2 A", "0,4 A"],
+      "answer": 2,
+      "explanation": "En un circuito de un solo camino, la corriente es la misma en todas partes, así que es de 0,4 A en todos los cables. Las bombillas toman energía, pero no gastan la carga. Si elegiste 0 A o 0,2 A, pensaste que las bombillas gastan la corriente.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una bombilla estuvo encendida muchas horas. Después, su pila dejó de funcionar. ¿Por qué dejó de funcionar la pila?",
+      "choices": ["Los cables ya no tienen ninguna carga eléctrica.", "Las sustancias químicas no pueden dar suficiente energía.", "La pila ha perdido toda la corriente que guardaba."],
+      "answer": 1,
+      "explanation": "Las sustancias químicas de la pila dan energía, y la bombilla da esa energía en forma de luz y calor. Después de mucho uso, las sustancias químicas ya no pueden dar suficiente energía. Los cables todavía tienen su carga, porque una bombilla no gasta la carga. Una pila no guarda corriente, porque la corriente es carga en movimiento.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un juguete necesita 7,5 V. Sus pilas son de 1,5 V cada una. Están conectadas en fila, + con −. ¿Cuántas pilas necesita el juguete?",
+      "choices": ["4", "5", "6"],
+      "answer": 1,
+      "explanation": "Los voltajes de las pilas se suman. Cinco pilas dan 5 · 1,5 = 7,5, así que el juguete necesita 5 pilas. Aquí, el signo · significa «por». Cuatro pilas dan solo 4 · 1,5 = 6, así que el voltaje es demasiado bajo. Seis pilas dan 6 · 1,5 = 9, así que el voltaje es demasiado alto. Si elegiste 6, quizás hiciste una resta: 7,5 − 1,5 = 6. Pero la pregunta es cuántas veces cabe 1,5 en 7,5.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Mei quiere medir la corriente que pasa por una bombilla y el voltaje de esa misma bombilla. ¿Cómo hay que conectar los aparatos de medida?",
+      "choices": ["Amperímetro en el camino de la corriente, voltímetro entre los contactos de la bombilla", "Amperímetro entre los contactos de la bombilla, voltímetro en el camino de la corriente", "Los dos aparatos en el camino de la corriente, uno a cada lado de la bombilla"],
+      "answer": 0,
+      "explanation": "La corriente tiene que pasar por el amperímetro, así que el amperímetro va en el camino de la corriente. El voltaje es una diferencia entre dos puntos, así que el voltímetro toca los dos contactos de la bombilla. Poner el voltímetro en el camino de la corriente es un error. La resistencia del voltímetro es tan alta que la bombilla no se encendería. Conectar el amperímetro entre los contactos de la bombilla también es un error. En ese caso, la corriente que pasa por el amperímetro no es la corriente que pasa por la bombilla.",
+      "reviewed": false
+    },
+    {
+      "prompt": "En un circuito de un solo camino, una bombilla brilla poco. Cambias un cable largo del circuito por otro cable del mismo metal. ¿Qué cable nuevo puede hacer que la bombilla brille más?",
+      "choices": ["Un cable más largo, igual de grueso que el anterior", "Un cable más delgado, igual de largo que el anterior", "Un cable más grueso, igual de largo que el anterior"],
+      "answer": 2,
+      "explanation": "Un cable más grueso tiene menos resistencia. La pila es la misma, así que menos resistencia significa más corriente, y la bombilla brilla más. Un cable más largo o un cable más delgado tiene más resistencia. Con cualquiera de esos dos cables, la corriente sería menor y la bombilla brillaría todavía menos.",
+      "reviewed": false
+    },
+    {
+      "prompt": "En un circuito de un solo camino hay una pila, un amperímetro y una bombilla. El amperímetro marca 0,5 A. Después, alguien añade otra bombilla en el mismo camino, en serie. ¿Cuánto marca ahora el amperímetro?",
+      "choices": ["Menos de 0,5 A", "Exactamente 0,5 A", "Más de 0,5 A"],
+      "answer": 0,
+      "explanation": "La segunda bombilla añade resistencia al circuito. La pila es la misma, así que más resistencia significa menos corriente. Si elegiste exactamente 0,5 A, recuerda que una pila no siempre da la misma corriente. La corriente que da la pila sería mayor que 0,5 A si la segunda bombilla tuviera su propia rama, en paralelo.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Diez bombillas sencillas están en serie con una batería. Las diez se apagan en el mismo momento. La batería y los cables todavía funcionan. ¿Cuál es el menor número de bombillas fundidas que puede causar esto?",
+      "choices": ["Una", "Cinco", "Diez"],
+      "answer": 0,
+      "explanation": "En serie hay un solo camino. Una bombilla fundida produce un corte en ese camino, así que la corriente se detiene en las diez bombillas. Puede que las otras nueve bombillas todavía estén bien. Si elegiste cinco, pensaste que tenía que fundirse la mitad de las bombillas. Si elegiste diez, pensaste en cada bombilla por separado. Así se comportan las bombillas en paralelo.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Dos bombillas están en paralelo con una pila. La corriente es de 0,2 A en la bombilla 1 y de 0,3 A en la bombilla 2. Después, la bombilla 2 se funde. ¿Cuánta corriente da ahora la pila, más o menos?",
+      "choices": ["0 A", "0,2 A", "0,5 A"],
+      "answer": 1,
+      "explanation": "Al principio, la pila da 0,2 + 0,3 = 0,5 A. Cuando la bombilla 2 se funde, hay un corte únicamente en su rama. La bombilla 1 todavía tiene un camino completo, así que la pila da alrededor de 0,2 A. Si elegiste 0,5 A, pensaste que una pila siempre da la misma corriente. Si elegiste 0 A, pensaste en bombillas en serie.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una pila AA está en una bolsa con una llave larga de metal. La llave toca los dos extremos de la pila al mismo tiempo. ¿Qué pasa?",
+      "choices": ["No pasa corriente, porque no hay ninguna bombilla en el camino.", "Pasa una corriente pequeña, porque la llave es un camino corto.", "Pasa una corriente grande, porque la llave tiene poca resistencia."],
+      "answer": 2,
+      "explanation": "La llave es de metal, así que une los dos extremos de la pila. Esto es un cortocircuito. Hay muy poca resistencia, así que la corriente es grande, y la pila puede calentarse mucho. La corriente puede pasar por un camino sin bombilla. Sin una bombilla hay menos resistencia, así que la corriente es mayor. Un camino corto no significa una corriente pequeña. Guarda las pilas lejos de llaves y monedas.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "US Department of Energy, DOE Fundamentals Handbook: Electrical Science, volume 1 of 4, PDF pages 33, 34, 38, 112 to 119, 125, 138, 145 and 162 to 165. https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1011-92_VOL1.pdf",
+    "US Department of Energy, DOE Fundamentals Handbook: Electrical Science, volume 2 of 4, PDF pages 52, 58 and 60 to 62. https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1011-92_VOL2.pdf",
+    "US Department of Energy, DOE Fundamentals Handbook: Electrical Science, volume 4 of 4, PDF pages 77, 78, 80 to 82 and 86. https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1011-92_VOL4.pdf",
+    "US Department of Energy, How Do Holiday Lights Work?, sections on parallel and series lights, and on shunts and fuses. https://www.energy.gov/articles/how-do-holiday-lights-work",
+    "From siyavula.com: Siyavula, Natural Sciences Grade 8, chapter 10, Energy transfer in electrical systems, section 10.1. https://www.siyavula.com/read/za/natural-sciences/grade-8/energy-transfer-in-electrical-systems/10-energy-transfer-in-electrical-systems",
+    "From siyavula.com: Siyavula, Natural Sciences Grade 9, chapter 17, Resistance, section 17.1. https://www.siyavula.com/read/za/natural-sciences/grade-9/resistance/17-resistance",
+    "From siyavula.com: Siyavula, Natural Sciences Grade 9, chapter 22, Energy and Change Glossary, entries for voltage and short circuit. https://www.siyavula.com/read/za/natural-sciences/grade-9/energy-and-change-glossary/22-energy-and-change-glossary",
+    "US National Institute of Standards and Technology (NIST), Ampere: Introduction. https://www.nist.gov/si-redefinition/ampere-introduction",
+    "NASA Glenn Research Center, Resistors in Parallel. https://www.grc.nasa.gov/WWW/K-12/airplane/ohmrpar.html",
+    "NASA, Engineering Design Challenge: Moon Munchies, Lesson 3, PDF pages 7 and 10. https://www.nasa.gov/wp-content/uploads/2009/07/326864main_moon_munchies_lesson_3.pdf",
+    "Department for Education, England, Biology, chemistry and physics GCSE subject content, Electricity, PDF page 40. https://assets.publishing.service.gov.uk/media/5cd2b951ed915d50c208b4d5/GCSE_single_science_updated_May_2019.pdf",
+    "Department for Education, England, National curriculum in England: science programmes of study, Year 4 Electricity, Year 6 Electricity and Key stage 3 Current electricity. https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+    "UK Health and Safety Executive, Electrical injuries. https://www.hse.gov.uk/electricity/injuries.htm",
+    "U.S. Environmental Protection Agency, Frequent Questions on Lithium-Ion Batteries, last updated April 14, 2026. https://www.epa.gov/recycle/frequent-questions-lithium-ion-batteries",
+    "U.S. Environmental Protection Agency, Used Lithium-Ion Batteries, last updated March 20, 2026. https://www.epa.gov/recycle/used-lithium-ion-batteries",
+    "The Siyavula pages are under a Creative Commons Attribution License. We used their facts and wrote our own words.",
+    "Contains public sector information licensed under the Open Government Licence v3.0.",
+    "Contains public sector information published by the Health and Safety Executive and licensed under the Open Government Licence.",
+    "Uses information from NASA pages. NASA has not checked this lesson."
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "formatVersion": 2,
+  "id": "ratio-es",
+  "translationOf": "ratio",
+  "title": "Las razones en matemáticas: comparar, mezclar, repartir y usar la escala de un mapa",
+  "language": "es",
+  "subject": "Matemáticas",
+  "level": "De 11 a 16 años",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "Una razón compara cantidades, y el orden importa",
+      "body": "En matemáticas, una razón compara dos o más cantidades. Aquí la palabra «razón» no significa «motivo». En esta lección usamos razones de dos cantidades.\n\nEjemplo: En una granja hay 4 cabras y 9 gallinas.\n\nLa razón entre cabras y gallinas es 4 : 9. Se lee «4 es a 9». En esta lección, los dos puntos (:) entre dos números siempre indican una razón, y la división se escribe con el signo ÷. En las otras lecciones, y en muchas escuelas, los dos puntos significan «dividido entre». Las dos ideas están relacionadas, pero aquí no tienes que calcular 4 dividido entre 9.\n\nLa razón 4 : 9 significa que por cada 4 cabras hay 9 gallinas.\n\nLos números deben estar en el mismo orden que las palabras.\n\ncabras : gallinas = 4 : 9\ngallinas : cabras = 9 : 4\n\nPara esta granja, las dos líneas son verdaderas. Pero es incorrecto decir que la razón entre gallinas y cabras es 4 : 9. Eso significaría que hay menos gallinas que cabras.\n\nUna razón no indica cuál es el total. En una granja más grande, la razón también puede ser 4 : 9. Por ejemplo, podría haber 40 cabras y 90 gallinas. Son 10 grupos, cada uno con 4 cabras y 9 gallinas."
+    },
+    {
+      "heading": "Usa la misma unidad y después escribe la razón en su mínima expresión",
+      "body": "Para comparar dos medidas del mismo tipo, por ejemplo, dos longitudes, escribe primero las dos en la misma unidad. Después puedes escribir la razón sin la unidad.\n\nEstas igualdades te ayudan.\n\n1 metro (m) = 100 centímetros (cm)\n1 kilómetro (km) = 1000 metros (m)\n1 kilogramo (kg) = 1000 gramos (g)\n\nEjemplo: Una varilla corta mide 40 cm. Una varilla larga mide 2 m. ¿Cuál es la razón entre la longitud de la varilla corta y la de la varilla larga?\n\nNo escribas 40 : 2. Eso significaría que la varilla corta mide 20 veces lo que mide la varilla larga.\n\nPaso 1. Usa la misma unidad. 2 m son 200 cm, así que la razón es 40 : 200.\n\nPaso 2. Divide los dos números entre el mismo número. Aquí puedes dividir los dos entre 40.\n\n40 ÷ 40 = 1\n200 ÷ 40 = 5\n\nvarilla corta : varilla larga = 1 : 5\n\nEl resultado tiene sentido. Imagina trozos de 40 cm. La varilla corta equivale a 1 trozo, y la varilla larga equivale a 5 trozos.\n\nLa razón 1 : 5 está en su mínima expresión. Esto significa que los dos números son enteros y que ningún número entero mayor que 1 divide a los dos de forma exacta.\n\nTambién puedes dividir en varios pasos. La razón 40 : 200 se convierte en 4 : 20, y después en 1 : 5."
+    },
+    {
+      "heading": "Al multiplicar obtienes una razón igual, pero al sumar el mismo número generalmente no",
+      "body": "Puedes multiplicar los dos números por el mismo número, o dividir los dos entre el mismo número. No uses el cero. La razón nueva es igual a la anterior. Es decir, la razón nueva compara las cantidades de la misma manera.\n\nEjemplo: Mei mezcla 1 taza de pintura azul con 4 tazas de pintura blanca. La razón entre azul y blanco es 1 : 4.\n\nMei necesita más pintura del mismo color. Multiplica los dos números por 3. Para multiplicar usamos el signo ·, que en algunos países se escribe ×.\n\n1 · 3 = 3\n4 · 3 = 12\n\nLa razón nueva es 3 : 12. Mei prepara 3 veces la misma mezcla, así que el color es el mismo.\n\nAhora vuelve a la primera mezcla, 1 : 4. ¿Qué pasa si Mei añade 2 tazas de cada color?\n\n1 + 2 = 3\n4 + 2 = 6\n\nLa razón es 3 : 6.\n\nAhora compara la mezcla 3 : 12 con la mezcla 3 : 6. Las dos tienen 3 tazas de azul, pero la mezcla 3 : 6 tiene menos blanco. Por eso, la mezcla 3 : 6 es de un azul más oscuro. Al sumar el mismo número, la razón cambió.\n\nHay una excepción. Si los dos números de la razón son iguales, puedes sumar el mismo número a los dos y la razón no cambia. Por ejemplo, las razones 4 : 4 y 6 : 6 son iguales a 1 : 1.\n\nPara comparar dos mezclas que tienen los mismos dos ingredientes, elige uno de los ingredientes. Haz que su número sea el mismo en las dos razones. El número por el que multiplicas puede ser diferente en cada razón. Pero dentro de una misma razón, multiplica los dos números por el mismo número.\n\nEjemplo: Dos mezclas se preparan con la misma pintura azul y la misma pintura blanca. En la mezcla A, la razón entre azul y blanco es 3 : 4. En la mezcla B, la razón entre azul y blanco es 4 : 7.\n\nEl número del azul es 3 en la mezcla A y 4 en la mezcla B. Puedes multiplicar cada uno de ellos para llegar a 12.\n\nEn la mezcla A, multiplica los dos números por 4. Obtienes 12 : 16.\nEn la mezcla B, multiplica los dos números por 3. Obtienes 12 : 21.\n\nAhora el número del azul es 12 en las dos razones. Con la misma cantidad de azul, la mezcla B tiene más blanco, así que es de un azul más claro. También puedes hacer que los números del blanco sean iguales."
+    },
+    {
+      "heading": "Para repartir un total, suma primero las partes",
+      "body": "Los números de una razón indican cuántas partes hay. Todas las partes son del mismo tamaño.\n\nEjemplo: Se reparten 84 lámparas entre un pueblo pequeño y un pueblo grande en la razón 3 : 4. ¿Cuántas lámparas recibe cada pueblo?\n\nEl pueblo pequeño recibe 3 partes. El pueblo grande recibe 4 partes.\n\nPaso 1. Suma las partes. 3 + 4 = 7\n\nPaso 2. Calcula cuánto vale una parte. 84 ÷ 7 = 12\n\nPaso 3. Multiplica ese resultado por el número de partes de cada pueblo.\n\nEl pueblo pequeño recibe 3 · 12 = 36 lámparas.\nEl pueblo grande recibe 4 · 12 = 48 lámparas.\n\nComprueba el resultado. 36 + 48 = 84, así que todas las lámparas están repartidas.\n\nNo dividas 84 entre 3 y después 84 entre 4. Eso da 28 y 21, es decir, solo 49 lámparas en total.\n\nTen cuidado con las fracciones. El pueblo pequeño recibe 3 de las 7 partes, así que recibe 3/7 de todas las lámparas. No recibe 3/4 de todas las lámparas.\n\nLa fracción 3/4 compara las lámparas del pueblo pequeño con las del pueblo grande. 36 lámparas son 3/4 de 48 lámparas.\n\nTambién puedes pasar de una fracción a una razón. El pueblo pequeño recibe 3/7 de las lámparas, así que los otros 4/7 son para el pueblo grande. La razón entre el pueblo pequeño y el pueblo grande es 3 : 4."
+    },
+    {
+      "heading": "Si conoces una de las cantidades, calcula primero cuánto vale una parte",
+      "body": "Primero, mira el número que conoces. ¿Es el total, o es solo una de las cantidades?\n\nEjemplo: Tomás mezcla tierra y arena. La razón entre la masa de tierra y la masa de arena es 7 : 3. Aquí comparamos las masas, por ejemplo, en kilogramos.\n\nTomás tiene 35 kg de tierra. ¿Cuánta arena necesita Tomás?\n\nLos 35 kg corresponden solo a la tierra, y la tierra equivale a 7 partes.\n\n7 partes = 35 kg\n1 parte = 35 ÷ 7 = 5 kg\n3 partes = 3 · 5 = 15 kg\n\nTomás necesita 15 kg de arena.\n\nComprueba el resultado. Divide entre 5 los dos números de la razón 35 : 15. Obtienes 7 : 3, así que la respuesta es correcta.\n\nTambién puedes calcular el total. Hay 7 + 3 = 10 partes, y 10 · 5 = 50 kg.\n\nEvita estos dos errores.\n\nEl primer error es dividir 35 entre 10. Eso solo es correcto si el total es 35 kg.\n\nEl segundo error es restar. 7 − 3 = 4, y 35 − 4 = 31. Pero 31 kg de arena es una respuesta incorrecta, porque 35 : 31 no es igual a 7 : 3.\n\nPara pasar de una cantidad a la otra, calcula cuánto vale una parte. Después multiplica. No restes."
+    },
+    {
+      "heading": "La escala de un mapa es la razón entre la distancia en el mapa y la distancia en el terreno",
+      "body": "La escala de un mapa compara una distancia en el mapa con la distancia real en el terreno. El primer número corresponde al mapa, y es 1.\n\nLa escala 1 : 40000 significa que 1 cm en el mapa son 40000 cm en el terreno. Los dos números usan la misma unidad. Por eso, 1 cm en el mapa no son 40000 m en el terreno.\n\nEjemplo: En un mapa con esta escala, dos puentes están a 6 cm uno del otro. ¿A qué distancia están uno del otro en el terreno, en línea recta?\n\nPara pasar del mapa al terreno, multiplica. Recuerda que 1 m son 100 cm y que 1 km son 1000 m. Aquí escribimos los decimales con coma. En algunos países se usa el punto, y 0,5 se escribe 0.5.\n\n6 · 40000 = 240000 cm en el terreno\n240000 ÷ 100 = 2400 m en el terreno\n2400 ÷ 1000 = 2,4 km en el terreno\n\nEn el terreno, los puentes están a 2,4 km uno del otro.\n\nEjemplo: Una carretera recta mide 3 km en el terreno. ¿Cuánto mide en el mismo mapa?\n\nPrimero convierte los 3 km en centímetros. Después, para pasar del terreno al mapa, divide.\n\n3 · 1000 = 3000 m en el terreno\n3000 · 100 = 300000 cm en el terreno\n300000 ÷ 40000 = 7,5 cm en el mapa\nPara que la cuenta sea más fácil, divide antes los dos números entre 10000. Así, la cuenta es 30 ÷ 4 = 7,5.\n\nEn el mapa, la carretera mide 7,5 cm.\n\nEste método solo sirve para distancias. No sirve para áreas, por ejemplo, para el tamaño de un lago."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "En un estacionamiento hay 5 coches (carros o autos) y 12 bicicletas. ¿Cuál es la razón entre bicicletas y coches?",
+      "choices": ["5 : 12", "12 : 5", "12 : 17"],
+      "answer": 1,
+      "explanation": "La pregunta nombra primero las bicicletas, así que el número de bicicletas va primero. La razón es 12 : 5. Si elegiste 5 : 12, escribiste la razón entre coches y bicicletas, es decir, en el orden incorrecto. Si elegiste 12 : 17, comparaste las bicicletas con el total, porque 5 + 12 = 17.",
+      "reviewed": false
+    },
+    {
+      "prompt": "En un grupo de cantantes, la razón entre mujeres y hombres es 7 : 4. No sabes nada más del grupo. ¿Cuál de estas frases tiene que ser verdadera?",
+      "choices": ["Hay exactamente 7 mujeres por cada 4 hombres.", "Hay exactamente 11 cantantes en el grupo.", "Hay exactamente 3 mujeres más que hombres."],
+      "answer": 0,
+      "explanation": "La razón 7 : 4 significa que hay 7 mujeres por cada 4 hombres. No indica cuántas personas hay en el grupo. Por ejemplo, podría haber 70 mujeres y 40 hombres. En ese caso, el total es 110, no 11. Y hay 30 mujeres más que hombres, no 3.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una bolsa pequeña contiene 600 g de arroz. Una bolsa grande contiene 2 kg de arroz. ¿Cuál es la razón entre la bolsa pequeña y la bolsa grande, en su mínima expresión?",
+      "choices": ["300 : 1", "10 : 3", "3 : 10"],
+      "answer": 2,
+      "explanation": "Primero usa la misma unidad. 2 kg son 2000 g, así que la razón es 600 : 2000. Divide los dos números entre 200 y obtienes 3 : 10. Si elegiste 300 : 1, empezaste con 600 : 2, que mezcla gramos y kilogramos. Si elegiste 10 : 3, pusiste primero la bolsa grande.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Para preparar un pegamento, se mezclan pegamento en polvo y agua en la razón 4 : 5. Las cantidades se miden en tazas. Omar quiere preparar más cantidad del mismo pegamento. ¿Qué debe mezclar Omar?",
+      "choices": ["6 tazas de pegamento en polvo y 7 tazas de agua", "15 tazas de pegamento en polvo y 12 tazas de agua", "12 tazas de pegamento en polvo y 15 tazas de agua"],
+      "answer": 2,
+      "explanation": "Multiplica los dos números por el mismo número. 4 · 3 = 12 y 5 · 3 = 15. Por eso, 12 : 15 es igual a 4 : 5. Si elegiste 6 y 7, sumaste 2 a los dos números, y eso cambia la razón. Si elegiste 15 y 12, multiplicaste por 3, pero cambiaste el orden del pegamento en polvo y el agua.",
+      "reviewed": false
+    },
+    {
+      "prompt": "La bebida A tiene 7 tazas de jugo (zumo) de fruta y 5 tazas de agua. La bebida B tiene 5 tazas del mismo jugo y 3 tazas de agua. ¿Qué bebida tiene un sabor a fruta más fuerte?",
+      "choices": ["La bebida A", "La bebida B", "Las dos saben igual"],
+      "answer": 1,
+      "explanation": "Haz que los números del agua sean iguales. En la bebida A, la razón entre jugo y agua es 7 : 5. Multiplica los dos números por 3 y obtienes 21 : 15. En la bebida B, la razón entre jugo y agua es 5 : 3. Multiplica los dos números por 5 y obtienes 25 : 15. Con la misma cantidad de agua, la bebida B tiene más jugo, así que su sabor a fruta es más fuerte. Si elegiste la bebida A, te fijaste solo en las tazas de jugo. La bebida A tiene 2 tazas más de jugo y 2 tazas más de agua. Si elegiste «Las dos saben igual», quizá pensaste que esas diferencias se compensan. Pero sumar el mismo número generalmente cambia la razón.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una cuerda mide 90 m. Se corta en dos trozos en la razón 5 : 4. ¿Cuánto mide el trozo más largo?",
+      "choices": ["50 m", "40 m", "72 m"],
+      "answer": 0,
+      "explanation": "Suma las partes. 5 + 4 = 9. Una parte mide 90 ÷ 9 = 10 m. El trozo más largo equivale a 5 partes, y 5 · 10 = 50 m. Si elegiste 40 m, calculaste el trozo más corto, que equivale a 4 partes. Si elegiste 72 m, calculaste 4/5 de 90 m. Pero 4/5 compara el trozo más corto con el trozo más largo, no con toda la cuerda.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una pared tiene solo ladrillos grises y ladrillos rojos. La razón entre ladrillos grises y ladrillos rojos es 4 : 7. ¿Qué fracción de todos los ladrillos es de color gris?",
+      "choices": ["4/7", "4/11", "7/11"],
+      "answer": 1,
+      "explanation": "La pared completa equivale a 4 + 7 = 11 partes. Los ladrillos grises son 4 de esas 11 partes, así que la fracción es 4/11. Si elegiste 4/7, comparaste los ladrillos grises con los ladrillos rojos, no con todos los ladrillos. Si elegiste 7/11, calculaste la fracción de ladrillos rojos.",
+      "reviewed": false
+    },
+    {
+      "prompt": "En un tren, 3/8 de los asientos están vacíos. Todos los demás asientos están ocupados por personas. ¿Cuál es la razón entre asientos vacíos y asientos ocupados?",
+      "choices": ["3 : 8", "5 : 3", "3 : 5"],
+      "answer": 2,
+      "explanation": "Imagina todos los asientos como 8 partes iguales. 3 partes están vacías, así que 8 − 3 = 5 partes están ocupadas. La razón es 3 : 5. Si elegiste 3 : 8, comparaste los asientos vacíos con todos los asientos. Si elegiste 5 : 3, escribiste primero los asientos ocupados, es decir, en el orden incorrecto.",
+      "reviewed": false
+    },
+    {
+      "prompt": "En un barco, la razón entre adultos y niños es 3 : 5. Hay 80 niños. ¿Cuántos adultos hay?",
+      "choices": ["48", "30", "78"],
+      "answer": 0,
+      "explanation": "Los 80 niños equivalen a 5 partes, así que una parte es 80 ÷ 5 = 16. Los adultos equivalen a 3 partes, y 3 · 16 = 48. Si elegiste 30, usaste 80 como total. Eso da 80 ÷ 8 = 10, y después 3 · 10 = 30. Pero 80 es solo el número de niños. Si elegiste 78, restaste la diferencia. 5 − 3 = 2 y 80 − 2 = 78. Para pasar de una cantidad a la otra, calcula cuánto vale una parte y después multiplica.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un mapa tiene la escala 1 : 60000. En el mapa, dos pueblos están a 5 cm uno del otro. ¿A qué distancia están uno del otro en el terreno, en línea recta?",
+      "choices": ["300 m", "3 km", "300 km"],
+      "answer": 1,
+      "explanation": "Multiplica. 5 · 60000 = 300000 cm en el terreno. Divide entre 100 y obtienes 3000 m. Divide entre 1000 y obtienes 3 km en el terreno. Si elegiste 300 m, dividiste los centímetros entre 1000, pero 1 m son 100 cm. Si elegiste 300 km, leíste 60000 como metros. Los dos números de una escala usan la misma unidad, así que aquí 60000 son centímetros.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "Australian Mathematical Sciences Institute, Rates and Ratios (TIMES module 21), sections Motivation, Ratios, Ratios and fractions, Using ratios to find quantities, and Reducing a ratio to lowest terms. https://amsi.org.au/teacher_modules/rates_and_ratio.html",
+    "Australian Mathematical Sciences Institute, Fractions (TIMES module 14), sections Simplest form and Comparison of fractions. https://amsi.org.au/teacher_modules/fractions.html",
+    "From siyavula.com: Siyavula, Mathematics Grade 8, section 1.6, Solving problems with whole numbers, part Ratio. https://www.siyavula.com/read/za/mathematics/grade-8/whole-numbers/01-whole-numbers-06",
+    "Department for Education (England), Mathematics guidance: Key Stage 3, September 2021, pages 101, 103, 109 and 290. https://assets.publishing.service.gov.uk/media/621629ac8fa8f5490d52ee78/KS3_NonStatutory_Guidance_Sept_2021_FINAL_NCETM.pdf",
+    "Institute of Education Sciences (United States), Developing Effective Fractions Instruction for Kindergarten Through 8th Grade, 2010, page 41 (PDF page 47), Mixture. https://ies.ed.gov/ncee/wwc/docs/practiceguide/fractions_pg_093010.pdf",
+    "US Geological Survey, Map Scales, Fact Sheet 015-02, February 2002, page 1. https://pubs.usgs.gov/fs/2002/0015/report.pdf",
+    "National Institute of Standards and Technology (United States), Metric (SI) Prefixes, prefix tables. https://www.nist.gov/pml/owm/metric-si-prefixes",
+    "The Siyavula pages are under a Creative Commons Attribution License. We used their facts and wrote our own words.",
+    "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+}

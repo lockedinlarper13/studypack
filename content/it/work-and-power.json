@@ -1,0 +1,121 @@
+{
+  "formatVersion": 2,
+  "id": "work-and-power-it",
+  "translationOf": "work-and-power",
+  "title": "Lavoro e potenza",
+  "language": "it",
+  "subject": "Fisica",
+  "level": "Dai 14 ai 16 anni",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "Il lavoro è l'energia che una forza trasferisce",
+      "body": "Nella vita di tutti i giorni, «lavoro» può voler dire un mestiere o un compito di scuola. In fisica ha un solo significato, ed è preciso.\n\nUna forza è un'azione che spinge o che tira. Si misura in newton, N. Un oggetto che ha energia può muovere o sollevare altri oggetti. Quando una forza fa muovere un oggetto, la forza trasferisce energia. Trasferire vuol dire far passare da un oggetto a un altro. Questa energia si chiama lavoro. In fisica diciamo che la forza compie lavoro.\n\nlavoro = forza × distanza\n\nLa distanza deve essere misurata lungo la linea della forza. Molti libri parlano di spostamento nella direzione della forza. L'energia si misura in joule, J, quindi anche il lavoro si misura in joule. Immagina che una forza di 1 N faccia muovere un oggetto. L'oggetto si sposta di 1 metro nella direzione e nel verso della forza, cioè dalla parte in cui la forza spinge o tira. Allora la forza compie 1 J di lavoro.\n\nEsempio: Hana spinge una scatola su un pavimento con una forza di 30 N. La scatola si sposta di 4 metri, m, nella direzione e nel verso della spinta.\nIl lavoro è 30 × 4 = 120 J.\n\nQuesto vuol dire che la spinta trasferisce 120 J di energia. Se la distanza è la stessa, una forza più grande compie più lavoro. Se la forza è la stessa, una distanza più lunga vuol dire più lavoro."
+    },
+    {
+      "heading": "Senza movimento lungo la linea della forza non c'è lavoro",
+      "body": "Cerca due cose: una forza, e un movimento lungo la linea di quella forza. Se manca una delle due, quella forza non compie lavoro.\n\nUna forza può anche agire contro il movimento. Per esempio, quando freni un carrello in movimento, la tua forza compie lavoro, ma toglie energia al carrello.\n\nTariq spinge un muro con tutta la forza che ha. Il muro non si muove. La distanza è 0, quindi la spinta non compie lavoro sul muro. Eppure Tariq si stanca. I muscoli di Tariq usano energia, ma questa energia non passa al muro.\n\nPoi Tariq regge una borsa pesante senza muoverla. La distanza è 0, quindi la forza di Tariq non compie lavoro sulla borsa.\n\nAdesso Tariq attraversa una stanza con la borsa pesante in mano. Il pavimento è orizzontale. Tariq cammina a velocità costante. Costante vuol dire che la velocità resta uguale. La mano tira la borsa verso l'alto, per reggerla. Ma la borsa si sposta in avanti, non verso l'alto né verso il basso. Quindi la forza verso l'alto non compie lavoro sulla borsa.\n\nSembra sbagliato, perché la borsa è pesante. Ma in fisica «faccio fatica» e «compio lavoro sulla borsa» sono due cose diverse.\n\nQuando Tariq solleva la borsa dal pavimento, la forza è verso l'alto e anche il movimento è verso l'alto. In questo caso la forza compie lavoro.\n\nQuando Tariq sale le scale con la borsa in mano, la borsa si sposta in avanti e verso l'alto nello stesso momento. Anche qui la forza verso l'alto compie lavoro. Per calcolare il lavoro di questa forza, l'unica distanza che conta è l'altezza, cioè di quanto sale la borsa."
+    },
+    {
+      "heading": "Quando sollevi un oggetto, compi lavoro contro il suo peso",
+      "body": "La massa è la quantità di materia (cioè di materiale) che c'è in un oggetto. Si misura in kilogrammi, kg. Il peso è la forza che tira un oggetto verso il basso, cioè verso la Terra. Sulla Terra ogni kilogrammo ha un peso di circa 10 N. Un valore più preciso è 9,8 N.\n\nSulla Terra: peso in newton = massa in kilogrammi × 10\n\nPer sollevare un oggetto lentamente e a velocità costante, serve una forza verso l'alto. Questa forza deve essere grande quanto il peso dell'oggetto.\n\nEsempio: Mei solleva un secchio d'acqua a velocità costante. Il secchio sale di 2 m. Il secchio e l'acqua insieme hanno una massa di 15 kg.\nIl peso è 15 × 10 = 150 N.\nIl lavoro è 150 × 2 = 300 J.\n\nNon usare 15 come forza. In kilogrammi si misura la massa, non la forza. Prima usa la massa per calcolare il peso in newton.\n\nDove sono adesso i 300 J? Il secchio ha 300 J di energia in più, perché è più in alto di prima. È energia dovuta all'altezza (energia potenziale gravitazionale). Se il secchio cade, questa energia diventa energia di movimento (energia cinetica)."
+    },
+    {
+      "heading": "La potenza ti dice quanto velocemente viene trasferita l'energia",
+      "body": "Due persone possono compiere lo stesso lavoro in tempi diversi. Con la potenza puoi confrontare quanto velocemente compiono quel lavoro.\n\npotenza = lavoro : tempo\n\nIl lavoro è in joule e il tempo è in secondi, s. La potenza è in watt, W. 1 watt vuol dire 1 joule al secondo, cioè 1 joule in ogni secondo.\n\nAttenzione: in fisica la potenza non è una forza. Non è nemmeno la potenza di un numero, che studi in matematica.\n\nEsempio: Ana e Juma caricano scatole su un camion. Ana solleva un carico di scatole. Juma solleva un altro carico, con lo stesso peso, fino alla stessa altezza. Ana compie 1200 J di lavoro. Anche Juma compie 1200 J di lavoro.\nAna impiega 20 s, quindi la sua potenza è 1200 : 20 = 60 W.\nJuma impiega 60 s, quindi la sua potenza è 1200 : 60 = 20 W.\n\nIl lavoro è lo stesso, perché la forza e la distanza sono le stesse. Ma Ana impiega meno tempo, quindi la potenza di Ana è più alta.\n\nSe il tempo è in minuti, prima trasformalo in secondi. Immagina che Juma compia 1800 J di lavoro in 2 minuti.\nIl tempo è 2 × 60 = 120 s.\nLa potenza è 1800 : 120 = 15 W.\n\nPer i numeri grandi usiamo i kilowatt, kW. 1 kW è uguale a 1000 W."
+    },
+    {
+      "heading": "L'energia è la potenza moltiplicata per il tempo",
+      "body": "Spesso su un apparecchio è scritta la sua potenza in watt. Questo numero ti dice quanto velocemente l'apparecchio trasferisce energia quando funziona a questa potenza. Non ti dice quanta energia ha l'apparecchio.\n\nSe conosci la potenza e il tempo, puoi trovare l'energia.\nenergia = potenza × tempo\n\nEsempio: un ventilatore da 60 W resta acceso per 5 minuti.\nIl tempo è 5 × 60 = 300 s.\nL'energia è 60 × 300 = 18000 J. 1 kilojoule, kJ, è uguale a 1000 J, quindi 18000 J sono 18 kJ.\n\nQui «usare energia» vuol dire trasferirla. L'energia non sparisce.\n\nUn apparecchio con una potenza alta può comunque usare poca energia, se lo usi per poco tempo.\nUn bollitore elettrico da 2000 W resta acceso per 2 minuti, cioè 120 s. Il bollitore usa 2000 × 120 = 240000 J.\nUn televisore da 50 W resta acceso per 3 ore. 1 ora è 3600 s, quindi 3 ore sono 10800 s. Il televisore usa 50 × 10800 = 540000 J.\nIl bollitore ha una potenza molto più alta. Ma il televisore usa più energia, perché resta acceso molto più a lungo.\n\nQuindi la potenza da sola non ti dice quant'è l'energia. Devi conoscere anche il tempo."
+    },
+    {
+      "heading": "Metti insieme i passaggi",
+      "body": "Un motore solleva un carico da 40 kg, a velocità costante, da terra fino a un tetto. Il tetto è a 6 m di altezza. Il motore impiega 12 s. Quale potenza fornisce il motore per sollevare il carico?\n\nPassaggio 1: trova il peso.\n40 × 10 = 400 N.\nPassaggio 2: trova il lavoro.\n400 × 6 = 2400 J.\nPassaggio 3: trova la potenza.\n2400 : 12 = 200 W.\n\nAdesso controlla il risultato. In 1 secondo il motore trasferisce 200 J al carico. In 12 secondi trasferisce 200 × 12 = 2400 J. È lo stesso risultato del passaggio 2.\n\nE se un motore più potente solleva lo stesso carico fino allo stesso tetto in 6 s, sempre a velocità costante? Il lavoro è ancora 2400 J.\n2400 : 6 = 400 W.\nSe il lavoro è lo stesso, metà del tempo vuol dire il doppio della potenza.\n\nUn motore vero riceve una potenza più alta di quella che fornisce al carico, perché una parte dell'energia viene dispersa. Questa parte scalda il motore e produce suono."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Lina spinge un carrello con una forza di 40 N. Il carrello si sposta di 6 m nella direzione e nel verso della spinta. Quanto lavoro compie la spinta?",
+      "choices": ["46 J", "240 J", "6,7 J"],
+      "answer": 1,
+      "explanation": "Il lavoro è forza × distanza, quindi 40 × 6 = 240 J. Se sommi i due numeri, ottieni 46. Se dividi 40 per 6, ottieni circa 6,7. Con la stessa forza, una distanza più lunga deve dare più lavoro. Quindi non può essere giusto dividere per la distanza.",
+      "reviewed": false
+    },
+    {
+      "prompt": "In quale caso la persona compie lavoro sull'oggetto?",
+      "choices": ["Ravi solleva un libro dal pavimento fino a un tavolo", "Ravi regge una scatola pesante per 5 minuti senza muoverla", "Ravi spinge una porta chiusa a chiave, e la porta non si muove"],
+      "answer": 0,
+      "explanation": "Per compiere lavoro servono una forza e un movimento lungo la linea della forza. Il libro si sposta verso l'alto, e anche la forza è verso l'alto. La scatola e la porta non si muovono. Quindi la distanza è 0, e su questi due oggetti non viene compiuto lavoro. Ravi si stanca, ma stancarsi non è la stessa cosa che compiere lavoro.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Eva cammina per 20 m su un pavimento orizzontale, a velocità costante. In mano ha una borsa da 12 kg, e la regge con una forza verso l'alto. Quanto lavoro compie questa forza sulla borsa?",
+      "choices": ["2400 J", "240 J", "0 J"],
+      "answer": 2,
+      "explanation": "La forza è verso l'alto, ma la borsa si sposta in avanti. La borsa non si sposta né verso l'alto né verso il basso, quindi la forza verso l'alto non compie lavoro. Se calcoli 120 N × 20 m, ottieni 2400. Sarebbe giusto se la borsa salisse di 20 m. Se calcoli 12 × 20, ottieni 240. Qui c'è anche un altro errore: usi i kilogrammi come forza.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Sollevi una scatola da 5 kg lentamente e a velocità costante. La scatola sale di 2 m. Quanto lavoro compi sulla scatola? Usa 10 N per ogni kilogrammo.",
+      "choices": ["100 J", "10 J", "50 J"],
+      "answer": 0,
+      "explanation": "Prima trova il peso, cioè 5 × 10 = 50 N. Poi trova il lavoro, cioè 50 × 2 = 100 J. Se usi 5 kg come forza, ottieni 10. Il numero 50 è soltanto il peso in newton. Devi ancora moltiplicare per la distanza.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Sara porta un carico su per le scale, dal basso fino in cima. Poi Diego porta lo stesso carico su per le stesse scale, anche lui dal basso fino in cima. Tutti e due salgono a velocità costante. Sara impiega 20 s, e Diego impiega 40 s. Confronta due cose: il lavoro che ciascuno compie sul carico, e la potenza di ciascuno nel portare su il carico.",
+      "choices": ["Sara compie più lavoro, e la potenza di Sara è più alta", "Diego compie più lavoro, e le due potenze sono uguali", "Sara e Diego compiono lo stesso lavoro, e la potenza di Sara è più alta"],
+      "answer": 2,
+      "explanation": "Il carico ha lo stesso peso e sale della stessa altezza. Quindi il lavoro sul carico è lo stesso. La potenza è lavoro : tempo. Sara impiega la metà del tempo di Diego. Quindi la potenza di Sara nel portare su il carico è il doppio di quella di Diego. Impiegare più tempo non vuol dire compiere più lavoro.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una pompa compie 6000 J di lavoro in 2 minuti. Qual è la sua potenza?",
+      "choices": ["3000 W", "50 W", "12000 W"],
+      "answer": 1,
+      "explanation": "Per trovare i watt servono i secondi. 2 minuti sono 2 × 60 = 120 s. Quindi la potenza è 6000 : 120 = 50 W. Se dividi per 2, ottieni 3000, ma così dimentichi di trasformare i minuti in secondi. Se moltiplichi per 2, ottieni 12000, ma la potenza è il lavoro diviso per il tempo.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una stufa elettrica da 600 W resta accesa per 10 minuti. Una lampada da 10 W resta accesa per 10 ore. Quale delle due usa più energia?",
+      "choices": ["La stufa, perché la sua potenza è molto più alta", "La lampada, perché resta accesa molto più a lungo", "Nessuna delle due, perché usano la stessa energia"],
+      "answer": 2,
+      "explanation": "L'energia è potenza × tempo, quindi guarda tutti e due i numeri. Per la stufa, 10 minuti sono 600 s, e l'energia è 600 × 600 = 360000 J. Per la lampada, 1 ora è 3600 s, quindi 10 ore sono 36000 s. L'energia è 10 × 36000 = 360000 J. La potenza della stufa è 60 volte quella della lampada. Ma la lampada resta accesa per un tempo 60 volte più lungo. Quindi la stufa e la lampada usano la stessa quantità di energia.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Su un motore c'è scritto 2 kW. Che cosa ti dice questo numero sul motore, quando il motore funziona a questa potenza?",
+      "choices": ["Trasferisce 2000 J di energia ogni secondo", "Ha 2000 J di energia immagazzinata al suo interno", "Spinge con una forza di 2000 N"],
+      "answer": 0,
+      "explanation": "1 kW è uguale a 1000 W, quindi 2 kW sono 2000 W. Un watt è un joule al secondo, cioè un joule in ogni secondo. La potenza ti dice quanto velocemente viene trasferita l'energia. Non ti dice quanta energia è immagazzinata, e non è una forza. La forza si misura in newton.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un macchinario solleva un carico da 200 kg a velocità costante. Il carico sale di 9 m in 30 s. Quale potenza fornisce il macchinario per sollevare il carico? Usa 10 N per ogni kilogrammo.",
+      "choices": ["60 W", "600 W", "18000 W"],
+      "answer": 1,
+      "explanation": "Il peso è 200 × 10 = 2000 N. Il lavoro è 2000 × 9 = 18000 J. La potenza è 18000 : 30 = 600 W. Se usi 200 kg come forza, ottieni 60. Il numero 18000 è soltanto il lavoro in joule. Devi ancora dividere per il tempo.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un motore vecchio solleva un carico da terra fino a una certa altezza, e impiega 12 s. Poi un motore nuovo solleva lo stesso carico da terra fino alla stessa altezza, e impiega 4 s. Tutti e due sollevano il carico a velocità costante. Confronta la potenza che ciascun motore fornisce per sollevare il carico.",
+      "choices": ["La potenza del motore nuovo è 3 volte quella del motore vecchio", "La potenza del motore nuovo è uguale a quella del motore vecchio", "La potenza del motore nuovo è un terzo di quella del motore vecchio"],
+      "answer": 0,
+      "explanation": "Il carico e l'altezza sono gli stessi, quindi il lavoro è lo stesso. La potenza è lavoro : tempo. Il calcolo 12 : 4 = 3 ti dice che il motore vecchio impiega un tempo 3 volte più lungo. Quindi la potenza del motore nuovo è 3 volte quella del motore vecchio. Lo stesso lavoro non vuol dire la stessa potenza.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "From siyavula.com: Physical Sciences Grade 12, section 5.1, Introduction. https://www.siyavula.com/read/za/physical-sciences/grade-12/work-energy-and-power/05-work-energy-and-power-01 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 12, section 5.2, Work. https://www.siyavula.com/read/za/physical-sciences/grade-12/work-energy-and-power/05-work-energy-and-power-02 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 12, section 5.5, Power. https://www.siyavula.com/read/za/physical-sciences/grade-12/work-energy-and-power/05-work-energy-and-power-05 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 12, section 5.6, Chapter summary. https://www.siyavula.com/read/za/physical-sciences/grade-12/work-energy-and-power/05-work-energy-and-power-06 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 22.2, Potential energy. https://www.siyavula.com/read/za/physical-sciences/grade-10/mechanical-energy/22-mechanical-energy-02 (CC BY 3.0)",
+    "From siyavula.com: Natural Sciences Grade 9, section 22.1, Energy and Change Glossary, entry for mass. https://www.siyavula.com/read/za/natural-sciences/grade-9/energy-and-change-glossary/22-energy-and-change-glossary (CC BY 3.0)",
+    "NASA Glenn Research Center, Work. https://www.grc.nasa.gov/WWW/K-12/airplane/work.html",
+    "Department for Education, England, Biology, chemistry and physics GCSE subject content, Energy, Forces, and the list of equations. https://assets.publishing.service.gov.uk/media/5cd2b951ed915d50c208b4d5/GCSE_single_science_updated_May_2019.pdf",
+    "The Siyavula pages are under a Creative Commons Attribution License. We used their facts and wrote our own words.",
+    "Contains public sector information licensed under the Open Government Licence v3.0.",
+    "Uses information from NASA pages. NASA has not checked this lesson."
+  ]
+}

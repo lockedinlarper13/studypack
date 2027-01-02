@@ -1,0 +1,168 @@
+{
+  "formatVersion": 2,
+  "id": "electric-circuits",
+  "title": "Simple electric circuits",
+  "language": "en",
+  "subject": "Physics",
+  "level": "Ages 11 to 16",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "A lamp needs a complete loop",
+      "body": "A circuit is a path for electricity. A lamp lights only when this path is a complete loop.\n\nA cell is a small source of energy for a circuit. One AA is a cell. Two or more cells joined together make a battery. In everyday speech, people call both a battery.\n\nThe lamps in this lesson have a thin wire inside. This wire glows when the lamp is on. An LED is a different kind of lamp. Some rules in this lesson do not work for LEDs.\n\nExample: Ana has a cell, a lamp and two metal wires.\n\nThe lamp has two metal contacts. Ana joins one wire to each contact.\n\nThen Ana joins the first wire to one end of the cell. The lamp does not light, because there is still a gap.\n\nAna joins the second wire to the other end of the cell. Now the path is a complete loop, and the lamp lights.\n\nA complete loop is called a closed circuit. A loop with a gap is called an open circuit. A gap anywhere in the loop makes the lamp go out.\n\nA switch opens and closes the loop. When the switch is off, there is a gap. When it is on, there is no gap.\n\nThe loop must be made of conductors. A conductor is a material that lets electricity through easily. Metals usually let electricity through well.\n\nPlastic, rubber and glass are insulators. They do not let electricity through in a simple circuit. That is why most wires have a plastic cover."
+    },
+    {
+      "heading": "A lamp does not use up current",
+      "body": "A metal wire holds many tiny particles called electrons. Each electron carries a very small amount of electric charge. You cannot see charge. Some electrons can move through the metal, and their charge moves with them.\n\nCurrent is a flow of charge. It tells you how much charge passes a point each second. We measure it in amperes, A.\n\nAn ammeter measures current. The current must go through the ammeter. So open the loop and put the ammeter in the gap. Then the loop is complete again.\n\nExample: A loop has a cell and one lamp. There is an ammeter on each side of the lamp. One ammeter shows 0.3 A. What does the other one show?\n\nYou may expect a smaller number. But the other ammeter also shows 0.3 A.\n\nThe lamp does not destroy charge. Each second, the same amount of charge goes into the lamp and comes out of it. In a single loop, the current is the same everywhere.\n\nSo what does the lamp take? It takes energy. Chemicals in the cell supply this energy. The moving charge passes it to the lamp, and the lamp gives out light and heat.\n\nAfter long use, the chemicals cannot supply enough energy. Then the lamp goes out. The charge has not been used up."
+    },
+    {
+      "heading": "Voltage is measured between two points",
+      "body": "Voltage is the energy difference between two points in a circuit, for each unit of charge. A unit of charge is a fixed amount of charge. With a higher voltage, each unit gets more energy from the cell. Then it can give more energy to the lamp. We measure voltage in volts, V.\n\nA cell has a voltage between its two ends. When the loop is closed, this voltage makes charge move. Many AA cells have a voltage of about 1.5 V.\n\nA cell has a + end and a − end. For a higher voltage, join cells in a line, end to end. The + end of one cell touches the − end of the next. Then the voltages add up.\n\nExample: Two cells of 1.5 V are joined in this way.\n\n1.5 + 1.5 = 3\n\nThe total voltage is 3 V. A lamp is brighter with two cells than with one. But a voltage that is too high can break the lamp.\n\nA voltmeter measures voltage. Voltage is a difference between two points, so the voltmeter must touch two points.\n\nExample: Omar wants to measure the voltage of a lamp. The loop stays closed. One wire from the voltmeter touches one metal contact of the lamp. The other wire touches the other contact.\n\nWe say that the voltmeter is connected across the lamp.\n\nCompare the two meters. An ammeter goes in the loop. A voltmeter goes across one part of the loop."
+    },
+    {
+      "heading": "The same cell can give different currents",
+      "body": "Resistance tells you how hard it is for current to go through something. We measure it in ohms, Ω.\n\nIf the voltage stays the same, more resistance means less current.\n\nExample: A loop has a cell, an ammeter and lamp P. The ammeter shows 0.3 A. Then lamp Q takes the place of lamp P. Now the ammeter shows 0.1 A.\n\nThe cell is the same. Lamp Q has more resistance than lamp P, so the current is smaller.\n\nThis shows that a cell does not always give the same current. The current depends on the voltage and on the resistance of the whole circuit.\n\nWhen more current goes through a lamp, that lamp is brighter.\n\nWires have resistance too. Compare wires of the same metal. If the thickness is the same, a longer wire has more resistance. If the length is the same, a thinner wire has more resistance. Most metal wires have more resistance when they are hot.\n\nThe material also matters. An iron wire has more resistance than a copper wire of the same size.\n\nResistance also explains why a voltmeter must not go in the loop. A voltmeter has a very high resistance. In the loop, it would make the current very small, and the lamp would not light."
+    },
+    {
+      "heading": "Series has one path, parallel has more",
+      "body": "You can join two lamps to one cell in two ways. Here, both lamps are the same kind. With only one lamp, the current is 0.2 A.\n\nIn series, the lamps are one after the other in a single loop.\n\nBoth lamps are the same kind, and the same current goes through both. So they are equally bright. But two lamps in one loop have more resistance than one lamp. The current is now less than 0.2 A. Each lamp is dimmer than one lamp alone.\n\nIf one lamp breaks, its thin wire has a gap. There is no other path, so both lamps go out.\n\nIn parallel, each lamp has its own path to both ends of the cell. Each path is called a branch.\n\nEach lamp gets the full voltage of the cell. So each lamp is about as bright as one lamp alone. The currents in the branches add up.\n\n0.2 + 0.2 = 0.4\n\nThe cell now gives about 0.4 A, not 0.2 A.\n\nIf one lamp breaks, the gap is only in its own branch. The other lamp still has a complete path, so it stays lit.\n\nNow you can name how the meters are connected. An ammeter is in series. A voltmeter is in parallel with the part it measures.\n\nThese rules are for simple circuits. The voltage of a real cell drops a little when it gives more current. Also, some strings of lights have an extra part that closes the gap when a lamp breaks."
+    },
+    {
+      "heading": "A short circuit can cause burns and fire",
+      "body": "A short circuit is an unwanted path with very little resistance. Very little resistance can mean a very large current.\n\nExample: A cell lights a lamp. Then a bare wire, with no plastic cover, touches both contacts of the lamp.\n\nThe bare wire is a much easier path than the lamp. Almost all the current goes through the wire. This current is so large that the voltage of the cell drops a lot. Almost no voltage is left for the lamp, so it goes out.\n\nBut the current has not stopped. The cell now gives a very large current. The wire and the cell can get very hot. They can burn you or start a fire. Some cells and batteries can even explode.\n\nSome circuits have a fuse. A fuse has a thin wire that melts when the current is too large. This makes a gap, so the current stops.\n\nFollow these rules when you work with cells:\n\nUse only small cells, such as AA cells. Never use a car battery or a phone battery.\n\nFirst, join the wires to the lamp. Connect the cells to the circuit last.\n\nNever let a wire or any other metal thing join the two ends of a cell or a battery directly.\n\nConnect an ammeter only in the loop. Never connect it directly to the two ends of a cell or a battery.\n\nUse a lamp that is made for the total voltage of your cells.\n\nIf a wire or a cell gets hot, let go of it. Do not touch any wire or cell in the circuit again. If there is a switch and you can reach it safely, turn it off. Then, in every case, move away and tell an adult. Do not touch the wire or the cell to check if it is still hot.\n\nNever do experiments with a wall socket or with the wires in a building. Their voltage is much higher than the voltage of a small cell. An electric shock is a current through your body. It can stop your heart and cause deep burns. Wires inside a building can still harm you when the switch is off. The switch makes a gap, but the wire on one side of the gap is still connected to the source. If you touch that wire, a current can go through your body. So never touch a bare wire, or a socket that is broken or has no cover, even when the switch is off."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "A loop has a cell, a lamp and a switch. Kofi moves the switch to the other side of the lamp. The lamp lights again. Then Kofi turns the switch off. What happens to the lamp?",
+      "choices": [
+        "It stays lit, because the current reaches the lamp first.",
+        "It goes out, because the loop now has a gap.",
+        "It becomes dim, because only half of the loop works."
+      ],
+      "answer": 1,
+      "explanation": "When the switch is off, there is a gap in the loop. It does not matter which side of the lamp the gap is on. Without a complete loop, there is no current in any part of it. So the current does not reach the lamp first, and half of a loop cannot light it.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A cell, lamp 1 and lamp 2 are in one loop. The current in the wire between the cell and lamp 1 is 0.4 A. What is the current in the wire between lamp 2 and the cell?",
+      "choices": [
+        "0 A",
+        "0.2 A",
+        "0.4 A"
+      ],
+      "answer": 2,
+      "explanation": "In a single loop, the current is the same everywhere, so it is 0.4 A in every wire. The lamps take energy, but they do not use up charge. If you chose 0 A or 0.2 A, you thought that lamps use up current.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A lamp has been on for many hours. Then its cell stops working. Why did the cell stop working?",
+      "choices": [
+        "The wires have no charge left in them.",
+        "The chemicals cannot supply enough energy.",
+        "The cell has lost all of its stored current."
+      ],
+      "answer": 1,
+      "explanation": "Chemicals in the cell supply energy, and the lamp gives it out as light and heat. After long use, the chemicals cannot supply enough. The wires still have their charge, because a lamp does not use up charge. A cell does not store current, because current is charge that is flowing.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A toy needs 7.5 V. Its cells are 1.5 V each. They are joined in a line, + to −. How many cells does the toy need?",
+      "choices": [
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "The voltages of the cells add up. Five cells give 5 × 1.5 = 7.5, so the toy needs 5 cells. Four cells give only 4 × 1.5 = 6, so the voltage is too low. Six cells give 6 × 1.5 = 9, so the voltage is too high. If you chose 6, you may have subtracted: 7.5 − 1.5 = 6. But the question is how many times 1.5 fits into 7.5.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Mei wants to measure the current through a lamp and the voltage of the same lamp. How should the meters be connected?",
+      "choices": [
+        "Ammeter in the loop, voltmeter across the lamp",
+        "Ammeter across the lamp, voltmeter in the loop",
+        "Both meters in the loop, one on each side of the lamp"
+      ],
+      "answer": 0,
+      "explanation": "The current must go through the ammeter, so the ammeter goes in the loop. Voltage is a difference between two points, so the voltmeter touches both contacts of the lamp. A voltmeter in the loop is a mistake. Its resistance is so high that the lamp would not light. An ammeter across the lamp is also a mistake. The current in the ammeter is then not the current through the lamp.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A lamp in a loop is dim. You replace one long wire in the loop with another wire of the same metal. Which new wire can make the lamp brighter?",
+      "choices": [
+        "A longer wire, as thick as the old one",
+        "A thinner wire, as long as the old one",
+        "A thicker wire, as long as the old one"
+      ],
+      "answer": 2,
+      "explanation": "A thicker wire has less resistance. The cell is the same, so less resistance means more current, and the lamp is brighter. A longer wire or a thinner wire has more resistance. With either of them, the current would be smaller and the lamp would be even dimmer.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A loop has a cell, an ammeter and one lamp. The ammeter shows 0.5 A. Then a second lamp is added to the same loop, in series. What does the ammeter show now?",
+      "choices": [
+        "Less than 0.5 A",
+        "Exactly 0.5 A",
+        "More than 0.5 A"
+      ],
+      "answer": 0,
+      "explanation": "The second lamp adds resistance to the loop. The cell is the same, so more resistance means less current. If you chose exactly 0.5 A, remember that a cell does not always give the same current. The current from the cell would be more than 0.5 A if the second lamp had its own branch, in parallel.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Ten simple lamps are in series with a battery. All ten go out at the same moment. The battery and the wires still work. What is the smallest number of broken lamps that can cause this?",
+      "choices": [
+        "One",
+        "Five",
+        "Ten"
+      ],
+      "answer": 0,
+      "explanation": "In series there is only one path. One broken lamp makes a gap in that path, so the current stops in all ten lamps. The other nine lamps may still be good. If you chose five, you thought that half of the lamps must break. If you chose ten, you thought of each lamp as separate. That is how lamps in parallel behave.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Two lamps are in parallel with one cell. The current is 0.2 A in lamp 1 and 0.3 A in lamp 2. Then lamp 2 breaks. About how much current does the cell give now?",
+      "choices": [
+        "0 A",
+        "0.2 A",
+        "0.5 A"
+      ],
+      "answer": 1,
+      "explanation": "At first the cell gives 0.2 + 0.3 = 0.5 A. When lamp 2 breaks, only its branch has a gap. Lamp 1 still has a complete path, so the cell gives about 0.2 A. If you chose 0.5 A, you thought that a cell always gives the same current. If you chose 0 A, you thought of lamps in series.",
+      "reviewed": false
+    },
+    {
+      "prompt": "An AA cell is in a bag with a long metal key. The key touches both ends of the cell at the same time. What happens?",
+      "choices": [
+        "No current flows, because there is no lamp in the path.",
+        "A small current flows, because the key is a short path.",
+        "A large current flows, because the key has little resistance."
+      ],
+      "answer": 2,
+      "explanation": "The key is metal, so it joins the two ends of the cell. This is a short circuit. There is very little resistance, so the current is large, and the cell can get very hot. A path does not need a lamp. With no lamp in it, there is less resistance, so the current is larger. A short path does not mean a small current. Keep cells away from keys and coins.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "US Department of Energy, DOE Fundamentals Handbook: Electrical Science, volume 1 of 4, PDF pages 33, 34, 38, 112 to 119, 125, 138, 145 and 162 to 165. https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1011-92_VOL1.pdf",
+    "US Department of Energy, DOE Fundamentals Handbook: Electrical Science, volume 2 of 4, PDF pages 52, 58 and 60 to 62. https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1011-92_VOL2.pdf",
+    "US Department of Energy, DOE Fundamentals Handbook: Electrical Science, volume 4 of 4, PDF pages 77, 78, 80 to 82 and 86. https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1011-92_VOL4.pdf",
+    "US Department of Energy, How Do Holiday Lights Work?, sections on parallel and series lights, and on shunts and fuses. https://www.energy.gov/articles/how-do-holiday-lights-work",
+    "From siyavula.com: Siyavula, Natural Sciences Grade 8, chapter 10, Energy transfer in electrical systems, section 10.1. https://www.siyavula.com/read/za/natural-sciences/grade-8/energy-transfer-in-electrical-systems/10-energy-transfer-in-electrical-systems",
+    "From siyavula.com: Siyavula, Natural Sciences Grade 9, chapter 17, Resistance, section 17.1. https://www.siyavula.com/read/za/natural-sciences/grade-9/resistance/17-resistance",
+    "From siyavula.com: Siyavula, Natural Sciences Grade 9, chapter 22, Energy and Change Glossary, entries for voltage and short circuit. https://www.siyavula.com/read/za/natural-sciences/grade-9/energy-and-change-glossary/22-energy-and-change-glossary",
+    "US National Institute of Standards and Technology (NIST), Ampere: Introduction. https://www.nist.gov/si-redefinition/ampere-introduction",
+    "NASA Glenn Research Center, Resistors in Parallel. https://www.grc.nasa.gov/WWW/K-12/airplane/ohmrpar.html",
+    "NASA, Engineering Design Challenge: Moon Munchies, Lesson 3, PDF pages 7 and 10. https://www.nasa.gov/wp-content/uploads/2009/07/326864main_moon_munchies_lesson_3.pdf",
+    "Department for Education, England, Biology, chemistry and physics GCSE subject content, Electricity, PDF page 40. https://assets.publishing.service.gov.uk/media/5cd2b951ed915d50c208b4d5/GCSE_single_science_updated_May_2019.pdf",
+    "Department for Education, England, National curriculum in England: science programmes of study, Year 4 Electricity, Year 6 Electricity and Key stage 3 Current electricity. https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+    "UK Health and Safety Executive, Electrical injuries. https://www.hse.gov.uk/electricity/injuries.htm",
+    "U.S. Environmental Protection Agency, Frequent Questions on Lithium-Ion Batteries, last updated April 14, 2026. https://www.epa.gov/recycle/frequent-questions-lithium-ion-batteries",
+    "U.S. Environmental Protection Agency, Used Lithium-Ion Batteries, last updated March 20, 2026. https://www.epa.gov/recycle/used-lithium-ion-batteries",
+    "The Siyavula pages are under a Creative Commons Attribution License. We used their facts and wrote our own words.",
+    "Contains public sector information licensed under the Open Government Licence v3.0.",
+    "Contains public sector information published by the Health and Safety Executive and licensed under the Open Government Licence.",
+    "Uses information from NASA pages. NASA has not checked this lesson."
+  ]
+}

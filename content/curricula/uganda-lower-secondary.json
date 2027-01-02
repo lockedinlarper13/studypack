@@ -1,0 +1,19 @@
+{
+  "place": "Uganda",
+  "country": "UG",
+  "name": "Lower Secondary Curriculum",
+  "language": "en",
+  "source": "https://ncdc.go.ug/lower-secondary-curriculum-embraced/",
+  "checked": "2026-12-30",
+  "courses": [
+    { "id": "senior-1-biology", "name": "Senior 1 Biology", "packs": ["plant-and-animal-cells"] },
+    { "id": "senior-1-mathematics", "name": "Senior 1 Mathematics", "packs": ["percentages", "simple-equations", "averages-and-charts", "straight-line-graphs"] },
+    { "id": "senior-1-physics", "name": "Senior 1 Physics", "packs": ["forces-and-motion"] },
+    { "id": "senior-2-biology", "name": "Senior 2 Biology", "packs": ["photosynthesis"] },
+    { "id": "senior-2-mathematics", "name": "Senior 2 Mathematics", "packs": ["motion-graphs", "quadratic-equations"] },
+    { "id": "senior-2-physics", "name": "Senior 2 Physics", "packs": ["moon-phases", "energy", "work-and-power"] },
+    { "id": "senior-3-mathematics", "name": "Senior 3 Mathematics", "packs": ["percentages", "ratio", "averages-and-charts", "probability", "straight-line-graphs", "quadratic-equations"] },
+    { "id": "senior-3-physics", "name": "Senior 3 Physics", "packs": ["motion-graphs"] },
+    { "id": "senior-4-physics", "name": "Senior 4 Physics", "packs": ["electric-circuits", "atoms-and-periodic-table"] }
+  ]
+}

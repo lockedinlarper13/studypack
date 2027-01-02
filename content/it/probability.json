@@ -1,0 +1,119 @@
+{
+  "formatVersion": 2,
+  "id": "probability-it",
+  "translationOf": "probability",
+  "title": "Probabilità: quanto è probabile?",
+  "language": "it",
+  "subject": "Matematica",
+  "level": "Dai 14 ai 16 anni",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "La probabilità è un numero da 0 a 1",
+      "body": "La probabilità ti dice quanto è probabile che succeda qualcosa. È un numero da 0 a 1.\n\n0 vuol dire che non può succedere.\n1 vuol dire che succederà di sicuro.\n1/2 vuol dire che «succede» e «non succede» sono ugualmente probabili. Ugualmente probabili vuol dire che tutti e due hanno le stesse possibilità.\n\nPuoi scrivere la stessa probabilità in tre modi. Il simbolo % vuol dire «su 100». Quindi 3/4 = 0,75 = 75%. Una probabilità non è mai maggiore di 1, cioè del 100%. Se il tuo risultato è 1,4, cerca l'errore.\n\nSe non è 0 o 1, una probabilità non ti dice che cosa succederà la prossima volta. Immagina un autobus che arriva in ritardo con probabilità 0,1. Domani probabilmente l'autobus non arriverà in ritardo. Però può succedere."
+    },
+    {
+      "heading": "Se gli esiti sono ugualmente probabili, contali",
+      "body": "Ogni singolo risultato possibile si chiama esito. Un evento è quello di cui vuoi trovare la probabilità. Può comprendere un solo esito o più esiti.\n\nIn una scatola ci sono 10 penne. Le rosse sono 3, le blu sono 5 e le nere sono 2. Prendi una penna senza guardare. Ciascuna delle 10 penne ha la stessa probabilità di essere presa. Quindi ci sono 10 esiti ugualmente probabili. «La penna è blu» è un evento e comprende 5 di questi esiti.\n\nprobabilità = numero degli esiti dell'evento : numero di tutti gli esiti\n\nMolti libri chiamano «casi favorevoli» gli esiti dell'evento e «casi possibili» tutti gli esiti.\n\nLa probabilità di prendere una penna blu è 5/10 = 1/2.\nLa probabilità di prendere una penna rossa è 3/10.\n\nQuesta regola vale solo se tutti gli esiti sono ugualmente probabili.\n\nAdesso trova la probabilità che la penna non sia rossa. La penna è rossa oppure non è rossa, quindi la somma delle due probabilità è 1.\n1 − 3/10 = 7/10\nControlla il risultato contando le penne. Le blu sono 5 e le nere sono 2, quindi le penne non rosse sono 7.\n\nE la probabilità che la penna sia rossa o nera? Una penna non può essere sia rossa sia nera, quindi puoi sommare.\n3/10 + 2/10 = 5/10 = 1/2\nSomma in questo modo solo quando i due eventi non possono succedere insieme.\n\nAttenzione: se gli eventi possibili sono due, non sempre ciascuno ha probabilità 1/2. La penna è nera oppure non è nera. Ma solo 2 penne su 10 sono nere, quindi la probabilità di prendere una penna nera è 2/10."
+    },
+    {
+      "heading": "Con un esperimento puoi stimare una probabilità",
+      "body": "A volte gli esiti non sono ugualmente probabili, oppure non sai se lo sono. Allora non basta contarli. Un seme germoglierà, cioè comincerà a crescere? Devi piantarlo e vedere che cosa succede.\n\nMei pianta 50 semi di fagiolo. Ne germogliano 42. In un esperimento, ogni tentativo si chiama prova. Qui ogni seme è una prova.\n\nfrequenza relativa = numero di volte in cui l'evento è successo : numero delle prove\n42 : 50 = 0,84\n\nStimare vuol dire trovare un numero che dovrebbe essere vicino a quello vero. Mei stima che la probabilità che un seme germogli sia circa 0,84. Se Mei pianta altri 50 di questi semi, il risultato può essere un po' diverso.\n\nDi solito, con un numero più grande di prove la stima è migliore. Pensa a una moneta. Una faccia si chiama testa e l'altra si chiama croce. Se la moneta è equilibrata (non truccata), le due facce sono ugualmente probabili. Qui ogni lancio è una prova. In 10 lanci può uscire testa 7 volte. In 1000 lanci, di solito la frequenza relativa di testa è vicina a 0,5. Ma non aspettarti che esca testa esattamente 500 volte.\n\nI lanci già fatti non cambiano il lancio successivo. Immagina che con questa moneta equilibrata esca croce 3 volte di fila. La probabilità che al lancio successivo esca testa è ancora 1/2. Testa non diventa più probabile."
+    },
+    {
+      "heading": "Con due scelte, elenca tutti gli esiti",
+      "body": "Nia ha due cassetti. In ogni cassetto ci sono un calzino bianco e un calzino nero. Nia prende un calzino da ciascun cassetto, senza guardare.\n\nElenca gli esiti. Scrivi per primo il calzino del cassetto 1.\nbianco, bianco\nbianco, nero\nnero, bianco\nnero, nero\nIn ogni cassetto, i due calzini hanno la stessa probabilità di essere presi. Quindi ci sono 4 esiti, e sono ugualmente probabili.\n\nLa probabilità di prendere due calzini bianchi è 1/4.\nLa probabilità di prendere due calzini neri è 1/4.\nLa probabilità di prendere un calzino bianco e uno nero è 2/4 = 1/2.\n\nMolte persone pensano che ci siano tre eventi ugualmente probabili: due bianchi, due neri, oppure uno bianco e uno nero. Quindi dicono che ciascuno ha probabilità 1/3. Ma «uno bianco e uno nero» può succedere in due modi, quindi è più probabile di ciascuno degli altri due eventi.\n\nPuoi contare gli esiti anche senza fare un elenco. Nel cassetto 1 ci sono 2 scelte possibili. Anche nel cassetto 2 ci sono 2 scelte possibili. In tutto gli esiti sono 2 × 2 = 4. Moltiplica i numeri delle scelte. Non sommarli."
+    },
+    {
+      "heading": "Se due eventi sono indipendenti, moltiplica per trovare la probabilità che succedano tutti e due",
+      "body": "Due eventi sono indipendenti quando uno non cambia la probabilità dell'altro.\n\nIn una stanza ci sono due vecchie lampade, ciascuna con la sua batteria. La probabilità che la lampada rossa funzioni è 9/10. La probabilità che la lampada blu funzioni è 8/10. Una lampada non ha effetto sull'altra, quindi i due eventi sono indipendenti.\n\nQual è la probabilità che funzionino tutte e due? Immagina 100 stanze come questa. La lampada rossa funziona in circa 90 stanze. In circa 8/10 di queste 90 stanze funziona anche la lampada blu. Sono circa 72 stanze.\n9/10 × 8/10 = 72/100 = 0,72\n\nQuindi, se gli eventi sono indipendenti, moltiplica per trovare la probabilità che succedano tutti e due. Qui il risultato è minore di 9/10 e minore di 8/10. È logico, perché devono funzionare due lampade, non una sola.\n\nSe sommi, ottieni 9/10 + 8/10 = 17/10. È maggiore di 1, quindi non può essere una probabilità.\n\nQual è la probabilità che almeno una lampada non funzioni? «Almeno una» vuol dire una sola oppure tutte e due. Questo evento comprende tutto, tranne «funzionano tutte e due».\n1 − 0,72 = 0,28"
+    },
+    {
+      "heading": "Se tieni il primo oggetto che prendi, la seconda estrazione cambia",
+      "body": "In un sacchetto ci sono 5 bottoni. I verdi sono 3 e i gialli sono 2. Prendi due bottoni, uno dopo l'altro, senza guardare. Ogni volta che prendi un bottone, fai un'estrazione. Qual è la probabilità che siano tutti e due verdi?\n\nSituazione A: rimetti il primo bottone nel sacchetto prima di prendere il secondo.\nAlla seconda estrazione il sacchetto è uguale a prima. Quindi le due estrazioni sono indipendenti.\n3/5 × 3/5 = 9/25 = 0,36\n\nSituazione B: tieni il primo bottone, cioè non lo rimetti nel sacchetto.\nImmagina che il primo bottone sia verde. Adesso restano solo 4 bottoni, e 2 di questi sono verdi. Quindi la seconda probabilità è 2/4. Puoi moltiplicare anche qui, perché 2/4 tiene già conto di quello che è cambiato nel sacchetto.\n3/5 × 2/4 = 6/20 = 0,3\n\nNella situazione B le estrazioni non sono indipendenti. La prima estrazione cambia quello che c'è nel sacchetto. Possono cambiare tutti e due i numeri della frazione, cioè i bottoni verdi e il totale.\n\nQuindi, prima della seconda estrazione, fatti sempre questa domanda: che cosa c'è adesso nel sacchetto?"
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "La probabilità che un treno arrivi in ritardo è 0,2. Quale frase è vera?",
+      "choices": ["Il treno arriverà in ritardo esattamente in 2 dei prossimi 10 giorni", "Domani probabilmente il treno arriverà in ritardo, perché 0,2 è più di 0", "Domani probabilmente il treno non arriverà in ritardo"],
+      "answer": 2,
+      "explanation": "0,2 è minore di 1/2, quindi è più probabile che il treno non arrivi in ritardo. Può succedere, perché 0,2 è più di 0. Ma «può succedere» non vuol dire «probabilmente succederà». In 10 giorni puoi vedere 2 treni in ritardo, oppure 0, oppure 4. Una probabilità non garantisce un numero esatto.",
+      "reviewed": false
+    },
+    {
+      "prompt": "In una scatola ci sono 3 bottoni verdi, 7 bianchi e 2 neri. Prendi un bottone senza guardare. Qual è la probabilità che sia verde?",
+      "choices": ["1/4", "1/3", "3/7"],
+      "answer": 0,
+      "explanation": "Ci sono 3 + 7 + 2 = 12 bottoni, e 3 sono verdi. La probabilità è 3/12 = 1/4. Il risultato 1/3 è sbagliato. Lo ottieni se dividi per gli altri 9 bottoni, oppure se consideri i tre colori ugualmente probabili. Con 3/7 confronti i bottoni verdi solo con quelli bianchi. Dividi per il numero di tutti gli esiti, che qui è 12.",
+      "reviewed": false
+    },
+    {
+      "prompt": "In una scatola ci sono delle lampadine. Una è rotta e le altre 9 funzionano. Ivan ne prende una senza guardare e dice: «O è rotta o funziona, quindi la probabilità che sia rotta è 1/2». Qual è la risposta migliore da dare a Ivan?",
+      "choices": ["Ivan ha ragione, perché gli eventi possibili sono due", "Ivan sbaglia. È 1/10, perché 1 lampadina su 10 è rotta", "Ivan sbaglia. È 1/9, perché 9 lampadine funzionano"],
+      "answer": 1,
+      "explanation": "Gli eventi possibili sono due, ma non sono ugualmente probabili. Ciascuna delle 10 lampadine ha la stessa probabilità di essere presa. Solo 1 è rotta, quindi la probabilità è 1/10. Con 1/9 lasci fuori la lampadina rotta quando conti tutte le lampadine.",
+      "reviewed": false
+    },
+    {
+      "prompt": "In un barattolo ogni perlina è rossa, blu o gialla. Prendi una perlina senza guardare. La probabilità che sia rossa è 0,3 e la probabilità che sia blu è 0,45. Qual è la probabilità che sia gialla?",
+      "choices": ["0,75", "0,33", "0,25"],
+      "answer": 2,
+      "explanation": "La perlina è per forza rossa, blu o gialla, quindi la somma delle tre probabilità è 1. Prima calcola 0,3 + 0,45 = 0,75. Poi calcola 1 − 0,75 = 0,25. Il numero 0,75 è la probabilità che la perlina sia rossa o blu. Il numero 0,33 è circa 1/3. Sarebbe giusto se i tre colori fossero ugualmente probabili.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Sara controlla 40 lampade prodotte da una fabbrica, e 34 funzionano. Poi Sara controlla un'altra lampada della stessa fabbrica. Qual è la stima migliore della probabilità che questa lampada funzioni?",
+      "choices": ["0,5", "0,85", "0,34"],
+      "answer": 1,
+      "explanation": "Usa la frequenza relativa, cioè 34 : 40 = 0,85. Una lampada funziona oppure non funziona, ma questo non vuol dire che la probabilità sia 0,5 in tutti e due i casi. Con 0,34 leggi «34 su 40» come se fosse «34 su 100».",
+      "reviewed": false
+    },
+    {
+      "prompt": "Con una moneta equilibrata esce testa 5 volte di fila. Che cosa è vero per il prossimo lancio?",
+      "choices": ["Testa e croce sono ugualmente probabili, come prima", "Croce è più probabile, perché non esce da 5 lanci", "Testa è più probabile, perché è uscita 5 volte"],
+      "answer": 0,
+      "explanation": "I lanci già fatti non cambiano il lancio successivo. La probabilità che esca testa è ancora 1/2. Croce non diventa più probabile per compensare le teste già uscite. Anche con una moneta equilibrata può uscire testa cinque volte di fila.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Tomas lancia una moneta equilibrata 10 volte. Amina lancia una moneta equilibrata 1000 volte. Chi otterrà probabilmente una frequenza relativa di testa più vicina a 0,5?",
+      "choices": ["Tomas, perché meno lanci danno meno sorprese", "Amina, perché di solito più prove danno una stima migliore", "Nessuno dei due, perché il numero di lanci non fa differenza"],
+      "answer": 1,
+      "explanation": "Per tutti e due, a ogni lancio la probabilità che esca testa è 1/2. Ma la frequenza relativa indica che cosa è successo davvero. In 10 lanci, non è una sorpresa se esce testa 7 volte, e allora la frequenza relativa è 0,7. In 1000 lanci, sarebbe molto strano se uscisse testa 700 volte. Probabilmente il risultato di Amina sarà più vicino a 0,5, ma non è sicuro.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Ci sono 2 borse: una rossa e una verde. Ci sono anche 3 penne: una blu, una nera e una viola. Kim prende una borsa e poi prende una penna. Tutte e due le volte, le scelte possibili sono ugualmente probabili. Qual è la probabilità che Kim prenda la borsa rossa e la penna blu?",
+      "choices": ["1/6", "1/5", "5/6"],
+      "answer": 0,
+      "explanation": "Ci sono 2 × 3 = 6 esiti ugualmente probabili. Solo uno è «borsa rossa e penna blu». Se sommi 2 e 3, arrivi a 1/5. Se sommi 1/2 e 1/3, arrivi a 5/6. Ma devono succedere tutte e due le cose, e la scelta della borsa non cambia le probabilità delle penne. Quindi moltiplica le due probabilità, e ottieni 1/2 × 1/3 = 1/6.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una scuola ha due vecchie radio. La prima funziona con probabilità 0,9 e la seconda con probabilità 0,7. I due eventi sono indipendenti. Qual è la probabilità che funzionino tutte e due?",
+      "choices": ["1,6", "0,8", "0,63"],
+      "answer": 2,
+      "explanation": "I due eventi sono indipendenti, cioè uno non cambia la probabilità dell'altro. Devono succedere tutti e due, quindi moltiplica le due probabilità. Ottieni 0,9 × 0,7 = 0,63. Il numero 1,6 viene da un'addizione, ma nessuna probabilità è maggiore di 1. Il numero 0,8 è la media dei due numeri. Ma devono funzionare tutte e due le radio, quindi il risultato deve essere minore di 0,7.",
+      "reviewed": false
+    },
+    {
+      "prompt": "In una scatola ci sono 8 matite. Di queste, 5 sono appuntite e 3 no. Prendi una matita senza guardare. È appuntita e la tieni, cioè non la rimetti nella scatola. Poi prendi un'altra matita senza guardare. Qual è la probabilità che la seconda matita sia appuntita?",
+      "choices": ["5/8", "4/7", "4/8"],
+      "answer": 1,
+      "explanation": "Hai tenuto una matita appuntita, quindi restano 7 matite e 4 di queste sono appuntite. La probabilità è 4/7. Il risultato 5/8 sarebbe giusto solo se avessi rimesso la prima matita nella scatola. Con 4/8 cambi il numero delle matite appuntite, ma dimentichi che adesso il totale è 7.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "From siyavula.com: Everything Maths Grade 10 Mathematics, chapter 14, Probability, sections 14.1 Theoretical probability, 14.2 Relative frequency, 14.6 Mutually exclusive events and 14.7 Complementary events. https://www.siyavula.com/downloads/books/maths/Gr10_Mathematics_Learner_Eng_CC-BY.epub (CC BY 4.0)",
+    "From siyavula.com: Everything Maths Grade 11 Mathematics, chapter 10, Probability, sections 10.1 Revision, 10.2 Dependent and independent events and 10.4 Tree diagrams. https://www.siyavula.com/downloads/books/maths/Gr11_Mathematics_Learner_Eng_CC-BY.epub (CC BY 4.0)",
+    "Illustrative Mathematics, Grade 7, Unit 8, Lesson 4, Estimating Probabilities Through Repeated Experiments. https://im.kendallhunt.com/MS/teachers/2/8/4/index.html (CC BY 4.0)",
+    "Illustrative Mathematics, Grade 7, Unit 8, Lesson 8, Keeping Track of All Possible Outcomes. https://im.kendallhunt.com/MS/teachers/2/8/8/index.html (CC BY 4.0)",
+    "NCETM, Mastery Professional Development, 5.3 Probability, Guidance document, Key Stage 3. https://www.ncetm.org.uk/media/epqebqkk/ncetm_ks3_cc_5_3.pdf (Open Government Licence)",
+    "NCETM, Mastery Professional Development, 10.3 Probability, Guidance document, Key Stage 4. https://www.ncetm.org.uk/media/scbayl1w/ncetm_ks4_cc_10_3.pdf (Open Government Licence)",
+    "The Everything Maths books are by Siyavula Education and are free to download at www.siyavula.com. They are under a Creative Commons Attribution License. We used their facts and wrote our own words.",
+    "The Illustrative Mathematics pages are under a Creative Commons Attribution License. We used their facts and wrote our own words.",
+    "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+}

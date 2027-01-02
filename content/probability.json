@@ -1,0 +1,158 @@
+{
+  "formatVersion": 2,
+  "id": "probability",
+  "title": "Probability: how likely is it?",
+  "language": "en",
+  "subject": "Maths",
+  "level": "Ages 14 to 16",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "Probability is a number from 0 to 1",
+      "body": "Probability tells you how likely something is. It is a number from 0 to 1.\n\n0 means that it cannot happen.\n1 means that it is certain to happen.\n1/2 means that \"it happens\" and \"it does not happen\" are equally likely. Equally likely means that both have the same chance.\n\nYou can write the same probability in three ways. % means \"out of 100\". So 3/4, 0.75 and 75% are all equal. A probability is never more than 1, which is 100%. If your answer is 1.4, look for a mistake.\n\nUnless it is 0 or 1, a probability does not tell you what will happen next. Suppose the probability that a bus is late is 0.1. The bus will probably not be late tomorrow. But it can be late."
+    },
+    {
+      "heading": "When outcomes are equally likely, count them",
+      "body": "Each single result is called an outcome. An event is what you want to know about. It can be one outcome, or more than one.\n\nA box has 10 pens. 3 are red, 5 are blue and 2 are black. You take one pen without looking. Each of the 10 pens has the same chance, so there are 10 equally likely outcomes. \"The pen is blue\" is an event, and 5 of the outcomes are in it.\n\nprobability = outcomes in the event ÷ all the outcomes\n\nProbability of a blue pen: 5/10 = 1/2.\nProbability of a red pen: 3/10.\n\nThis rule works only when every outcome is equally likely.\n\nNow find the probability that the pen is not red. It must be red or not red, so the two probabilities add up to 1.\n1 − 3/10 = 7/10.\nCheck: 5 blue and 2 black make 7 pens.\n\nWhat about red or black? One pen cannot be both, so you can add.\n3/10 + 2/10 = 5/10 = 1/2.\nAdd like this only when the two events cannot both happen.\n\nBe careful: two possible events do not always have a probability of 1/2 each. The pen is black, or it is not black. But only 2 of the 10 pens are black, so the probability of black is 2/10."
+    },
+    {
+      "heading": "An experiment can estimate a probability",
+      "body": "Sometimes the outcomes are not equally likely, or you do not know. Then you cannot just count them. Will a seed grow? You must try it and see.\n\nMei plants 50 bean seeds. 42 of them grow. Each time you try something is called a trial. Here, each seed is one trial.\n\nrelative frequency = times it happened ÷ number of trials\n42 ÷ 50 = 0.84\n\nTo estimate means to find a number that should be close to the true one. Mei estimates that the probability is about 0.84. If Mei plants 50 more of these seeds, the result can be a little different.\n\nA larger number of trials usually gives a better estimate. Think of a coin. We call one side heads and the other side tails. If the coin is fair, both sides are equally likely. In 10 throws you may get 7 heads. In 1000 throws, the relative frequency of heads is usually close to 0.5. But do not expect exactly 500 heads.\n\nEarlier throws do not change the next throw. Suppose this fair coin lands on tails 3 times, one after another. The probability of heads on the next throw is still 1/2. Heads does not become more likely."
+    },
+    {
+      "heading": "For two steps, list every outcome",
+      "body": "Nia has two drawers. Each drawer has one white sock and one black sock. Nia takes one sock from each drawer without looking.\n\nList the outcomes. Write the sock from drawer 1 first.\nwhite, white\nwhite, black\nblack, white\nblack, black\nIn each drawer, both socks have the same chance. So there are 4 outcomes, and they are equally likely.\n\nProbability of two white socks: 1/4.\nProbability of two black socks: 1/4.\nProbability of one white and one black: 2/4 = 1/2.\n\nMany people think there are three equally likely events: two white, two black, or one of each. So they say 1/3 for each. But \"one of each\" can happen in two ways, so it is more likely.\n\nYou can also count without a list. There are 2 choices in drawer 1 and 2 choices in drawer 2. 2 × 2 = 4 outcomes. Multiply the numbers of choices. Do not add them."
+    },
+    {
+      "heading": "For independent events, multiply to find \"both\"",
+      "body": "Two events are independent when one does not change the probability of the other.\n\nA room has two old lamps, and each has its own battery. The red lamp works with probability 9/10. The blue lamp works with probability 8/10. One lamp does not affect the other, so they are independent.\n\nWhat is the probability that both work? Imagine 100 rooms like this one. The red lamp works in about 90 of them. The blue lamp works in about 8/10 of those 90 rooms. That is about 72 rooms.\n9/10 × 8/10 = 72/100 = 0.72\n\nSo for independent events, multiply to find the probability that both happen. Here, the answer is smaller than 9/10 and smaller than 8/10. This makes sense, because two lamps must work, not one.\n\nAdding gives 9/10 + 8/10 = 17/10. That is more than 1, so it cannot be a probability.\n\nWhat is the probability that at least one lamp does not work? This is everything except \"both work\".\n1 − 0.72 = 0.28"
+    },
+    {
+      "heading": "If you keep the first thing you take, the second step changes",
+      "body": "A bag has 5 buttons: 3 green and 2 yellow. You take two buttons, one after the other, without looking. What is the probability that both are green?\n\nFirst way: you put the first button back.\nThe bag is the same for the second step. So the two steps are independent.\n3/5 × 3/5 = 9/25 = 0.36\n\nSecond way: you keep the first button.\nSuppose the first button is green. Now only 4 buttons are left, and 2 of them are green. So the second probability is 2/4. You can still multiply, because 2/4 already counts the change in the bag.\n3/5 × 2/4 = 6/20 = 0.3\n\nIn the second way, the steps are not independent. The first step changes the bag. Both numbers in the fraction can change: the green buttons and the total.\n\nSo always ask one question before step two. What is in the bag now?"
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "The probability that a train is late is 0.2. Which sentence is true?",
+      "choices": [
+        "The train will be late on exactly 2 of the next 10 days",
+        "The train will probably be late tomorrow, because 0.2 is more than 0",
+        "The train will probably not be late tomorrow"
+      ],
+      "answer": 2,
+      "explanation": "0.2 is closer to 0 than to 1, so being late is not likely. It can happen, because 0.2 is more than 0. But \"can happen\" is not the same as \"will probably happen\". In 10 days, you may see 2 late trains, or 0, or 4. A probability does not promise an exact number.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A box has 3 green, 7 white and 2 black buttons. You take one without looking. What is the probability that it is green?",
+      "choices": [
+        "1/4",
+        "1/3",
+        "3/7"
+      ],
+      "answer": 0,
+      "explanation": "There are 3 + 7 + 2 = 12 buttons, and 3 are green. 3/12 = 1/4. You get 1/3 if you divide by the 9 other buttons, or if you count three colours as equally likely. 3/7 compares green only with white. Always divide by all the outcomes.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A box has 1 broken light bulb and 9 good ones. Ivan takes one without looking, and says: \"It is broken or good, so the probability of broken is 1/2.\" What is the best reply?",
+      "choices": [
+        "Ivan is right, because there are two possible events",
+        "Ivan is wrong. It is 1/10, because 1 of the 10 bulbs is broken",
+        "Ivan is wrong. It is 1/9, because 9 of the bulbs are good"
+      ],
+      "answer": 1,
+      "explanation": "There are two possible events, but they are not equally likely. The 10 bulbs are equally likely, and only 1 is broken, so the probability is 1/10. For 1/9, you leave out the broken bulb when you count all the bulbs.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Every bead in a jar is red, blue or yellow. You take one without looking. The probability of red is 0.3, and of blue is 0.45. What is the probability of yellow?",
+      "choices": [
+        "0.75",
+        "0.33",
+        "0.25"
+      ],
+      "answer": 2,
+      "explanation": "The bead must be red, blue or yellow, so the three probabilities add up to 1. 0.3 + 0.45 = 0.75, and 1 − 0.75 = 0.25. 0.75 is the probability of red or blue. 0.33 is about 1/3. That would be right if the three colours were equally likely.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Sara tests 40 lamps from a factory, and 34 of them work. Sara tests one more lamp from the same factory. What is the best estimate of the probability that it works?",
+      "choices": [
+        "0.5",
+        "0.85",
+        "0.34"
+      ],
+      "answer": 1,
+      "explanation": "Use the relative frequency: 34 ÷ 40 = 0.85. A lamp works or does not work, but that does not mean 0.5 for each. For 0.34, you read 34 out of 40 as if it were 34 out of 100.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A fair coin lands on heads 5 times, one after another. What is true about the next throw?",
+      "choices": [
+        "Heads and tails are equally likely, as before",
+        "Tails is more likely, because it has not come for 5 throws",
+        "Heads is more likely, because it has come 5 times"
+      ],
+      "answer": 0,
+      "explanation": "Earlier throws do not change the next one. The probability of heads is still 1/2. Tails does not become more likely to make things equal. Five heads, one after another, can happen with a fair coin.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Tomas throws a fair coin 10 times. Amina throws a fair coin 1000 times. Who will probably get a relative frequency of heads closer to 0.5?",
+      "choices": [
+        "Tomas, because fewer throws give fewer surprises",
+        "Amina, because more trials usually give a better estimate",
+        "Neither, because the number of throws makes no difference"
+      ],
+      "answer": 1,
+      "explanation": "For both people, the probability of heads is 1/2 on every throw. But the relative frequency is what really happened. In 10 throws, 7 heads is no surprise, and that is 0.7. In 1000 throws, 700 heads would be very strange. Amina will probably be closer, but this is not certain.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Kim takes one of 2 bags, red or green. Then Kim takes one of 3 pens, blue, black or purple. At each step, every choice is equally likely. What is the probability that Kim takes the red bag and the blue pen?",
+      "choices": [
+        "1/6",
+        "1/5",
+        "5/6"
+      ],
+      "answer": 0,
+      "explanation": "There are 2 × 3 = 6 equally likely outcomes. Only one of them is the red bag with the blue pen. You get 1/5 if you add 2 and 3. You get 5/6 if you add 1/2 and 1/3. But two things must happen, so multiply: 1/2 × 1/3 = 1/6.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A school has two old radios. The first works with probability 0.9, and the second with probability 0.7. They are independent. What is the probability that both work?",
+      "choices": [
+        "1.6",
+        "0.8",
+        "0.63"
+      ],
+      "answer": 2,
+      "explanation": "The radios are independent, so multiply: 0.9 × 0.7 = 0.63. 1.6 comes from adding, and no probability is more than 1. 0.8 is the average of the two numbers. But both radios must work, so the answer must be less than 0.7.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A box has 8 pencils: 5 are sharp and 3 are not. You take one without looking. It is sharp, and you keep it. Then you take another one without looking. What is the probability that the second pencil is sharp?",
+      "choices": [
+        "5/8",
+        "4/7",
+        "4/8"
+      ],
+      "answer": 1,
+      "explanation": "You kept a sharp pencil, so 7 pencils are left and 4 of them are sharp. That gives 4/7. 5/8 would be right only if you put the first pencil back. 4/8 changes the number of sharp pencils but forgets that the total is now 7.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "From siyavula.com: Everything Maths Grade 10 Mathematics, chapter 14, Probability, sections 14.1 Theoretical probability, 14.2 Relative frequency, 14.6 Mutually exclusive events and 14.7 Complementary events. https://www.siyavula.com/downloads/books/maths/Gr10_Mathematics_Learner_Eng_CC-BY.epub (CC BY 4.0)",
+    "From siyavula.com: Everything Maths Grade 11 Mathematics, chapter 10, Probability, sections 10.1 Revision, 10.2 Dependent and independent events and 10.4 Tree diagrams. https://www.siyavula.com/downloads/books/maths/Gr11_Mathematics_Learner_Eng_CC-BY.epub (CC BY 4.0)",
+    "Illustrative Mathematics, Grade 7, Unit 8, Lesson 4, Estimating Probabilities Through Repeated Experiments. https://im.kendallhunt.com/MS/teachers/2/8/4/index.html (CC BY 4.0)",
+    "Illustrative Mathematics, Grade 7, Unit 8, Lesson 8, Keeping Track of All Possible Outcomes. https://im.kendallhunt.com/MS/teachers/2/8/8/index.html (CC BY 4.0)",
+    "NCETM, Mastery Professional Development, 5.3 Probability, Guidance document, Key Stage 3. https://www.ncetm.org.uk/media/epqebqkk/ncetm_ks3_cc_5_3.pdf (Open Government Licence)",
+    "NCETM, Mastery Professional Development, 10.3 Probability, Guidance document, Key Stage 4. https://www.ncetm.org.uk/media/scbayl1w/ncetm_ks4_cc_10_3.pdf (Open Government Licence)",
+    "The Everything Maths books are by Siyavula Education and are free to download at www.siyavula.com. They are under a Creative Commons Attribution License. We used their facts and wrote our own words.",
+    "The Illustrative Mathematics pages are under a Creative Commons Attribution License. We used their facts and wrote our own words.",
+    "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+}

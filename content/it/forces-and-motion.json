@@ -1,0 +1,316 @@
+{
+  "formatVersion": 2,
+  "id": "forces-and-motion-it",
+  "translationOf": "forces-and-motion",
+  "title": "Forze e movimento: la lezione completa",
+  "language": "it",
+  "subject": "Fisica",
+  "level": "Dai 14 ai 16 anni",
+  "edition": 2,
+  "lesson": [
+    {
+      "heading": "Che cos'è una forza",
+      "body": "Una forza è un'azione che spinge o che tira. Può cambiare la velocità di un oggetto, la direzione in cui si muove o la sua forma.\n\nLa forza si misura in newton. Il simbolo è N.\n\nEsempio: Mei schiaccia una palla di argilla morbida. La sua spinta ne cambia la forma. Poi Mei lancia la palla. La sua spinta la fa muovere. Un muro ferma la palla. La spinta del muro ne cambia la velocità."
+    },
+    {
+      "heading": "Forze di contatto",
+      "body": "Alcune forze agiscono solo quando due oggetti si toccano.\n\nForza vincolare: la spinta di una superficie su un oggetto appoggiato sopra. Molti libri la chiamano reazione vincolare o forza normale.\nAttrito: agisce quando due superfici scivolano, o tendono a scivolare, l'una sull'altra.\nTensione: la forza con cui una corda o un filo teso tira un oggetto.\nResistenza dell'aria: l'aria spinge contro gli oggetti che la attraversano.\n\nEsempio: Yusuf tira una scatola sul pavimento con una corda. La tensione della corda tira la scatola in avanti. L'attrito con il pavimento agisce all'indietro. Inoltre il pavimento spinge la scatola verso l'alto. Questa è la forza vincolare."
+    },
+    {
+      "heading": "Forze a distanza",
+      "body": "Alcune forze agiscono anche senza contatto.\n\nLa gravità della Terra attira gli oggetti verso la Terra.\nUna calamita può attirare una graffetta d'acciaio senza toccarla.\nLe cariche elettriche possono respingersi o attrarsi.\n\nEsempio: Diego calcia un pallone in aria. Il piede spinge il pallone solo mentre lo tocca. La gravità attira il pallone verso il basso per tutto il tempo, sia mentre sale sia mentre scende."
+    },
+    {
+      "heading": "Una forza ha intensità, direzione e verso",
+      "body": "Per descrivere una forza, devi dire quanto è grande, lungo quale linea agisce e da che parte è diretta. Queste tre cose si chiamano intensità, direzione e verso. Una forza di 10 N verso sinistra non è uguale a una di 10 N verso destra.\n\nIn un disegno, usa una freccia. La freccia ha la stessa direzione e lo stesso verso della forza. Una freccia più lunga indica una forza più grande.\n\nEsempio: due amici spingono una porta pesante. Ognuno spinge con 60 N. Se spingono tutti e due nello stesso verso, la porta si apre. Se spingono nello stesso punto ma in versi opposti, la porta non si muove."
+    },
+    {
+      "heading": "Massa e peso sono diversi",
+      "body": "La massa è la quantità di materia che c'è in un oggetto. Si misura in kilogrammi (kg). È uguale dappertutto.\n\nIl peso, detto anche forza peso, è l'attrazione della gravità sull'oggetto. È una forza, quindi si misura in newton (N). Cambia da un luogo all'altro.\n\nSulla Terra, la gravità attira ogni kilogrammo con circa 9,8 N.\npeso = massa × 9,8\n\nIn alcune scuole si usa 10 oppure 9,81. Usa il numero che ti dà l'insegnante.\n\nEsempio: una borsa ha una massa di 5 kg.\nSulla Terra: 5 × 9,8 = 49\nIl suo peso è 49 N.\n\nLa gravità della Luna è circa un sesto di quella della Terra.\nSulla Luna il calcolo è 49 : 6, che fa circa 8.\nIl suo peso è circa 8 N. La sua massa è ancora 5 kg."
+    },
+    {
+      "heading": "Che effetto fa un newton",
+      "body": "Tieni sulla mano aperta un oggetto da 100 g. 100 g sono 0,1 kg.\n0,1 × 9,8 = 0,98\nL'oggetto spinge la tua mano verso il basso con circa 1 N.\n\nAdesso pensa a cose più grandi.\n\nUn sacchetto di riso da 1 kg pesa circa 10 N.\nUn bambino con una massa di 30 kg pesa circa 300 N.\nUn'auto piccola con una massa di 1000 kg pesa circa 9800 N.\n\nQuesti numeri ti aiutano a controllare i tuoi risultati. Se trovi che uno zaino scolastico pesa 5000 N, c'è un errore.\n\nEsempio: Nadia calcola il peso di una scatola da 6 kg e ottiene 0,6 N. È meno del peso di un oggetto da 100 g. Nadia ricontrolla, e vede che ha diviso 6 per 9,8. Il calcolo giusto è 6 × 9,8 = 58,8, quindi il peso è 58,8 N."
+    },
+    {
+      "heading": "La forza vincolare",
+      "body": "Un libro su un tavolo non cade. La gravità lo attira verso il basso, e il tavolo lo spinge verso l'alto. La spinta del tavolo è la forza vincolare.\n\nUna superficie orizzontale non è in pendenza. In questa lezione chiamiamo orizzontale anche un pavimento o una strada in piano. Su una superficie orizzontale, spesso la forza vincolare è grande quanto il peso. Questo vale se l'oggetto non si muove verso l'alto o verso il basso e se in verticale non agiscono altre forze.\n\nEsempio: una scatola da 3 kg è appoggiata su un pavimento orizzontale.\n3 × 9,8 = 29,4\nLa gravità la attira verso il basso con 29,4 N. Il pavimento la spinge verso l'alto con 29,4 N.\n\nAdesso metti sopra un'altra scatola da 3 kg. Il pavimento spinge verso l'alto la scatola di sotto con 58,8 N, perché regge tutte e due le scatole."
+    },
+    {
+      "heading": "Che cosa fa l'attrito",
+      "body": "L'attrito agisce lungo una superficie. Si oppone allo scivolamento.\n\nL'attrito massimo dipende da due cose. La prima è il tipo di superfici. La seconda è la forza con cui premono l'una contro l'altra. Spesso le superfici ruvide possono dare più attrito di quelle lisce. Una scatola pesante può avere più attrito con il pavimento rispetto a una scatola leggera.\n\nL'attrito può essere utile. Senza attrito, le scarpe scivolerebbero e i freni non funzionerebbero. Può anche essere un problema. Scalda le parti in movimento e le consuma.\n\nEsempio: strofina velocemente le mani l'una contro l'altra. Si scaldano. È l'effetto dell'attrito. Adesso premile più forte e strofina di nuovo. È più difficile muoverle, perché c'è più attrito."
+    },
+    {
+      "heading": "L'attrito può crescere, fino a un limite",
+      "body": "Se spingi con poca forza una scatola pesante, la scatola non si muove. L'attrito spinge la scatola nel verso opposto, con la stessa intensità della tua spinta. Se spingi più forte, cresce anche l'attrito. Ma l'attrito ha un limite. Se la tua spinta supera il limite, la scatola comincia a muoversi.\n\nEsempio: per una certa scatola, il limite è 80 N.\n\nSpingi con 30 N. L'attrito è 30 N. La scatola resta ferma.\nSpingi con 70 N. L'attrito è 70 N. La scatola resta ferma.\nSpingi con 100 N. È più del limite, quindi la scatola si muove. Mentre scivola, l'attrito è circa 80 N o un po' meno. Non cresce fino a 100 N.\n\nUn errore comune è dire che qui l'attrito è sempre 80 N. Finché la scatola è ferma, l'attrito è grande quanto la tua spinta, non di più."
+    },
+    {
+      "heading": "Come disegnare un diagramma delle forze",
+      "body": "Un diagramma delle forze mostra tutte le forze che agiscono su un solo oggetto.\n\n1. Disegna l'oggetto come un rettangolo o un punto.\n2. Disegna una freccia dritta verso il basso per il peso.\n3. Chiediti quali cose sono a contatto con l'oggetto. Disegna una freccia per ogni forza che viene da quelle cose. Se vicino c'è una calamita o una carica elettrica, disegna anche la sua forza.\n4. Più grande è la forza, più lunga è la freccia.\n5. Scrivi il nome e l'intensità accanto a ogni freccia.\n\nDisegna solo le forze che agiscono sull'oggetto. Non disegnare le forze che l'oggetto esercita su altre cose.\n\nEsempio: una lampada è appesa a un filo e non si muove. Disegna due frecce. Il peso è diretto verso il basso. La tensione del filo è diretta verso l'alto. Le frecce hanno la stessa lunghezza, perché la lampada resta ferma."
+    },
+    {
+      "heading": "Somma le forze che agiscono lungo la stessa linea",
+      "body": "La forza risultante è la forza che, da sola, avrebbe lo stesso effetto di tutte le forze insieme. Alcuni libri la chiamano forza totale.\n\n1. Scegli un verso e somma le forze che hanno quel verso.\n2. Somma le forze che hanno il verso opposto.\n3. Sottrai il totale più piccolo dal totale più grande. La forza risultante ha il verso del totale più grande. Se i due totali sono uguali, la forza risultante è 0 N.\n\nEsempio 1: Lina spinge una scatola verso destra con 50 N. L'attrito la spinge verso sinistra con 20 N.\n50 − 20 = 30\nLa forza risultante è 30 N verso destra.\n\nEsempio 2: Lina e Omar spingono lo stesso carrello verso destra, con 40 N e 35 N. L'attrito lo spinge verso sinistra con 25 N.\n40 + 35 = 75\n75 − 25 = 50\nLa forza risultante è 50 N verso destra."
+    },
+    {
+      "heading": "Considera una direzione alla volta",
+      "body": "Le forze verso l'alto e verso il basso non annullano le forze verso destra e verso sinistra. Quindi fai i calcoli separatamente per ogni direzione.\n\nEsempio: una scatola da 10 kg viene trascinata su un pavimento orizzontale.\n\nIn verticale:\nIl peso è 10 × 9,8 = 98, quindi 98 N verso il basso.\nLa forza vincolare è 98 N verso l'alto.\n98 − 98 = 0\n\nIn orizzontale:\nLa scatola viene tirata con 60 N verso destra.\nL'attrito è 45 N verso sinistra.\n60 − 45 = 15\n\nLa forza risultante è 15 N verso destra. La scatola non si muove né verso l'alto né verso il basso."
+    },
+    {
+      "heading": "Forze equilibrate: la prima legge di Newton",
+      "body": "Se la forza risultante è 0 N, le forze sono equilibrate. In questo caso il movimento non cambia.\n\nUn oggetto fermo resta fermo.\nUn oggetto in movimento continua a muoversi in linea retta, con la stessa velocità.\n\nQuesta è la prima legge di Newton, detta anche primo principio della dinamica.\n\nEsempio 1: una tazza è appoggiata su uno scaffale. Il suo peso e la forza vincolare sono forze equilibrate. La tazza resta ferma.\n\nEsempio 2: un treno viaggia su un binario dritto e orizzontale a una velocità costante di 20 metri al secondo. La velocità, la direzione e il verso del suo movimento non cambiano. Quindi anche le forze sul treno devono essere equilibrate."
+    },
+    {
+      "heading": "Perché le cose in movimento rallentano e si fermano",
+      "body": "Quando smetti di spingere un oggetto in movimento, spesso l'oggetto rallenta e si ferma. Molte persone pensano che la sua forza sia finita. È sbagliato. Un oggetto non ha una forza dentro di sé. Se nessuna forza si oppone al suo movimento, l'oggetto continua a muoversi anche senza una spinta.\n\nLa maggior parte delle cose intorno a noi rallenta perché l'attrito e la resistenza dell'aria si oppongono al movimento.\n\nEsempio 1: una palla rotola sull'erba e si ferma presto. Sul ghiaccio liscio rotola molto più lontano, perché c'è meno attrito.\n\nEsempio 2: Mariam va in bicicletta a velocità costante su una strada dritta e orizzontale. L'attrito e la resistenza dell'aria, insieme, spingono Mariam e la bicicletta all'indietro con 20 N. Quando Mariam pedala, la strada spinge la bicicletta in avanti con 20 N. Le forze sono equilibrate, quindi la velocità resta uguale. Se Mariam smette di pedalare, le forze all'indietro non sono più equilibrate. Mariam rallenta."
+    },
+    {
+      "heading": "Inerzia: perché mettiamo la cintura di sicurezza",
+      "body": "Un oggetto continua a fare quello che sta facendo finché non agisce su di esso una forza risultante diversa da zero. Questo si chiama inerzia.\n\nUn oggetto con più massa ha più inerzia. È più difficile farlo partire, fermarlo o farlo curvare.\n\nEsempio: un'auto si muove a 15 metri al secondo. Anche le persone dentro si muovono a 15 metri al secondo. L'auto urta qualcosa e si ferma. Nessuna forza ha ancora fermato le persone, quindi continuano a muoversi in avanti. La cintura di sicurezza le tira all'indietro e le fa rallentare.\n\nNiente le lancia in avanti. Si stavano già muovendo."
+    },
+    {
+      "heading": "Che cosa vuol dire accelerazione",
+      "body": "L'accelerazione ti dice quanto rapidamente cambia il valore della velocità o la direzione del movimento.\n\nPer un movimento in linea retta:\naccelerazione = variazione di velocità : tempo\n\nLa velocità si misura in metri al secondo (m/s). Il tempo si misura in secondi (s). Quindi l'accelerazione si misura in m/s².\n\nEsempio 1: un autobus parte da fermo, cioè da 0 m/s. Dopo 6 secondi si muove a 12 m/s.\n12 − 0 = 12\n12 : 6 = 2\nLa sua accelerazione è 2 m/s². Ogni secondo la sua velocità aumenta di 2 m/s.\n\nEsempio 2: una bicicletta rallenta da 10 m/s a 0 m/s in 5 secondi.\n10 − 0 = 10\n10 : 5 = 2\nOgni secondo la sua velocità diminuisce di 2 m/s. La sua accelerazione è 2 m/s² ed è diretta all'indietro.\n\nMolti libri scrivono −2 m/s². Qui il verso in avanti è positivo, quindi il segno meno vuol dire «all'indietro»."
+    },
+    {
+      "heading": "Forze non equilibrate: la seconda legge di Newton",
+      "body": "Se la forza risultante non è 0 N, l'oggetto ha un'accelerazione. L'accelerazione ha la stessa direzione e lo stesso verso della forza risultante.\n\nforza risultante = massa × accelerazione\n\nLa forza si misura in N. La massa si misura in kg. L'accelerazione si misura in m/s².\n\nUn modo breve di scriverlo è F = ma. F è la forza risultante, m è la massa, a è l'accelerazione. Questa legge è detta anche secondo principio della dinamica.\n\nEsempio: su una scatola da 10 kg agisce una forza risultante di 30 N verso destra.\naccelerazione = forza risultante : massa\n30 : 10 = 3\nLa scatola ha un'accelerazione di 3 m/s² verso destra.\n\nSe la forza risultante sulla stessa scatola raddoppia, raddoppia anche l'accelerazione.\n60 : 10 = 6\nAdesso l'accelerazione è 6 m/s²."
+    },
+    {
+      "heading": "Anche per curvare serve una forza",
+      "body": "C'è accelerazione anche quando cambia solo la direzione del movimento. Quindi un oggetto che fa una curva ha un'accelerazione, anche se il valore della sua velocità resta uguale. Per curvare ha bisogno di una forza risultante diversa da zero.\n\nEsempio: un'auto fa una curva a destra. Il valore della sua velocità resta uguale. La strada spinge le gomme verso destra. Questa spinta è l'attrito. È l'attrito che fa curvare l'auto.\n\nSe la strada è coperta di ghiaccio, c'è pochissimo attrito. L'auto può scivolare e andare dritta, anche se chi guida gira il volante. È di nuovo la prima legge.\n\nLe persone nell'auto hanno la sensazione che qualcosa le spinga verso sinistra. In realtà niente le spinge da quella parte. Il loro corpo tende a continuare dritto mentre l'auto curva a destra."
+    },
+    {
+      "heading": "Trova la forza, la massa o l'accelerazione",
+      "body": "Se conosci due di questi numeri, puoi trovare il terzo.\n\nPer trovare la forza risultante, moltiplica la massa per l'accelerazione.\nPer trovare l'accelerazione, dividi la forza risultante per la massa.\nPer trovare la massa, dividi la forza risultante per l'accelerazione.\n\nSe la massa è in grammi, prima trasformala in kilogrammi. 500 g sono 0,5 kg.\n\nEsempio 1: quale forza risultante dà a un oggetto da 4 kg un'accelerazione di 2,5 m/s²?\n4 × 2,5 = 10\nLa forza risultante è 10 N.\n\nEsempio 2: una forza risultante di 45 N agisce su un oggetto da 15 kg. Qual è la sua accelerazione?\n45 : 15 = 3\nLa sua accelerazione è 3 m/s².\n\nEsempio 3: una forza risultante di 60 N dà a un oggetto un'accelerazione di 1,5 m/s². Qual è la sua massa?\n60 : 1,5 = 40\nLa sua massa è 40 kg."
+    },
+    {
+      "heading": "Più massa vuol dire meno accelerazione",
+      "body": "La stessa forza risultante dà un'accelerazione più piccola a un oggetto con più massa.\n\nEsempio: la forza risultante su un carrello è 60 N.\n\nIl carrello vuoto ha una massa di 20 kg.\n60 : 20 = 3\nLa sua accelerazione è 3 m/s².\n\nIl carrello pieno ha una massa di 60 kg.\n60 : 60 = 1\nLa sua accelerazione è 1 m/s².\n\nLa massa è 3 volte quella del carrello vuoto, quindi l'accelerazione è un terzo. Per questo un carrello pieno parte lentamente."
+    },
+    {
+      "heading": "Quando c'è attrito, servono due passaggi",
+      "body": "Nella seconda legge di Newton devi usare la forza risultante, non solo la tua spinta.\n\nPassaggio 1: trova la forza risultante.\nPassaggio 2: dividila per la massa.\n\nEsempio: su un pavimento orizzontale, Priya tira in orizzontale una scatola da 20 kg con 90 N. L'attrito è 50 N.\n\nPassaggio 1: il calcolo è 90 − 50 = 40.\nLa forza risultante è 40 N.\n\nPassaggio 2: il calcolo è 40 : 20 = 2.\nL'accelerazione è 2 m/s².\n\nUn errore comune è calcolare 90 : 20 = 4,5. Così si dimentica l'attrito."
+    },
+    {
+      "heading": "Rallentare",
+      "body": "Per far rallentare un oggetto, la forza risultante deve avere verso opposto a quello del movimento.\n\nEsempio: Chen e la sua bicicletta hanno una massa totale di 80 kg. Chen si muove a 8 m/s e frena. La forza risultante è 160 N all'indietro.\n\n160 : 80 = 2\nOgni secondo la sua velocità diminuisce di 2 m/s.\n\n8 : 2 = 4\nChen si ferma dopo 4 secondi.\n\nCon una borsa pesante, la massa totale è 100 kg. La forza risultante è sempre 160 N all'indietro.\n160 : 100 = 1,6\n8 : 1,6 = 5\nAdesso Chen si ferma dopo 5 secondi. Con la stessa velocità iniziale e la stessa forza, un oggetto con più massa impiega più tempo a fermarsi."
+    },
+    {
+      "heading": "Cadere quando non c'è aria",
+      "body": "Se non c'è aria, tutti gli oggetti cadono con la stessa accelerazione. Sulla Terra è circa 9,8 m/s². La massa non conta.\n\nPerché? Un oggetto pesante ha un peso più grande che lo tira verso il basso. Ma ha anche più massa, quindi gli serve una forza più grande per avere la stessa accelerazione. Questi due effetti si compensano, quindi l'accelerazione è la stessa.\n\nEsempio: confronta due pietre. Senza aria, su ogni pietra agisce solo il peso. Quindi il peso è la forza risultante.\n\nPietra da 2 kg: il peso è 2 × 9,8 = 19,6, quindi 19,6 N.\n19,6 : 2 = 9,8\n\nPietra da 10 kg: il peso è 10 × 9,8 = 98, quindi 98 N.\n98 : 10 = 9,8\n\nTutte e due hanno un'accelerazione di 9,8 m/s². Se le lasci cadere insieme dalla stessa altezza, arrivano a terra insieme."
+    },
+    {
+      "heading": "Cadere nell'aria",
+      "body": "La resistenza dell'aria spinge verso l'alto un oggetto che cade. Più l'oggetto va veloce, più la resistenza dell'aria è grande.\n\nAll'inizio la velocità dell'oggetto aumenta. La resistenza dell'aria cresce. Dopo un po' può diventare grande quanto il peso. Allora le forze sono equilibrate, e la velocità resta uguale. Questa velocità costante si chiama velocità limite. In fisica la velocità non è solo un valore: ha anche una direzione e un verso.\n\nEsempio: Ana si lancia da un aereo. La sua massa, con l'attrezzatura, è 80 kg.\n80 × 9,8 = 784\nIl suo peso è 784 N.\n\nQuando la resistenza dell'aria è 300 N:\n784 − 300 = 484\nLa forza risultante è 484 N verso il basso, quindi la velocità di Ana sta ancora aumentando. Ma la sua accelerazione diventa più piccola mentre la resistenza dell'aria cresce.\n\nQuando la resistenza dell'aria è 784 N, la forza risultante è 0 N. Ana cade a velocità costante.\n\nProva tu: lascia cadere un foglio di carta aperto. Poi appallottola lo stesso foglio e lascialo cadere dalla stessa altezza. La palla di carta arriva a terra in meno tempo. Alla stessa velocità, la resistenza dell'aria sulla palla di carta è più piccola di quella sul foglio aperto."
+    },
+    {
+      "heading": "Le forze si presentano a coppie: la terza legge di Newton",
+      "body": "Quando spingi un oggetto, anche l'oggetto spinge te. Le forze si presentano sempre a coppie. Molti libri chiamano le due forze «azione» e «reazione». Insieme sono una coppia di azione e reazione. Questa legge è detta anche terzo principio della dinamica.\n\nLe due forze hanno la stessa intensità.\nHanno la stessa direzione e versi opposti.\nAgiscono su due oggetti diversi.\nAgiscono nello stesso momento.\nSono dello stesso tipo.\n\nPer trovare l'altra forza della coppia, scambia i due oggetti. «La mano spinge il muro» diventa «il muro spinge la mano».\n\nEsempio: Jamal è in piedi sul ghiaccio e spinge un muro con 40 N. Il muro spinge Jamal con 40 N nel verso opposto. La spinta che Jamal riceve lo fa scivolare lontano dal muro."
+    },
+    {
+      "heading": "Come azione e reazione fanno muovere le cose",
+      "body": "Per andare avanti, devi spingere qualcosa all'indietro. Nello stesso momento, quella cosa spinge te in avanti. Le due spinte sono una coppia di azione e reazione.\n\nCamminare: il piede spinge il terreno all'indietro. Il terreno spinge te in avanti. Qui serve l'attrito. Sul ghiaccio, infatti, il piede scivola.\n\nNuotare: le mani spingono l'acqua all'indietro. L'acqua spinge te in avanti.\n\nRazzi: il motore spinge fuori gas caldo, all'indietro. Il gas spinge il razzo in avanti. Funziona anche nello spazio. Un razzo non ha bisogno di spingere contro l'aria.\n\nEsempio: gonfia un palloncino e lascialo andare senza annodarlo. L'aria esce veloce in un verso. Il palloncino vola nel verso opposto."
+    },
+    {
+      "heading": "Perché un urto ha più effetto sull'oggetto più leggero",
+      "body": "In un urto, i due oggetti si spingono a vicenda con forze della stessa intensità. Ma queste forze non hanno lo stesso effetto sui due oggetti. L'oggetto con meno massa ha l'accelerazione più grande.\n\nEsempio: un carrello piccolo da 10 kg e un carrello grande da 50 kg si urtano. Ognuno spinge l'altro con 100 N. Non c'è attrito, quindi questa spinta è la forza risultante su ogni carrello.\n\nPer il carrello piccolo il calcolo è 100 : 10 = 10.\nLa sua accelerazione è 10 m/s².\n\nPer il carrello grande il calcolo è 100 : 50 = 2.\nLa sua accelerazione è 2 m/s².\n\nLe due forze hanno la stessa intensità. Il movimento del carrello piccolo cambia di più, perché questo carrello ha meno massa."
+    },
+    {
+      "heading": "Azione e reazione non sono forze equilibrate",
+      "body": "È facile confondere queste due idee.\n\nLe forze equilibrate agiscono su un solo oggetto. Si annullano, quindi il movimento di quell'oggetto non cambia.\nIn una coppia di azione e reazione, ogni forza agisce su un oggetto diverso. Quindi le due forze non possono annullarsi.\n\nEsempio: un libro è appoggiato su un tavolo.\n\nLa Terra attira il libro verso il basso. Il tavolo spinge il libro verso l'alto. Tutte e due le forze agiscono sul libro, e sono equilibrate. Non sono una coppia di azione e reazione.\n\nLe vere coppie sono queste:\nLa Terra attira il libro verso il basso, e il libro attira la Terra verso l'alto.\nIl tavolo spinge il libro verso l'alto, e il libro spinge il tavolo verso il basso.\n\nFatti una domanda: le due forze agiscono sullo stesso oggetto? Se è così, non sono una coppia di azione e reazione."
+    },
+    {
+      "heading": "Come risolvere un problema sulle forze",
+      "body": "1. Disegna un diagramma delle forze.\n2. Considera una direzione alla volta. In verticale le forze sono spesso equilibrate.\n3. Trova la forza risultante nella direzione del movimento.\n4. Usa la formula: forza risultante = massa × accelerazione.\n5. Scrivi l'unità di misura, la direzione e il verso.\n6. Chiediti se il risultato ha senso.\n\nEsempio: Carlos tira una cassa da 25 kg verso destra con 130 N. L'attrito è 55 N. Il pavimento è orizzontale.\n\nIn verticale: il peso e la forza vincolare sono forze equilibrate.\nIn orizzontale: 130 − 55 = 75\nLa forza risultante è 75 N verso destra.\n\n75 : 25 = 3\nLa cassa ha un'accelerazione di 3 m/s² verso destra.\n\nHa senso? Carlos tira con una forza più grande dell'attrito, quindi sì: la velocità verso destra deve aumentare."
+    },
+    {
+      "heading": "Che cosa ricordare",
+      "body": "Una forza spinge o tira, e si misura in newton.\nLa massa si misura in kg e resta uguale. Il peso si misura in N e dipende dalla gravità.\nLa forza risultante è la forza che, da sola, avrebbe lo stesso effetto di tutte le forze insieme.\n\nPrima legge: se la forza risultante è 0 N, il movimento non cambia.\nSeconda legge: forza risultante = massa × accelerazione.\nTerza legge: le forze si presentano a coppie. Hanno la stessa intensità, la stessa direzione e versi opposti, e agiscono su due oggetti diversi.\n\nEsempio: una bicicletta a velocità costante su una strada dritta è un esempio della prima legge. La stessa bicicletta, quando la sua velocità aumenta, è un esempio della seconda. La gomma spinge la strada all'indietro, e la strada spinge la gomma in avanti: questo è un esempio della terza."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Quale di queste forze può agire senza contatto?",
+      "choices": ["La gravità", "L'attrito", "La tensione di una corda"],
+      "answer": 0,
+      "explanation": "La gravità attira gli oggetti verso la Terra anche quando niente li tocca. Per l'attrito servono due superfici che si toccano. Per la tensione serve una corda attaccata all'oggetto.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Sulla Terra, Rosa ha una massa di 50 kg. Poi va sulla Luna. Che cosa cambia?",
+      "choices": ["Cambia la sua massa", "Cambia il suo peso", "Cambiano sia la massa sia il peso"],
+      "answer": 1,
+      "explanation": "La massa è la quantità di materia che c'è nel suo corpo, quindi resta 50 kg. Il peso è l'attrazione della gravità. La gravità della Luna è più debole, quindi lì il suo peso è più piccolo.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Sulla Terra, la gravità attira ogni kilogrammo con 9,8 N. Qual è il peso di una borsa da 4 kg?",
+      "choices": ["4 N", "13,8 N", "39,2 N"],
+      "answer": 2,
+      "explanation": "Peso = massa × 9,8, quindi 4 × 9,8 = 39,2. Se invece sommi 4 e 9,8, ottieni 13,8.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una scatola con un peso di 30 N è appoggiata su un pavimento orizzontale. Con quanta forza il pavimento la spinge verso l'alto?",
+      "choices": ["30 N", "15 N", "0 N, perché il pavimento non si muove"],
+      "answer": 0,
+      "explanation": "La scatola resta ferma, quindi le forze sulla scatola sono equilibrate. Il pavimento deve spingere verso l'alto con una forza grande quanto il peso. Una superficie può spingere senza muoversi.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una scatola pesante non si muove finché non la spingi con più di 80 N. Tu la spingi con 50 N. Quanto è grande l'attrito sulla scatola?",
+      "choices": ["80 N", "50 N", "0 N"],
+      "answer": 1,
+      "explanation": "La scatola resta ferma, quindi le forze sono equilibrate. L'attrito è grande quanto la tua spinta, cioè 50 N. 80 N è solo il massimo che l'attrito può raggiungere prima che la scatola si muova.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una scatola viene spinta verso destra con 80 N. L'attrito la spinge verso sinistra con 30 N. Qual è la forza risultante?",
+      "choices": ["110 N verso destra", "50 N verso sinistra", "50 N verso destra"],
+      "answer": 2,
+      "explanation": "Le forze hanno versi opposti, quindi sottrai la forza più piccola da quella più grande: 80 − 30 = 50. La forza più grande è diretta verso destra, quindi anche la forza risultante è diretta verso destra.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Due persone spingono un'auto verso destra con 200 N e 250 N. L'attrito la spinge verso sinistra con 150 N. Qual è la forza risultante?",
+      "choices": ["600 N verso destra", "300 N verso destra", "100 N verso destra"],
+      "answer": 1,
+      "explanation": "Somma le forze dirette verso destra: 200 + 250 = 450. Poi sottrai l'attrito: 450 − 150 = 300. La forza risultante è diretta verso destra.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un autobus si muove su una strada dritta. Le forze sull'autobus sono equilibrate. Che cosa succede all'autobus?",
+      "choices": ["Mantiene la stessa velocità", "Rallenta e poi si ferma", "Va sempre più veloce"],
+      "answer": 0,
+      "explanation": "Le forze equilibrate non cambiano il movimento di un oggetto. L'autobus si sta già muovendo, quindi mantiene la stessa velocità in linea retta. Rallenterebbe solo se le forze non fossero equilibrate.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Qualcuno calcia un pallone. Il pallone rotola sull'erba e si ferma. Perché si ferma?",
+      "choices": ["La forza del calcio è finita", "Le cose si fermano se niente le spinge", "Attrito e resistenza dell'aria lo frenano"],
+      "answer": 2,
+      "explanation": "Le cose non hanno bisogno di una forza per continuare a muoversi. Un pallone non ha una forza dentro di sé. Si ferma perché l'attrito e la resistenza dell'aria si oppongono al suo movimento.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un autobus si ferma all'improvviso. Una persona in piedi dentro l'autobus cade in avanti. Perché?",
+      "choices": ["L'autobus spinge la persona in avanti", "Il corpo della persona continua ad avanzare", "Il peso della persona diventa più grande"],
+      "answer": 1,
+      "explanation": "La persona si muoveva alla stessa velocità dell'autobus. L'autobus si ferma, ma il corpo della persona continua a muoversi. Questa è l'inerzia. Niente spinge la persona in avanti.",
+      "reviewed": false
+    },
+    {
+      "prompt": "La velocità di una bicicletta passa da 2 m/s a 10 m/s in 4 secondi. Qual è la sua accelerazione?",
+      "choices": ["2 m/s²", "2,5 m/s²", "3 m/s²"],
+      "answer": 0,
+      "explanation": "Prima trova la variazione di velocità: 10 − 2 = 8. Poi dividi per il tempo e ottieni 8 : 4 = 2. Se dimentichi di sottrarre la velocità iniziale, ottieni 2,5.",
+      "reviewed": false
+    },
+    {
+      "prompt": "La forza risultante su un oggetto da 6 kg è 24 N. Qual è la sua accelerazione?",
+      "choices": ["144 m/s²", "18 m/s²", "4 m/s²"],
+      "answer": 2,
+      "explanation": "Accelerazione = forza risultante : massa, quindi 24 : 6 = 4. Se invece moltiplichi 24 per 6, ottieni 144.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un carrello ha una massa di 5 kg. Quale forza risultante gli dà un'accelerazione di 3 m/s²?",
+      "choices": ["8 N", "15 N", "2 N"],
+      "answer": 1,
+      "explanation": "Forza risultante = massa × accelerazione, quindi 5 × 3 = 15. Se invece sommi 5 e 3, ottieni 8.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una forza risultante di 90 N dà a un oggetto un'accelerazione di 3 m/s². Qual è la sua massa?",
+      "choices": ["270 kg", "87 kg", "30 kg"],
+      "answer": 2,
+      "explanation": "Massa = forza risultante : accelerazione, quindi 90 : 3 = 30. Verifica: 30 × 3 = 90. Se invece moltiplichi 90 per 3, ottieni 270.",
+      "reviewed": false
+    },
+    {
+      "prompt": "La stessa forza risultante agisce su un carrello vuoto e su un carrello pieno. Quale ha l'accelerazione più grande?",
+      "choices": ["Il carrello vuoto", "Il carrello pieno", "È uguale per tutti e due"],
+      "answer": 0,
+      "explanation": "Il carrello vuoto ha meno massa. La stessa forza risultante dà un'accelerazione più grande a un oggetto con meno massa.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Su un pavimento orizzontale, Priya tira in orizzontale una scatola da 20 kg con 100 N. L'attrito è 40 N. Qual è l'accelerazione della scatola?",
+      "choices": ["5 m/s²", "3 m/s²", "7 m/s²"],
+      "answer": 1,
+      "explanation": "Prima trova la forza risultante: 100 − 40 = 60. Poi dividi per la massa e ottieni 60 : 20 = 3. Se dimentichi l'attrito ottieni 5, e se lo sommi ottieni 7.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un'auto si muove in avanti e rallenta. In che verso agisce la forza risultante sull'auto?",
+      "choices": ["In avanti", "Dritto verso il basso", "All'indietro"],
+      "answer": 2,
+      "explanation": "Per far rallentare un oggetto, la forza risultante deve avere verso opposto a quello del movimento. L'auto si muove in avanti, quindi la forza risultante è diretta all'indietro.",
+      "reviewed": false
+    },
+    {
+      "prompt": "In un alto tubo di vetro non c'è aria. Una pietra e una piuma vengono lasciate cadere dentro il tubo nello stesso momento e dalla stessa altezza. Che cosa succede?",
+      "choices": ["Arrivano in fondo insieme", "La pietra arriva per prima", "La piuma arriva per prima"],
+      "answer": 0,
+      "explanation": "Senza aria, tutti gli oggetti cadono con la stessa accelerazione. Nell'aria la piuma è più lenta, perché la resistenza dell'aria ha un effetto molto più grande sulla piuma che sulla pietra.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Ana cade nell'aria a velocità costante. Quanto è grande la resistenza dell'aria su di lei?",
+      "choices": ["Più piccola del suo peso", "Grande quanto il suo peso", "Più grande del suo peso"],
+      "answer": 1,
+      "explanation": "Una velocità costante in linea retta vuol dire che le forze sono equilibrate. Quindi la resistenza dell'aria è grande quanto il suo peso. Se la resistenza dell'aria fosse più piccola del suo peso, la velocità di Ana aumenterebbe.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Spingi un muro con 40 N. Che cosa fa il muro?",
+      "choices": ["Non spinge, perché non può muoversi", "Ti spinge con meno di 40 N", "Ti spinge con 40 N"],
+      "answer": 2,
+      "explanation": "Le forze si presentano a coppie, e le due forze di una coppia hanno la stessa intensità. Il muro ti spinge con 40 N, anche se non si muove.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Cominci a camminare in avanti. Quale forza ti spinge in avanti?",
+      "choices": ["Il terreno spinge il tuo piede in avanti", "Il tuo piede spinge il terreno all'indietro", "Il tuo peso ti tira in avanti"],
+      "answer": 0,
+      "explanation": "Il tuo piede spinge il terreno all'indietro, ma quella forza agisce sul terreno. L'altra forza della coppia è la spinta del terreno sul tuo piede. Quella agisce su di te, quindi ti fa andare avanti.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un razzo è nello spazio, dove non c'è aria. Il suo motore spinge fuori gas caldo. Come fa il razzo ad andare più veloce?",
+      "choices": ["Il gas spinge contro l'aria dietro il razzo", "Il gas spinge il razzo in avanti", "Non può farlo, perché non c'è aria"],
+      "answer": 1,
+      "explanation": "Il motore spinge il gas all'indietro, e il gas spinge il razzo in avanti. È una coppia di azione e reazione. Non serve l'aria.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Jamal spinge un muro, e il muro spinge Jamal. Perché queste due forze non si annullano?",
+      "choices": ["La spinta del muro è più grande", "Agiscono in momenti diversi", "Agiscono su oggetti diversi"],
+      "answer": 2,
+      "explanation": "Le forze possono annullarsi solo se agiscono sullo stesso oggetto. Una di queste agisce sul muro, e l'altra agisce su Jamal. Hanno la stessa intensità e agiscono nello stesso momento.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un libro è appoggiato su un tavolo. Il peso lo tira verso il basso, e il tavolo lo spinge verso l'alto con una forza della stessa intensità. Perché queste due forze non sono una coppia di azione e reazione?",
+      "choices": ["Agiscono tutte e due sul libro", "Il libro non si sta muovendo", "Una delle due non è una vera forza"],
+      "answer": 0,
+      "explanation": "Le due forze di una coppia di azione e reazione agiscono su due oggetti diversi. Il peso e la forza vincolare agiscono tutti e due sul libro. Sono forze equilibrate.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un grande camion urta una piccola auto. Quale dei due riceve la spinta più grande nell'urto?",
+      "choices": ["La piccola auto", "La spinta è uguale", "Il grande camion"],
+      "answer": 1,
+      "explanation": "Il camion spinge l'auto, e l'auto spinge il camion. Le due spinte sono una coppia di azione e reazione, quindi hanno la stessa intensità. Il movimento dell'auto cambia di più, perché l'auto ha meno massa.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "NASA Glenn Research Center, Beginner's Guide to Aeronautics: Newton's Laws of Motion; Weight Equation; Motion of Free Falling Object; Falling Object with Air Resistance. www1.grc.nasa.gov/beginners-guide-to-aeronautics",
+    "Siyavula, Physical Sciences Grade 11, chapter 2, Newton's laws, sections 2.2 to 2.4. siyavula.com",
+    "NASA Science, Moon Facts (the Moon's gravity). science.nasa.gov/moon/facts",
+    "Uses information from NASA pages. NASA has not checked this lesson.",
+    "England, Department for Education, National curriculum: science programmes of study, key stages 3 and 4, physics (used to choose what to teach). gov.uk"
+  ]
+}

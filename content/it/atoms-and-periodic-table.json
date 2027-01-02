@@ -1,0 +1,125 @@
+{
+  "formatVersion": 2,
+  "id": "atoms-and-periodic-table-it",
+  "translationOf": "atoms-and-periodic-table",
+  "title": "Gli atomi e la tavola periodica",
+  "language": "it",
+  "subject": "Chimica",
+  "level": "Dai 14 ai 16 anni",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "Un atomo ha un nucleo piccolissimo, con gli elettroni intorno",
+      "body": "Tutti gli oggetti sono fatti di atomi. Un atomo è decisamente troppo piccolo per essere visto a occhio nudo.\n\nIl centro di un atomo si chiama nucleo. Ha lo stesso nome del nucleo di una cellula, ma è una cosa diversa. Il nucleo di un atomo contiene due tipi di particelle: i protoni e i neutroni. L'atomo di idrogeno più comune è un'eccezione: non ha neutroni. Gli elettroni sono un terzo tipo di particelle. Si trovano intorno al nucleo.\n\nLa carica elettrica è una proprietà che può essere positiva (+) o negativa (−). Quantità uguali di carica + e di carica − si compensano, quindi il totale è 0.\n\nProtone: si trova nel nucleo. La sua carica è +1. La sua massa è circa 1.\nNeutrone: si trova nel nucleo. Non ha carica. La sua massa è circa 1.\nElettrone: si trova intorno al nucleo. La sua carica è −1. La sua massa è quasi 0.\n\nI numeri indicati per le masse servono a confrontarle tra loro. Su questa scala, la massa di un protone è circa 1. Servirebbero più di 1800 elettroni per avere la stessa massa di un solo protone. Quindi quasi tutta la massa di un atomo è nel suo nucleo.\n\nMa il nucleo è molto piccolo. Il diametro dell'atomo intero è da circa 10000 (diecimila) a circa 100000 (centomila) volte quello del nucleo, a seconda dell'atomo. Immagina che il nucleo sia una pallina con un diametro di 1 centimetro. Allora il diametro dell'atomo sarebbe di almeno 100 metri. Anche una cosa piccola può contenere la maggior parte della massa."
+    },
+    {
+      "heading": "Il numero di protoni ti dice qual è l'elemento",
+      "body": "Un elemento è una sostanza i cui atomi hanno tutti lo stesso numero di protoni. L'oro, l'ossigeno e il carbonio sono elementi. Atomi di elementi diversi hanno un numero diverso di protoni.\n\nIl numero atomico è il numero di protoni. Ogni atomo con 13 protoni è un atomo di alluminio. Un atomo con 14 protoni non è alluminio. È silicio.\n\nIl numero di massa è il numero di protoni e neutroni contati insieme. Gli elettroni non vengono contati, perché non sono nel nucleo e la loro massa è piccolissima.\n\nQuindi puoi trovare il numero di neutroni con una sottrazione:\nneutroni = numero di massa − numero atomico\n\nPrendiamo un atomo di alluminio. Il suo numero atomico è 13 e il suo numero di massa è 27.\nProtoni: 13.\nNeutroni: 27 − 13 = 14.\nControlla: 13 + 14 = 27.\n\nIl numero di massa non è il numero di neutroni. Comprende già i protoni, quindi devi sottrarli.\n\nQuanti elettroni ha questo atomo? Nel complesso un atomo non ha carica, quindi la carica dei suoi elettroni deve compensare quella dei suoi protoni. I protoni sono 13, quindi anche gli elettroni sono 13. Insieme, +13 e −13 danno 0."
+    },
+    {
+      "heading": "Gli ioni hanno una carica, gli isotopi hanno un numero diverso di neutroni",
+      "body": "Un atomo può perdere o guadagnare elettroni. In questo caso ha una carica e si chiama ione. Il nucleo non cambia. Quindi l'elemento resta lo stesso.\n\nUn atomo di magnesio ha 12 protoni e 12 elettroni. Gli atomi possono reagire. Questo vuol dire che gli atomi si separano gli uni dagli altri e si uniscono in modi nuovi, e si forma una sostanza nuova. Quando un atomo di magnesio reagisce, può perdere 2 elettroni.\nProtoni: 12, quindi +12.\nElettroni: 10, quindi −10.\nCarica dello ione: +2.\nL'atomo ha perso qualcosa, ma la sua carica è positiva. Il motivo è che gli elettroni sono negativi.\n\nUn atomo di ossigeno ha 8 protoni e 8 elettroni. Può guadagnare 2 elettroni. Così ha +8 e −10, quindi la carica dello ione è −2.\n\nGli isotopi sono un'altra cosa. Sono atomi di uno stesso elemento con un numero diverso di neutroni. Il numero di protoni è lo stesso. Il magnesio presente in natura ha tre isotopi.\nNumero di massa 24, cioè 12 protoni e 12 neutroni.\nNumero di massa 25, cioè 12 protoni e 13 neutroni.\nNumero di massa 26, cioè 12 protoni e 14 neutroni.\nTutti e tre sono magnesio, e reagiscono in modo quasi identico.\n\nNelle tavole periodiche, cioè negli schemi con tutti gli elementi, si legge spesso una massa con una parte decimale, come 24,3 per il magnesio. Il numero 24,3 è una media. In questa media gli isotopi comuni contano più di quelli rari, e la maggior parte degli atomi di magnesio ha numero di massa 24. Nessun atomo ha 24,3 particelle nel suo nucleo. Il numero di massa di un singolo atomo è sempre un numero intero."
+    },
+    {
+      "heading": "Gli elettroni riempiono i gusci, a partire da quello più vicino al nucleo",
+      "body": "Ecco un modello semplice. Gli elettroni si trovano in strati intorno al nucleo. Ogni strato si chiama guscio (o livello). Il primo guscio è il più vicino al nucleo e si riempie per primo.\n\nIl guscio 1 può contenere fino a 2 elettroni.\nIl guscio 2 può contenere fino a 8 elettroni.\nQuando il guscio 3 ha 8 elettroni, i 2 successivi vanno nel guscio 4.\n\nUn atomo di fosforo ha 15 elettroni. Metti 2 elettroni nel guscio 1. Ne restano 13. Metti 8 elettroni nel guscio 2. Ne restano 5, che vanno nel guscio 3. Si scrive 2, 8, 5. Ogni numero corrisponde a un guscio. In sequenze come «2, 8, 5» o «2, 5» le virgole separano i gusci. Non sono virgole decimali.\nControlla: 2 + 8 + 5 = 15.\n\nUn atomo di calcio ha 20 elettroni. Si scrive 2, 8, 8, 2.\n\nGli elettroni dell'ultimo guscio occupato si chiamano elettroni esterni. Il fosforo ha 5 elettroni esterni. Il calcio ne ha 2.\n\nQuesto modello ha dei limiti. La sequenza 2, 8, 8 funziona per i numeri atomici da 1 a 20. Dopo il 20, la sequenza non è più così semplice. Inoltre, un guscio non è un'orbita. I pianeti seguono orbite, cioè percorsi fissi, intorno al Sole. Gli elettroni invece non seguono percorsi fissi intorno al nucleo. Gli scienziati parlano di nube elettronica: è lo spazio intorno al nucleo in cui si possono trovare gli elettroni."
+    },
+    {
+      "heading": "La tavola periodica mette in ordine gli elementi",
+      "body": "La tavola periodica è uno schema di tutti gli elementi. Gli elementi sono in ordine di numero atomico. Parti dall'alto. Vai da sinistra a destra, poi scendi alla riga successiva.\n\nUna riga si chiama periodo (qui la parola non indica un intervallo di tempo). I periodi sono 7. Molte tavole hanno anche due lunghe righe sotto le altre. Il loro posto è dentro la tavola, ma sono scritte sotto per non renderla troppo larga.\nUna colonna, dall'alto verso il basso, si chiama gruppo. I gruppi sono 18. Alcune tavole danno ai gruppi altri numeri.\n\nEcco i primi 20 elementi in ordine.\nPeriodo 1: idrogeno, elio.\nPeriodo 2: litio, berillio, boro, carbonio, azoto, ossigeno, fluoro, neon.\nPeriodo 3: sodio, magnesio, alluminio, silicio, fosforo, zolfo, cloro, argon.\nIl periodo 4 comincia con il potassio e il calcio.\n\nI gusci ti aiutano a trovare un elemento nella tavola. Per i numeri atomici da 1 a 20 valgono queste regole.\nIl numero di gusci occupati è il numero del periodo.\nGli elementi dello stesso gruppo hanno lo stesso numero di elettroni esterni. L'elio è un'eccezione. Ha 2 elettroni esterni, ma è nel gruppo 18, dove gli altri elementi ne hanno 8.\n\nPer l'azoto si scrive 2, 5. I gusci occupati sono due, quindi l'azoto è nel periodo 2.\nPer il fosforo si scrive 2, 8, 5. I gusci occupati sono tre, quindi il fosforo è nel periodo 3.\nTutti e due hanno 5 elettroni esterni, quindi sono nello stesso gruppo. Il fosforo è subito sotto l'azoto.\n\nI metalli occupano la maggior parte della tavola. La maggior parte dei non metalli è in alto a destra. Tra gli uni e gli altri ci sono alcuni elementi in parte simili ai metalli e in parte simili ai non metalli. L'idrogeno è un caso particolare. Di solito è a sinistra, nel gruppo 1, ma è un non metallo."
+    },
+    {
+      "heading": "Gli elementi di uno stesso gruppo spesso reagiscono in modo simile",
+      "body": "Quando gli atomi reagiscono, sono soprattutto gli elettroni esterni a spostarsi o a essere condivisi. Quindi gli elementi con lo stesso numero di elettroni esterni spesso reagiscono in modo simile. Questo si vede meglio ai lati della tavola, a sinistra e a destra. Al centro ci sono più eccezioni.\n\nGuarda tre metalli del gruppo 1.\nLitio: 2, 1.\nSodio: 2, 8, 1.\nPotassio: 2, 8, 8, 1.\nCiascuno ha 1 elettrone esterno. Tutti e tre reagiscono con l'acqua e formano gli stessi tipi di sostanze nuove. Ma più si scende nel gruppo, più la reazione è violenta. Gli atomi più in basso sono più grandi, e il loro elettrone esterno è più facile da togliere. Queste reazioni possono causare un'esplosione, quindi non provare mai a farle.\n\nAdesso guarda il gruppo 18, quello dei gas nobili.\nElio: 2.\nNeon: 2, 8.\nArgon: 2, 8, 8.\nNell'elio il primo guscio è pieno. Il neon e l'argon hanno 8 elettroni esterni. Queste disposizioni degli elettroni sono molto stabili. Questo vuol dire che per questi atomi non è facile perdere, guadagnare o condividere elettroni. Quindi i gas nobili reagiscono molto poco.\n\nPuoi usare la tavola per fare previsioni. Immagina di sapere come reagisce un elemento di un gruppo. Allora spesso puoi fare una buona ipotesi sull'elemento che si trova sotto. È un'ipotesi, quindi gli scienziati la verificano comunque con gli esperimenti."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Quasi tutta la massa di un atomo è nel suo nucleo. Ravi dice: «Quindi il nucleo deve essere largo quasi quanto l'atomo». Qual è la risposta migliore?",
+      "choices": ["Ravi ha ragione, perché una cosa pesante deve essere grande", "Ravi ha torto, perché una cosa piccola può avere la maggior parte della massa", "Ravi ha torto, perché gli elettroni hanno la maggior parte della massa"],
+      "answer": 1,
+      "explanation": "La massa e le dimensioni sono due cose diverse. I protoni e i neutroni sono molto più pesanti degli elettroni, quindi quasi tutta la massa è nel nucleo. Ma il diametro dell'atomo è da circa 10000 a circa 100000 volte quello del suo nucleo. La maggior parte dell'atomo è lo spazio intorno al nucleo, dove si trovano gli elettroni. La massa degli elettroni è quasi 0.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un atomo di argento ha numero atomico 47 e numero di massa 109. Quanti neutroni ha?",
+      "choices": ["62", "109", "156"],
+      "answer": 0,
+      "explanation": "Nel numero di massa sono contati insieme i protoni e i neutroni. Sottrai i 47 protoni: 109 − 47 = 62. Il numero di massa, 109, non indica soltanto i neutroni. Il numero 156 si ottiene sommando 109 e 47, ma così i protoni vengono contati due volte.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un atomo ha 7 protoni, 8 neutroni e 7 elettroni. Il numero atomico dell'azoto è 7, quello dell'ossigeno è 8 e quello del fosforo è 15. Di quale elemento si tratta?",
+      "choices": ["Ossigeno", "Fosforo", "Azoto"],
+      "answer": 2,
+      "explanation": "Solo il numero di protoni ti dice qual è l'elemento. I protoni sono 7, quindi è azoto. I neutroni sono 8, ma questo non vuol dire che sia ossigeno. Il numero 15 è il numero di massa, cioè 7 + 8. Non è il numero atomico, quindi questo atomo non è fosforo.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un atomo o uno ione ha 16 protoni, 16 neutroni e 18 elettroni. Qual è la sua carica?",
+      "choices": ["+2", "0", "−2"],
+      "answer": 2,
+      "explanation": "I protoni danno +16 e gli elettroni danno −18. In totale la carica è −2. Se ci sono più elettroni che protoni, la carica è negativa, perché gli elettroni sono negativi. I neutroni non hanno carica. Quindi avere tanti neutroni quanti protoni non rende la carica uguale a 0.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un atomo di calcio ha 20 protoni, 20 neutroni e 20 elettroni. Quale di questi è un altro isotopo del calcio?",
+      "choices": ["20 protoni, 24 neutroni, 20 elettroni", "20 protoni, 20 neutroni, 18 elettroni", "19 protoni, 20 neutroni, 19 elettroni"],
+      "answer": 0,
+      "explanation": "Gli isotopi hanno lo stesso numero di protoni e un numero diverso di neutroni. Se gli elettroni sono 18, l'atomo ha perso 2 elettroni. È uno ione con lo stesso numero di neutroni, non un altro isotopo. Se i protoni sono 19, è un elemento diverso.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un atomo ha 14 elettroni. Come sono disposti nei suoi gusci?",
+      "choices": ["8, 6", "2, 8, 4", "2, 12"],
+      "answer": 1,
+      "explanation": "Il guscio 1 può contenere solo 2 elettroni, quindi ne restano 12. Il guscio 2 può contenerne solo 8, quindi ne restano 4 per il guscio 3. Controlla: 2 + 8 + 4 = 14. La risposta «8, 6» mette troppi elettroni nel guscio 1. La risposta «2, 12» mette troppi elettroni nel guscio 2.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Gli elettroni di un atomo sono disposti così: 2, 6. Quale altro atomo è nello stesso gruppo?",
+      "choices": ["Un atomo con disposizione 2, 7", "Un atomo con disposizione 2, 8", "Un atomo con disposizione 2, 8, 6"],
+      "answer": 2,
+      "explanation": "Gli atomi dello stesso gruppo hanno di solito lo stesso numero di elettroni esterni. Qui gli elettroni esterni sono 6, quindi la risposta giusta è 2, 8, 6. L'atomo con disposizione 2, 7 ha lo stesso numero di gusci occupati, quindi è nello stesso periodo. L'atomo con disposizione 2, 8 ha 8 elettroni esterni. Se sommi 2 e 6 ottieni 8, ma questo non ti dice qual è il gruppo.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Il rubidio è subito sotto il potassio nel gruppo 1. Che cosa ti aspetti quando il rubidio tocca l'acqua?",
+      "choices": ["Una reazione più violenta di quella del potassio", "Una reazione meno violenta di quella del potassio", "Nessuna reazione, perché i suoi atomi sono troppo grandi"],
+      "answer": 0,
+      "explanation": "Nel gruppo 1, più si scende, più la reazione con l'acqua è violenta. Anche il rubidio ha 1 elettrone esterno, quindi reagisce in modo simile. I suoi atomi sono più grandi, e questo rende l'elettrone esterno più facile da togliere, non più difficile. Quindi la reazione dovrebbe essere più violenta. Può causare un'esplosione, quindi non provare mai a farla.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una tavola periodica stampata riporta 63,5 per il rame. Che cosa ti dice questo numero?",
+      "choices": ["Ogni atomo di rame ha 63,5 particelle nel nucleo", "È la massa media degli atomi di rame", "Un atomo di rame ha 63,5 protoni nel nucleo"],
+      "answer": 1,
+      "explanation": "Il rame ha isotopi con numeri di massa diversi. La tavola riporta una media, e in questa media gli isotopi comuni contano di più. Una media può avere una parte decimale. Invece non si può avere mezzo protone o mezzo neutrone. Quindi il numero di massa di un singolo atomo è sempre un numero intero.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Nella tavola periodica si legge una massa di 58,9 per il cobalto e di 58,7 per il nichel. Ma il cobalto viene prima del nichel. Perché?",
+      "choices": ["La tavola è in ordine di massa, e qui c'è un errore", "La tavola è in ordine di numero di protoni, e il cobalto ne ha meno", "La tavola è in ordine di numero di neutroni, e il cobalto ne ha meno"],
+      "answer": 1,
+      "explanation": "La tavola è in ordine di numero atomico, che è il numero di protoni. Il cobalto ha 27 protoni e il nichel ne ha 28, quindi il cobalto viene prima. Di solito anche la massa aumenta lungo la tavola, ma non sempre. L'ordine non dipende né dai neutroni né dalla massa.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "From siyavula.com: Physical Sciences Grade 10, section 4.4, Structure of the atom. https://www.siyavula.com/read/za/physical-sciences/grade-10/the-atom/04-the-atom-04 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 4.5, Isotopes. https://www.siyavula.com/read/za/physical-sciences/grade-10/the-atom/04-the-atom-05 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 4.6, Electronic configuration. https://www.siyavula.com/read/za/physical-sciences/grade-10/the-atom/04-the-atom-06 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 5.1, The arrangement of the elements. https://www.siyavula.com/read/za/physical-sciences/grade-10/the-periodic-table/05-the-periodic-table-01 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 5.2, Chemical properties of the groups. https://www.siyavula.com/read/za/physical-sciences/grade-10/the-periodic-table/05-the-periodic-table-02 (CC BY 3.0)",
+    "From siyavula.com: Natural Sciences Grade 8, chapter 5, Atoms. https://www.siyavula.com/read/za/natural-sciences/grade-8/atoms/05-atoms (CC BY 3.0)",
+    "From siyavula.com: Natural Sciences Grade 9, chapter 7, Compounds, parts on the Periodic Table and the alkali metals. https://www.siyavula.com/read/za/natural-sciences/grade-9/compounds/07-compounds (CC BY 3.0)",
+    "From siyavula.com: Natural Sciences Grade 9, section 17.1, What is resistance?, part on electric charge. https://www.siyavula.com/read/za/natural-sciences/grade-9/resistance/17-resistance (CC BY 3.0)",
+    "U.S. Department of Energy, Fundamentals Handbook: Chemistry, volume 1, DOE-HDBK-1015/1-93, PDF pages 25, 36, 38 to 40, 42 and 43. https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1015-93_VOL1.pdf",
+    "U.S. Department of Energy, Fundamentals Handbook: Nuclear Physics and Reactor Theory, volume 1, DOE-HDBK-1019/1-93, PDF pages 28, 30 and 31. https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1019-93_VOL1.pdf",
+    "U.S. Department of Energy, DOE Explains...Nuclei. https://www.energy.gov/science/doe-explainsnuclei",
+    "National Institute of Standards and Technology (NIST), Atomic Weights and Isotopic Compositions for All Elements. https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ele=&ascii=html&isotype=some",
+    "National Institute of Standards and Technology (NIST), Atomic Spectra Database, Ground States and Ionization Energies, hydrogen to scandium. https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Sc+I&submit=Retrieve+Data&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&seq_out=on&shells_out=on&level_out=on&ion_conf_out=on&e_out=0&unc_out=on&biblio=on",
+    "National Institute of Standards and Technology (NIST), Proton-electron mass ratio, 2022 CODATA value. https://physics.nist.gov/cgi-bin/cuu/Value?mpsme",
+    "The Siyavula pages are under a Creative Commons Attribution License. We used their facts and wrote our own words."
+  ]
+}

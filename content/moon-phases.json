@@ -1,0 +1,100 @@
+{
+  "formatVersion": 2,
+  "id": "moon-phases",
+  "title": "Why the Moon seems to change shape",
+  "language": "en",
+  "subject": "Space science",
+  "level": "Ages 10 and up",
+  "edition": 2,
+  "lesson": [
+    {
+      "heading": "The Moon does not make light",
+      "body": "The Moon looks bright, but it does not make its own light. Light from the Sun hits the Moon and bounces off. Some of that light reaches your eyes.\n\nExample: Shine a torch at a ball in a dark room. You can see the ball, because light bounces off it. Turn the torch off and the ball goes dark. The ball is like the Moon, and the torch is like the Sun."
+    },
+    {
+      "heading": "We see different amounts of the lit half",
+      "body": "The Sun lights up one half of the Moon. The other half is dark.\n\nThe Moon travels around Earth. As it moves, we see more or less of the lit half. So the Moon seems to change shape. These shapes are called phases.\n\nThe Moon itself does not change shape.\n\nExample: Stand in a dark room. Put one lamp about as high as your head, a few steps away. Face the lamp. Hold a ball out in front of you, a little higher than your head. You see its dark side. Now turn around slowly, and keep the ball in front of you. You see more and more of the lit side, until your back is to the lamp."
+    },
+    {
+      "heading": "The phases in order",
+      "body": "Waxing means we see more of the lit half each night. Waning means we see less.\nA crescent is a thin, curved shape. Gibbous means more than half of the circle, but not all of it.\n\n1. New moon: the lit half faces away from us, so we cannot see it.\n2. Waxing crescent\n3. First quarter: a quarter of the cycle is over. The Moon looks like half a circle.\n4. Waxing gibbous\n5. Full moon: we see the whole lit half.\n6. Waning gibbous\n7. Last quarter: it looks like half a circle again.\n8. Waning crescent\n\nThen it starts again. One full cycle takes about 29 and a half days.\n\nExample: There is a full moon tonight. The next full moon will be in 29 or 30 days."
+    },
+    {
+      "heading": "Earth's shadow does not make the phases",
+      "body": "Many people think the dark part of the Moon is Earth's shadow. It is not. The dark part is in the half that the Sun is not shining on. It is night there.\n\nSometimes Earth's shadow does fall on the Moon. This is called a lunar eclipse. It can only happen at a full moon, and it lasts for a few hours. The phases are different. One full cycle takes about a month.\n\nExample: Sina sees a thin crescent. The rest of the side facing her is dark, because it is night there."
+    },
+    {
+      "heading": "It looks different from other places",
+      "body": "Everyone on Earth sees the same phase at the same time of the month. But they do not all see it from the same angle.\n\nThe equator is a line around the middle of Earth. Seen from far south of the equator, the Moon looks turned compared with the view from far north. When the Moon is at its highest, it looks upside down. At other times it is turned less.\n\nExample: The Moon is a waning crescent. Ingrid is in Norway, north of the equator. She sees the bright curve on the left. Thabo is in South Africa, south of the equator. He sees the bright curve on the right. In places nearer the equator, the curve can be at another angle.\n\nIt is the same Moon and the same phase."
+    },
+    {
+      "heading": "When to look for the Moon",
+      "body": "The Moon rises and sets at different times in each phase.\n\nFull moon: it rises around sunset and sets around sunrise.\nFirst quarter: it comes up near midday and goes down near midnight.\nLast quarter: it comes up near midnight and goes down near midday.\n\nSo you can often see the Moon in the day.\n\nThese times are only a guide. They change with the time of year and where you live.\n\nExample: Mateo wants to watch a full moon rise. He goes outside at sunset and looks at the side of the sky away from the Sun."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Why does the Moon look bright?",
+      "choices": ["It makes its own light", "Sunlight bounces off it", "It is hot, so it glows"],
+      "answer": 1,
+      "explanation": "The Moon makes no light of its own. We see it because light from the Sun bounces off it and reaches our eyes.",
+      "reviewed": false
+    },
+    {
+      "prompt": "The Moon looks like a thin crescent tonight. How much of the whole Moon is the Sun lighting up?",
+      "choices": ["Half of it", "A thin part of it", "All of it"],
+      "answer": 0,
+      "explanation": "The Sun lights up half of the Moon. When we see a crescent, most of the lit half is facing away from us.",
+      "reviewed": false
+    },
+    {
+      "prompt": "The Moon is a waxing crescent. What will you see over the next few nights?",
+      "choices": ["More of the lit half each night", "Less of the lit half each night", "The same amount each night"],
+      "answer": 0,
+      "explanation": "Waxing means we see more each night, until the full moon. Waning means we see less each night, until the new moon.",
+      "reviewed": false
+    },
+    {
+      "prompt": "The Moon has eight phases. Which one comes straight after the first quarter?",
+      "choices": ["Full moon", "Waxing crescent", "Waxing gibbous"],
+      "answer": 2,
+      "explanation": "After the first quarter we see more than half a circle, but not a full one. That is a waxing gibbous moon. The full moon comes after it.",
+      "reviewed": false
+    },
+    {
+      "prompt": "There is a new moon tonight. About how long is it until the next new moon?",
+      "choices": ["About 7 days", "About 15 days", "About 30 days"],
+      "answer": 2,
+      "explanation": "One full cycle takes about 29 and a half days. After about 15 days you are only halfway, at the full moon.",
+      "reviewed": false
+    },
+    {
+      "prompt": "What causes the phases of the Moon?",
+      "choices": ["Earth's shadow falls on different parts of the Moon", "We see different amounts of the Moon's lit half", "The Sun lights up more of the Moon on some nights"],
+      "answer": 1,
+      "explanation": "The Moon moves around Earth, so we see more or less of its lit half. Earth's shadow only falls on the Moon in a lunar eclipse.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Ingrid in Norway sees a crescent moon with the bright curve on the left. Thabo in South Africa looks at the Moon on the same day. What does he see?",
+      "choices": ["A crescent with the bright curve on the right", "A crescent with the bright curve on the left", "A full moon, because he is in the south"],
+      "answer": 0,
+      "explanation": "Everyone sees the same phase, so Thabo sees a crescent too. He looks from the south, so the crescent looks turned around compared with what Ingrid sees. The bright curve is on the right.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Mateo wants to watch a full moon rise. When should he look?",
+      "choices": ["Around midday", "Around sunset", "Around midnight"],
+      "answer": 1,
+      "explanation": "A full moon is on the opposite side of the sky from the Sun. So it rises around the time that the Sun sets.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "NASA Science, Moon Phases. science.nasa.gov/moon/moon-phases",
+    "NASA Science, Top Moon Questions. science.nasa.gov/moon/top-moon-questions",
+    "NASA Science, Eclipses and the Moon. science.nasa.gov/moon/eclipses",
+    "NASA Space Place, What Are the Moon's Phases? spaceplace.nasa.gov/moon-phases",
+    "Uses information from NASA pages. NASA has not checked this lesson."
+  ]
+}

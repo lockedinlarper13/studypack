@@ -1,0 +1,127 @@
+{
+  "formatVersion": 2,
+  "id": "averages-and-charts-es",
+  "translationOf": "averages-and-charts",
+  "title": "Media, mediana, moda y gráficos",
+  "language": "es",
+  "subject": "Matemáticas",
+  "level": "De 11 a 16 años",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "La media reparte el total en partes iguales",
+      "body": "Una medida de tendencia central es un solo valor que resume todo un grupo. Sirve para mostrar qué es lo típico, es decir, lo habitual. Tres medidas comunes de este tipo son la media (o promedio), la mediana y la moda. Aquí «moda» no tiene nada que ver con la ropa.\n\nPara calcular la media, sigue estos pasos.\n\n1. Suma todos los números. Así obtienes el total.\n2. Divide el total entre la cantidad de números que sumaste.\n\nEn esta lección usamos el signo · para multiplicar y el signo : para dividir. En algunos países se usan × y ÷.\n\nEjemplo: Cuatro amigos recogen mangos. Ana recoge 3, Omar recoge 8, Lin recoge 2 y Kofi recoge 7.\n\n3 + 8 + 2 + 7 = 20\n20 : 4 = 5\n\nLa media es de 5 mangos. Si los amigos repartieran todos los mangos en partes iguales, cada uno recibiría 5.\n\nEn la vida diaria, la palabra «promedio» suele referirse a la media.\n\nTambién puedes usar la media para encontrar un número que falta. Multiplica la media por la cantidad de números, contando también el que falta. Así obtienes el total. Después, resta los números que conoces.\n\nEjemplo: Hay cinco bolsas de naranjas. La media es de 8 naranjas por bolsa. Cuatro de las bolsas tienen 6, 11, 4 y 10 naranjas. ¿Cuántas naranjas hay en la quinta bolsa?\n\n5 · 8 = 40, así que las cinco bolsas juntas tienen 40 naranjas.\n6 + 11 + 4 + 10 = 31\n40 − 31 = 9\n\nLa quinta bolsa tiene 9 naranjas."
+    },
+    {
+      "heading": "Ordena los números para encontrar la mediana",
+      "body": "La mediana es el número central cuando los números están ordenados de menor a mayor. No confundas la mediana con la media.\n\nEjemplo: Cinco plantas tienen 12, 5, 24, 8 y 17 hojas.\n\nPrimero, ordena los números. Obtienes 5, 8, 12, 17, 24.\n\nLa mediana es 12. La mitad de los demás números está antes del 12, y la otra mitad está después.\n\nAhora vuelve a mirar la primera lista. El número que estaba en el centro era el 24, pero 24 es el número mayor. Por eso debes ordenar primero los números.\n\nA veces hay dos números centrales. Esto pasa cuando la cantidad de números es par. Por ejemplo, una lista de seis números tiene dos números centrales. En ese caso, la mediana es el número que está justo en medio de los dos. Súmalos y divide el resultado entre 2.\n\nEjemplo: Una sexta planta tiene 10 hojas.\n\nEn orden, los números son 5, 8, 10, 12, 17, 24.\nLos dos números centrales son 10 y 12.\n10 + 12 = 22\n22 : 2 = 11\n\nAhora la mediana es 11. Ninguna planta tiene 11 hojas. La mediana puede ser un número que no esté en la lista.\n\nSi un número aparece más de una vez, escríbelo todas las veces que aparece."
+    },
+    {
+      "heading": "Un solo número muy grande o muy pequeño puede cambiar mucho la media y el rango",
+      "body": "El rango (o recorrido) es el número mayor menos el número menor. Un rango más grande significa que esos dos números están más separados.\n\nEl rango no es una medida de tendencia central. No indica qué es lo típico. Usa solamente dos números, así que un solo número muy grande puede hacer que el rango sea mucho más grande.\n\nEjemplo: En un año, cinco estudiantes leyeron 4, 6, 7, 8 y 10 libros.\n\nPara la media, 4 + 6 + 7 + 8 + 10 = 35, y 35 : 5 = 7.\nLa mediana es 7.\nPara el rango, 10 − 4 = 6.\n\nAhora imagina que el último estudiante leyó 40 libros, no 10. Un número que está lejos de los demás se llama valor atípico.\n\nPara la media, 4 + 6 + 7 + 8 + 40 = 65, y 65 : 5 = 13.\nLa mediana es 7.\nPara el rango, 40 − 4 = 36.\n\nLa media subió de 7 a 13, porque el total incluye todos los números. El rango también subió. La mediana sigue siendo 7, porque el 7 sigue estando en el centro.\n\nCuatro de los cinco estudiantes leyeron menos de 13 libros. Por eso, aquí la mediana describe el grupo mejor que la media.\n\nLa mediana no siempre queda exactamente igual. Si añades otro número a una lista, la mediana puede cambiar. Pero un valor atípico suele cambiar más la media que la mediana."
+    },
+    {
+      "heading": "Encuentra la moda y la media con una tabla de frecuencias",
+      "body": "Cada dato tiene un valor. El valor puede ser un número o una palabra, por ejemplo, un color. Un mismo valor puede aparecer varias veces.\n\nLa moda es el valor que aparece más veces.\n\nEjemplo: Siete bolsas tienen estos colores: rojo, azul, azul, verde, azul, rojo y negro. La moda es el azul.\n\nPuede haber más de una moda. En la lista 4, 4, 5, 6, 6, el 4 y el 6 aparecen dos veces cada uno. Las modas son 4 y 6. Si todos los valores aparecen el mismo número de veces, podemos decir que no hay moda.\n\nLa frecuencia de un valor es el número de veces que aparece. Una tabla de frecuencias muestra cada valor junto con su frecuencia.\n\nEjemplo: Diez estudiantes dicen cuántos idiomas hablan. Cada línea de abajo es una fila de la tabla. Primero va el número de idiomas. Después va el número de estudiantes, que es la frecuencia.\n\n1 idioma, 2 estudiantes\n2 idiomas, 5 estudiantes\n3 idiomas, 2 estudiantes\n4 idiomas, 1 estudiante\n\nLa moda es 2 idiomas. No es 5. El 5 es la frecuencia, así que indica cuántos estudiantes dieron esa respuesta.\n\nLa tabla es una forma corta de escribir la lista 1, 1, 2, 2, 2, 2, 2, 3, 3, 4. Por eso, para calcular el total, multiplica cada valor por su frecuencia. Después, suma los resultados.\n\n1 · 2 = 2\n2 · 5 = 10\n3 · 2 = 6\n4 · 1 = 4\n2 + 10 + 6 + 4 = 22\n\nPara saber cuántos números hay en la lista, suma las frecuencias.\n\n2 + 5 + 2 + 1 = 10\n\nHay un número por cada estudiante.\n\nEntonces, la media es 22 : 10 = 2,2 idiomas. Aquí escribimos los decimales con coma. En algunos países se usa el punto, y se escribe 2.2 en lugar de 2,2.\n\nLa media no siempre es un número entero. Nadie habla 2,2 idiomas, pero 2,2 describe el grupo.\n\nNo dividas entre 4, que es el número de filas. Eso da 22 : 4 = 5,5. Ese número no puede ser la media, porque ningún estudiante habla más de 4 idiomas."
+    },
+    {
+      "heading": "Lee la escala en los gráficos de barras y en los gráficos de líneas",
+      "body": "Un gráfico (o gráfica) de barras compara grupos distintos. Cada grupo tiene su propia barra. La escala es la línea de números que está junto a las barras. Indica cuánto vale cada barra.\n\nEjemplo: Un gráfico de barras muestra cómo cruzaron un puente varias personas durante una hora. La escala tiene marcas en 0, 20, 40 y 60.\n\nLa barra «a pie» llega hasta 60, así que 60 personas cruzaron a pie.\nLa barra «en coche» llega hasta 40, así que 40 personas cruzaron en coche (carro o auto).\nLa barra «en bicicleta» termina entre 20 y 40, justo en medio, así que 30 personas cruzaron en bicicleta.\n\nAquí cada barra indica una frecuencia, es decir, cuántas personas cruzaron de esa forma. Por eso, la barra más alta muestra la moda. La moda es «a pie». No es 60. Si las barras muestran otra cosa, como la altura de varios árboles, la barra más alta solo muestra el árbol más alto.\n\nLa escala de un gráfico de barras debería empezar en 0. Si no empieza en 0, una diferencia pequeña puede parecer grande.\n\nEjemplo: El museo A tiene 110 visitantes y el museo B tiene 120. La escala empieza en 100, así que de cada barra ves solamente la parte que está por encima de 100. Esa parte vale 10 en la barra del museo A y 20 en la barra del museo B.\n\nLa barra del museo B parece el doble de alta que la otra. Pero el museo B tiene solo 10 visitantes más. Lee los números, no mires solamente la altura de las barras.\n\nUn gráfico de líneas muestra cómo cambia algo con el tiempo. El tiempo está marcado en la parte de abajo. La escala de las mediciones está a un lado. Cada medición es un punto, y unas líneas unen los puntos.\n\nEjemplo: Una vela está encendida durante dos horas. Después se apaga. Un gráfico de líneas muestra la altura de la vela en centímetros (cm).\n\nAl principio mide 20 cm.\nDespués de 1 hora mide 17 cm.\nDespués de 2 horas mide 14 cm.\nDespués de 3 horas mide 14 cm.\n\nLa línea baja durante dos horas, porque la vela se hace más corta. Después, la línea es horizontal, es decir, no sube ni baja. Una línea horizontal significa que no hay cambio. La vela sigue midiendo 14 cm.\n\nLa escala de un gráfico de líneas puede empezar en un número mayor que 0. Eso puede hacer que los cambios pequeños parezcan grandes. Por eso, lee los números aquí también."
+    },
+    {
+      "heading": "Un gráfico circular muestra las partes de un total",
+      "body": "Un gráfico circular es un círculo dividido en porciones. También se llama gráfico de sectores, de pastel o de torta. El círculo completo representa el total, por ejemplo, todas las personas de un grupo. Cada porción (o sector) es una parte de ese total.\n\n«Por ciento» significa «de cada 100». El signo es %. El círculo completo es el 100 %.\n\nPara escribir una parte como porcentaje, multiplica la parte por 100. Después, divide el resultado entre el total.\n\nEjemplo: En un grupo hay 20 estudiantes. Cada estudiante elige una sola actividad.\n\nMúsica, 10 estudiantes. 10 · 100 : 20 = 50, así que es el 50 %.\nAjedrez, 5 estudiantes. 5 · 100 : 20 = 25, así que es el 25 %.\nArte, 3 estudiantes. 3 · 100 : 20 = 15, así que es el 15 %.\nDanza, 2 estudiantes. 2 · 100 : 20 = 10, así que es el 10 %.\n\nComprueba la suma. 50 + 25 + 15 + 10 = 100\n\nLa porción de la música es la mitad del círculo. La porción del ajedrez es la cuarta parte.\n\nDentro de un mismo gráfico circular, una porción más grande significa una cantidad mayor. Aquí significa más estudiantes. Cuando comparas dos gráficos circulares, esto no siempre se cumple.\n\nEjemplo: Un segundo grupo tiene 200 estudiantes, y el 20 % de ellos elige música. Para pasar de un porcentaje a un número, multiplica el total por el número que está antes del signo %. Después, divide el resultado entre 100.\n\n200 · 20 : 100 = 40 estudiantes\n\nDibuja los dos gráficos circulares del mismo tamaño. La porción de la música es más grande en el primer gráfico, porque el 50 % es más que el 20 %. Pero en el primer grupo solo 10 estudiantes eligieron música. En el segundo grupo, 40 estudiantes eligieron música. Una porción muestra una parte de su propio grupo, no un número de personas.\n\nCómo elegir un gráfico:\n\nPara comparar grupos distintos, usa un gráfico de barras.\nPara mostrar un cambio con el tiempo, usa un gráfico de líneas.\nPara mostrar las partes de un total, usa un gráfico circular.\n\nUn gráfico circular funciona mejor con cinco partes o menos. Pero si las partes son casi del mismo tamaño, un gráfico de barras es más fácil de leer."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Seis casas tienen 4, 10, 6, 10, 2 y 8 ventanas. ¿Cuál es la mediana del número de ventanas?",
+      "choices": ["6", "7", "8"],
+      "answer": 1,
+      "explanation": "En orden, los números son 2, 4, 6, 8, 10, 10. Los dos números centrales son 6 y 8. Obtienes 6 + 8 = 14 y 14 : 2 = 7, así que la mediana es 7. Si elegiste 8, quizás hayas usado los números del centro antes de ordenar la lista. Si elegiste 6, quizás hayas escrito el 10 una sola vez.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Cuatro paquetes tienen una masa media de 6 kilogramos (kg). Las masas de tres de ellos son 5 kg, 2 kg y 8 kg. ¿Cuál es la masa del cuarto paquete?",
+      "choices": ["5 kg", "6 kg", "9 kg"],
+      "answer": 2,
+      "explanation": "La media es de 6 kg, así que la masa de los cuatro paquetes juntos es 4 · 6 = 24 kg. La masa de los tres paquetes conocidos es 5 + 2 + 8 = 15 kg. Entonces, la masa del cuarto paquete es 24 − 15 = 9 kg. Si elegiste 5 kg, calculaste la media de los tres paquetes conocidos. Si elegiste 6 kg, indicaste la media, pero la masa de cada paquete puede ser mayor o menor que la media.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Dos grupos hacen la misma prueba. La media de los puntajes (o puntuaciones) es 30 en los dos grupos. El rango es 5 en el grupo A y 20 en el grupo B. ¿Qué indican estos datos?",
+      "choices": ["En el grupo B, el puntaje más alto y el más bajo están más separados.", "En el grupo B, los puntajes son, en promedio, más altos que en el grupo A.", "En el grupo B hay más estudiantes que en el grupo A."],
+      "answer": 0,
+      "explanation": "El rango es el puntaje más alto menos el puntaje más bajo. Un rango más grande significa que esos dos puntajes están más separados. El rango no es una medida de tendencia central, así que no muestra que al grupo B le haya ido mejor. La media es 30 en los dos grupos. El rango tampoco indica cuántos estudiantes hay.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Cinco autobuses llevan 20, 22, 25, 27 y 31 personas. Después, el autobús que llevaba 20 personas lleva solo 5. En los demás autobuses no cambia nada. ¿Qué pasa con la media y con la mediana?",
+      "choices": ["La mediana disminuye y la media queda igual.", "La media disminuye y la mediana también disminuye.", "La media disminuye y la mediana queda igual."],
+      "answer": 2,
+      "explanation": "El total pasa de 125 a 110. Antes la media era 125 : 5 = 25, y ahora es 110 : 5 = 22. Entonces, la media disminuye. En orden, los números son ahora 5, 22, 25, 27, 31. El número central sigue siendo 25, así que la mediana queda igual. Si respondiste que la mediana disminuye, mira el centro de la lista nueva. Cambió el número menor, pero no cambió el número central. Si respondiste que la media queda igual, recuerda que el total incluye todos los números.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Dina cuenta los lápices de varias cajas. Hay 11 cajas con 4 lápices cada una, 3 cajas con 5 lápices cada una y 9 cajas con 6 lápices cada una. ¿Cuál es la moda del número de lápices por caja?",
+      "choices": ["4", "6", "11"],
+      "answer": 0,
+      "explanation": "Hay más cajas con 4 lápices que con cualquier otro número de lápices, así que la moda es 4. Si elegiste 11, indicaste la frecuencia. La frecuencia cuenta las cajas, no los lápices. Si elegiste 6, indicaste el número mayor de lápices que hay en una caja. La moda es el valor que aparece más veces.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una tabla de frecuencias muestra los huevos que hay en varios nidos. Hay 6 nidos con 1 huevo cada uno, 3 nidos con 2 huevos cada uno y 1 nido con 3 huevos. ¿Cuál es la media del número de huevos por nido?",
+      "choices": ["1,5", "2", "5"],
+      "answer": 0,
+      "explanation": "Multiplica cada número de huevos por su frecuencia. Obtienes 1 · 6 = 6, 2 · 3 = 6 y 3 · 1 = 3. El total es 6 + 6 + 3 = 15 huevos. Hay 6 + 3 + 1 = 10 nidos. Entonces, la media es 15 : 10 = 1,5 huevos. Si elegiste 5, dividiste entre 3, que es la cantidad de valores distintos (1, 2 y 3). Pero ningún nido tiene más de 3 huevos. Si elegiste 2, calculaste la media de 1, 2 y 3, y no usaste las frecuencias.",
+      "reviewed": false
+    },
+    {
+      "prompt": "¿Cuál de estas cosas se muestra mejor en un gráfico circular?",
+      "choices": ["Cómo cambia la masa de un bebé en un año", "Qué altura tienen cinco montañas distintas", "Cómo se divide una finca entre cuatro cultivos"],
+      "answer": 2,
+      "explanation": "El terreno de cada cultivo es una parte de toda la finca. Las cuatro partes juntas son el 100 %, así que conviene un gráfico circular. La masa de un bebé cambia con el tiempo, así que conviene un gráfico de líneas. Las montañas son cosas distintas que se comparan, así que conviene un gráfico de barras. Sus alturas no son partes de un mismo total.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un gráfico de barras muestra que la tienda A vendió 210 libros y la tienda B vendió 230 libros. La escala empieza en 200, así que la barra B parece el triple de alta que la barra A. ¿Qué frase es verdadera?",
+      "choices": ["La tienda B vendió 30 libros más que la tienda A.", "La tienda B vendió 20 libros más que la tienda A.", "La tienda B vendió el triple de libros que la tienda A."],
+      "answer": 1,
+      "explanation": "230 − 210 = 20, así que la tienda B vendió 20 libros más. La escala empieza en 200, así que la parte que ves vale 10 en la barra A y 30 en la barra B. Por eso la barra B parece el triple de alta. Si elegiste 30 libros más, usaste la parte de la barra B que se ve. Si elegiste el triple, comparaste las alturas y no los números.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Eva pesa cada noche el arroz que hay en una bolsa y dibuja un gráfico de líneas. De martes a miércoles, la línea es horizontal y está en 8 kilogramos (kg). ¿Qué muestra esta línea?",
+      "choices": ["Las dos noches, la bolsa estaba vacía.", "Las dos noches, la bolsa tenía la misma cantidad de arroz.", "Entre las dos noches, la bolsa perdió 8 kg de arroz."],
+      "answer": 1,
+      "explanation": "Una línea horizontal significa que no hay cambio. Las dos noches, la bolsa tenía 8 kg de arroz. Si la bolsa estuviera vacía, la línea estaría en 0, no en 8. Si la bolsa perdiera arroz, la línea bajaría. Los 8 kg son la cantidad que hay en la bolsa, no un cambio.",
+      "reviewed": false
+    },
+    {
+      "prompt": "El grupo A tiene 20 personas, y 8 de ellas eligen té. El grupo B tiene 40 personas, y 8 de ellas eligen té. Cada grupo dibuja un gráfico circular, y los dos círculos son del mismo tamaño. ¿Qué frase es verdadera?",
+      "choices": ["La porción del té es más grande en el gráfico del grupo A.", "La porción del té es más grande en el gráfico del grupo B.", "La porción del té es igual de grande en los dos gráficos."],
+      "answer": 0,
+      "explanation": "En el grupo A, 8 · 100 : 20 = 40, así que la porción es el 40 % del círculo. En el grupo B, 8 · 100 : 40 = 20, así que la porción es el 20 % del círculo. La porción es más grande en el gráfico del grupo A, aunque en cada grupo eligieron té 8 personas. Si respondiste que es igual de grande en los dos, comparaste el número de personas. Si elegiste el grupo B, te fijaste en el tamaño de todo el grupo. Una porción muestra una parte de su propio grupo.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "Department for Education (England), Mathematics guidance: Key Stage 3, 2021, Statistical representations and measures, pages 170 to 174, Statistical analysis, pages 177 to 182, and glossary, pages 287, 288 and 290. https://assets.publishing.service.gov.uk/media/621629ac8fa8f5490d52ee78/KS3_NonStatutory_Guidance_Sept_2021_FINAL_NCETM.pdf",
+    "From siyavula.com: Siyavula, Mathematics Grade 8, section 18.3, Organise data. https://www.siyavula.com/read/za/mathematics/grade-8/collect-organise-and-summarise-data/18-collect-organise-and-summarise-data-03",
+    "From siyavula.com: Siyavula, Mathematics Grade 8, section 18.4, Summarise data. https://www.siyavula.com/read/za/mathematics/grade-8/collect-organise-and-summarise-data/18-collect-organise-and-summarise-data-04",
+    "From siyavula.com: Siyavula, Mathematics Grade 8, section 19.2, Bar graphs. https://www.siyavula.com/read/za/mathematics/grade-8/represent-data/19-represent-data-02",
+    "From siyavula.com: Siyavula, Mathematics Grade 8, section 19.3, Pie charts. https://www.siyavula.com/read/za/mathematics/grade-8/represent-data/19-represent-data-03",
+    "From siyavula.com: Siyavula, Mathematics Grade 8, section 19.5, Broken-line graphs. https://www.siyavula.com/read/za/mathematics/grade-8/represent-data/19-represent-data-05",
+    "From siyavula.com: Siyavula, Mathematics Grade 8, section 20.3, Analyse data. https://www.siyavula.com/read/za/mathematics/grade-8/interpret-analyse-and-report-data/20-interpret-analyse-and-report-data-03",
+    "From siyavula.com: Siyavula, Mathematics Grade 8, section 13.4, Calculations using percentages. https://www.siyavula.com/read/za/mathematics/grade-8/fractions/13-fractions-04",
+    "From siyavula.com: Siyavula, Mathematics Grade 10, section 10.2, Measures of central tendency. https://www.siyavula.com/read/za/mathematics/grade-10/statistics/10-statistics-01",
+    "From siyavula.com: Siyavula, Mathematics Grade 10, section 10.3, Grouping data. https://www.siyavula.com/read/za/mathematics/grade-10/statistics/10-statistics-02",
+    "From siyavula.com: Siyavula, Mathematics Grade 10, section 10.4, Measures of dispersion. https://www.siyavula.com/read/za/mathematics/grade-10/statistics/10-statistics-03",
+    "UK Government Analysis Function, Data visualisation: charts, sections on bar charts, line charts and pie charts. https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/",
+    "National Institute of Standards and Technology (US), e-Handbook of Statistical Methods, section 1.3.5.1, Measures of Location. https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm",
+    "National Center for Education Statistics (US), Kids' Zone, Create a Graph Tutorial, Learning Line Graphs. https://nces.ed.gov/nceskids/help/user_guide/graph/line.asp",
+    "Australian Mathematical Sciences Institute, Data investigation and interpretation, Year 7, Exploring and interpreting quantitative data: mean and median. https://amsi.org.au/teacher_modules/Data_Investigation_and_interpretation7.html",
+    "The Siyavula pages are under a Creative Commons Attribution License. We used their facts and wrote our own words.",
+    "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+}

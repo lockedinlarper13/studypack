@@ -1,0 +1,119 @@
+{
+  "formatVersion": 2,
+  "id": "motion-graphs-es",
+  "translationOf": "motion-graphs",
+  "title": "Rapidez, aceleración y gráficas de movimiento",
+  "language": "es",
+  "subject": "Física",
+  "level": "De 14 a 16 años",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "La rapidez media es la distancia total dividida entre el tiempo total",
+      "body": "La rapidez (en algunos países, celeridad) indica qué distancia recorre un objeto en cada unidad de tiempo, por ejemplo, en cada segundo. En la vida diaria y en muchos libros, la rapidez también se llama velocidad. La sección siguiente explica la diferencia.\n\nrapidez media = distancia : tiempo\n\nEs decir, divide la distancia entre el tiempo. Aquí «media» significa «promedio», no «mitad». En algunos países se dice rapidez promedio.\n\nEn esta lección usamos el signo · para multiplicar y el signo : para dividir. En algunos países se usan × y ÷.\n\nMedimos la distancia en metros, m, y el tiempo en segundos, s. Entonces, la rapidez se mide en metros por segundo, m/s. Aquí «por» significa «en cada». No significa multiplicar.\n\nEjemplo: Tariq va en bicicleta durante 30 minutos y recorre 5400 metros.\nPrimero, convierte el tiempo a segundos.\n30 · 60 = 1800 s\nDespués, calcula la rapidez media.\n5400 : 1800 = 3 m/s\n\nPara los viajes largos usamos muchas veces los kilómetros por hora, km/h. Una hora tiene 3600 segundos. Entonces, a 1 m/s recorres 3600 metros en una hora. Un kilómetro son 1000 metros, así que 3600 metros son 3,6 kilómetros. (En algunos países, este decimal se escribe 3.6). Para pasar de m/s a km/h, multiplica por 3,6.\n3 · 3,6 = 10,8\nEntonces, 3 m/s es la misma rapidez que 10,8 km/h.\n\nEsta rapidez es un promedio. Es posible que Tariq vaya más rápido en un tramo del camino y que se detenga un momento en otro.\n\nSi un viaje tiene varias partes, suma primero todas las distancias y suma también todos los tiempos. Después, divide la distancia total entre el tiempo total. No calcules el promedio de las rapideces de esas partes."
+    },
+    {
+      "heading": "La velocidad indica la rapidez y también hacia dónde se mueve un objeto",
+      "body": "La distancia es la longitud de todo el camino recorrido. El desplazamiento se mide en línea recta, desde el lugar donde empezaste hasta el lugar donde terminaste. Tiene un valor, y también una dirección y un sentido. La dirección y el sentido indican hacia dónde apunta.\n\nLa velocidad se parece a la rapidez, pero también tiene dirección y sentido. Por ejemplo, 5 m/s hacia el norte es una velocidad.\n\nvelocidad media = desplazamiento : tiempo\n\nEjemplo: Ana camina 80 m hacia el este, desde su casa hasta una tienda. Después, camina 80 m hacia el oeste y llega otra vez a su casa. En total, camina durante 160 s.\nLa distancia es 80 + 80 = 160 m.\nEl desplazamiento es de 0 m, porque Ana está otra vez en el punto de partida.\nLa rapidez media es 160 : 160 = 1 m/s.\nLa velocidad media es 0 : 160 = 0 m/s.\n\nAna se movió, pero su velocidad media es 0. Esto no es un error. Con 80 m hacia el este y 80 m hacia el oeste, Ana vuelve al punto de partida.\n\nEn las secciones siguientes, todo se mueve en línea recta, sin cambiar de sentido. En ese caso, la rapidez es el valor de la velocidad."
+    },
+    {
+      "heading": "La aceleración indica cuánto cambia la velocidad en cada segundo",
+      "body": "Cuando la velocidad cambia, hay una aceleración.\n\naceleración = (cambio de velocidad) : tiempo\ncambio de velocidad = velocidad final − velocidad inicial\n\nSi la velocidad cambia de manera uniforme, cambia la misma cantidad en cada segundo. Si no cambia de manera uniforme, esta fórmula da la aceleración media, es decir, el promedio.\n\nLa unidad es el metro por segundo al cuadrado, m/s². Indica cuántos m/s cambia la velocidad en cada segundo.\n\nEjemplo: Una moto pequeña (o scooter) va cada vez más rápido, de manera uniforme. Pasa de 2 m/s a 8 m/s en 3 s.\nEl cambio de velocidad es 8 − 2 = 6 m/s.\nLa aceleración es 6 : 3 = 2 m/s².\nEntonces, la velocidad aumenta 2 m/s en cada segundo. Primero es de 2 m/s, luego de 4 m/s, luego de 6 m/s y luego de 8 m/s.\n\nDespués, la moto va cada vez más despacio, de manera uniforme. Pasa de 8 m/s a 0 en 4 s.\nEl cambio de velocidad es 0 − 8 = −8 m/s.\nLa aceleración es −8 : 4 = −2 m/s².\nLa moto se mueve hacia adelante. Por eso, aquí el signo menos indica que va cada vez más despacio. No indica que vaya hacia atrás.\n\nIr muy rápido no significa tener una aceleración grande. Un avión puede volar en línea recta con una rapidez constante de 240 m/s. Su velocidad no cambia, así que su aceleración es 0."
+    },
+    {
+      "heading": "En una gráfica distancia-tiempo, la pendiente indica la rapidez",
+      "body": "Una gráfica (o gráfico) tiene dos ejes, que son las líneas con los números. En una gráfica distancia-tiempo, el tiempo está en el eje horizontal, que va por abajo. La distancia está en el eje vertical, que sube por un lado. La gráfica muestra, en cada momento, qué distancia ha recorrido un objeto desde el principio.\n\nEjemplo: Li sale a caminar. Dibuja la gráfica con estos datos, o imagínala. Tiene tres partes rectas.\nDe 0 a 40 s, la línea sube de 0 m a 60 m.\nDe 40 a 60 s, la línea es horizontal, es decir, no sube ni baja. Se queda en 60 m.\nDe 60 a 80 s, la línea sube de 60 m a 100 m.\n\nLa pendiente indica lo empinada (inclinada) que es la línea.\npendiente = (cambio en el eje vertical) : (cambio en el eje horizontal)\nEn esta gráfica, eso es (cambio de distancia) : (cambio de tiempo). Por eso, la pendiente es la rapidez.\n\nEn la primera parte, la rapidez es 60 : 40 = 1,5 m/s.\nEn la parte horizontal, la rapidez es 0 : 20 = 0 m/s. El tiempo pasa, pero la distancia no cambia. Li se ha detenido.\nEn la última parte, la rapidez es (100 − 60) : (80 − 60) = 40 : 20 = 2 m/s.\n\nEn la misma gráfica, una línea más empinada significa una rapidez mayor. Si la línea es una curva cada vez más empinada, la rapidez está aumentando.\n\nLa gráfica no es un dibujo del camino. Una línea que sube no significa que Li suba una colina."
+    },
+    {
+      "heading": "En una gráfica rapidez-tiempo, la pendiente indica la aceleración",
+      "body": "En una gráfica rapidez-tiempo, el tiempo también está en el eje horizontal. Pero ahora la rapidez está en el eje vertical. Por eso, la misma forma significa otra cosa. Lee siempre primero qué muestra cada eje. (Muchos libros la llaman gráfica velocidad-tiempo).\n\nEjemplo: Un autobús va de una parada a otra. Dibuja su gráfica con estos datos, o imagínala. También tiene tres partes rectas. Aquí, una línea recta que sube significa que la rapidez aumenta de manera uniforme.\nDe 0 a 5 s, la línea sube de 0 a 10 m/s.\nDe 5 a 15 s, la línea es horizontal. Se queda en 10 m/s.\nDe 15 a 20 s, la línea baja de 10 m/s a 0.\n\nEn la primera parte, la aceleración es 10 : 5 = 2 m/s². El autobús va cada vez más rápido.\nEn la parte horizontal, la rapidez sigue siendo de 10 m/s. La aceleración es 0, pero el autobús se sigue moviendo.\nEn la última parte, el cambio es 0 − 10 = −10 m/s. La aceleración es −10 : 5 = −2 m/s². El autobús va cada vez más despacio. No va hacia atrás.\n\nCompara las dos gráficas.\nEn una gráfica distancia-tiempo, una línea horizontal significa que el objeto no se mueve.\nEn una gráfica rapidez-tiempo, una línea horizontal significa que el objeto se mueve con rapidez constante. Significa «no se mueve» solamente si la línea está en 0."
+    },
+    {
+      "heading": "El área bajo una gráfica rapidez-tiempo es la distancia",
+      "body": "Cuando la rapidez es constante, distancia = rapidez · tiempo. En una gráfica rapidez-tiempo, este producto es el área que hay entre la línea y el eje horizontal. El eje de la rapidez debe empezar en 0. El área también da la distancia cuando la rapidez cambia.\n\nEjemplo: Usa los datos del mismo autobús.\n\nBajo la parte horizontal, de 5 a 15 s, hay un rectángulo. Tiene 10 s de ancho y 10 m/s de alto.\nLa distancia es 10 · 10 = 100 m.\n\nBajo la primera parte, de 0 a 5 s, hay un triángulo. Tiene 5 s de ancho y 10 m/s de alto. Este triángulo es la mitad de un rectángulo con el mismo ancho y el mismo alto.\nLa distancia es 5 · 10 : 2 = 25 m.\n\nBajo la última parte, de 15 a 20 s, hay un triángulo del mismo tamaño.\nLa distancia es de 25 m.\n\nLa distancia total es 25 + 100 + 25 = 150 m.\nTodo el viaje dura 20 s, así que la rapidez media es 150 : 20 = 7,5 m/s.\n\nEsta respuesta es razonable. La rapidez máxima es de 10 m/s, y el autobús va más despacio al principio y al final."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Una persona corre 1200 m en 5 minutos. ¿Cuál es su rapidez media en metros por segundo?",
+      "choices": ["4 m/s", "240 m/s", "0,25 m/s"],
+      "answer": 0,
+      "explanation": "Primero, convierte el tiempo a segundos. Son 5 · 60 = 300 s. Después, divide la distancia entre el tiempo. La rapidez media es 1200 : 300 = 4 m/s. Si elegiste 240 m/s, dividiste entre 5, pero eso da metros por minuto. Si elegiste 0,25 m/s, dividiste el tiempo entre la distancia.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un autobús recorre 60 km en la primera hora. Después, recorre solamente 36 km en las 2 horas siguientes. ¿Cuál es la rapidez media de todo el viaje?",
+      "choices": ["48 km/h", "39 km/h", "32 km/h"],
+      "answer": 2,
+      "explanation": "Primero suma y después divide. La distancia es 60 + 36 = 96 km, y el tiempo es 1 + 2 = 3 horas. La rapidez media es 96 : 3 = 32 km/h. La rapidez de la primera parte es de 60 km/h, y la de la segunda es 36 : 2 = 18 km/h. Su promedio es 39 km/h. Esa respuesta no es correcta, porque el autobús pasa más tiempo con la rapidez menor. Si elegiste 48 km/h, calculaste 96 : 2, pero son 3 horas.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Kofi corre una vuelta completa alrededor de un campo. El camino mide 400 m, y Kofi tarda 80 s. Se detiene en el mismo lugar donde empezó a correr. ¿Qué frase es correcta?",
+      "choices": ["Tanto la rapidez media como la velocidad media son de 5 m/s", "La rapidez media es de 5 m/s, y la velocidad media es 0", "Tanto la rapidez media como la velocidad media son 0"],
+      "answer": 1,
+      "explanation": "La distancia es de 400 m, así que la rapidez media es 400 : 80 = 5 m/s. Kofi termina en el punto de partida, así que el desplazamiento es de 0 m. Entonces, la velocidad media es 0 : 80 = 0 m/s. Para la rapidez media se usa todo el camino. Para la velocidad media se usa el desplazamiento, no la longitud del camino.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un tren va en línea recta y cada vez más rápido, de manera uniforme. Pasa de 5 m/s a 20 m/s en 10 s. ¿Cuál es su aceleración?",
+      "choices": ["1,5 m/s²", "2 m/s²", "15 m/s²"],
+      "answer": 0,
+      "explanation": "El cambio de velocidad es 20 − 5 = 15 m/s. Divide ese cambio entre el tiempo. La aceleración es 15 : 10 = 1,5 m/s². Si elegiste 2 m/s², calculaste 20 : 10 y olvidaste que el tren ya se estaba moviendo. El número 15 es solamente el cambio de velocidad, antes de dividir.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Cada uno de estos vehículos se mueve en línea recta. Si su rapidez cambia, cambia de manera uniforme. ¿Cuál tiene la mayor aceleración?",
+      "choices": ["Un avión que vuela con una rapidez constante de 240 m/s", "Un coche (carro o auto) que pasa de 20 m/s a 30 m/s en 10 s", "Una bicicleta que pasa de 0 a 6 m/s en 3 s"],
+      "answer": 2,
+      "explanation": "La velocidad de la bicicleta cambia 6 m/s en 3 s, así que su aceleración es 6 : 3 = 2 m/s². La velocidad del coche cambia 10 m/s en 10 s, así que su aceleración es 10 : 10 = 1 m/s². El avión es el más rápido, pero su velocidad no cambia, así que su aceleración es 0. La aceleración tiene que ver con el cambio, no con ir muy rápido.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una gráfica distancia-tiempo muestra cómo caminó una persona. Dibújala o imagínala. Tiene tres partes rectas. La línea sube, después es horizontal y después sube otra vez, pero más empinada. ¿Qué hizo la persona?",
+      "choices": ["Subió una colina, después caminó por un terreno plano y después subió una colina más empinada", "Caminó, después se detuvo y después caminó más rápido que antes", "Caminó, después siguió con rapidez constante y después fue cada vez más rápido"],
+      "answer": 1,
+      "explanation": "En esta gráfica, la pendiente es la rapidez. Una línea horizontal significa que la distancia no cambia, así que la persona se detuvo. La última parte es más empinada, así que la rapidez es mayor. La gráfica no es un dibujo de colinas. La última parte es una línea recta, así que la rapidez es constante. Si la persona fuera cada vez más rápido, la línea sería una curva.",
+      "reviewed": false
+    },
+    {
+      "prompt": "En una gráfica distancia-tiempo hay una línea recta. A los 10 s, la distancia es de 20 m. A los 30 s, la distancia es de 80 m. ¿Cuál es la rapidez entre esos dos momentos?",
+      "choices": ["2 m/s", "2,7 m/s", "3 m/s"],
+      "answer": 2,
+      "explanation": "Usa los cambios. El cambio de distancia es 80 − 20 = 60 m. El cambio de tiempo es 30 − 10 = 20 s. La rapidez es 60 : 20 = 3 m/s. Si elegiste 2,7 m/s, calculaste 80 : 30, que es más o menos 2,7, y olvidaste el primer punto. Si elegiste 2 m/s, quizá calculaste 60 : 30 y olvidaste que el tiempo empieza en 10 s.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una gráfica rapidez-tiempo muestra una línea horizontal en 12 m/s, de 0 a 10 s. ¿Qué indica esa línea?",
+      "choices": ["El objeto no se mueve", "El objeto se mueve con una rapidez constante de 12 m/s", "La rapidez del objeto aumenta 12 m/s en cada segundo"],
+      "answer": 1,
+      "explanation": "El eje vertical de esta gráfica muestra la rapidez. Una línea horizontal significa que la rapidez no cambia y sigue siendo de 12 m/s. En una gráfica distancia-tiempo, una línea horizontal significa «no se mueve», pero aquí no. Si la rapidez del objeto aumentara, la línea subiría.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una persona en bicicleta parte de 0 m/s. Su rapidez aumenta de manera uniforme y llega a 8 m/s en 10 s. ¿Qué distancia recorre la persona en esos 10 s?",
+      "choices": ["0,8 m", "40 m", "80 m"],
+      "answer": 1,
+      "explanation": "Dibuja o imagina la gráfica rapidez-tiempo. Bajo la línea hay un triángulo. Tiene 10 s de ancho y 8 m/s de alto. Su área es 10 · 8 : 2 = 40 m. Si elegiste 80 m, usaste el rectángulo completo, pero la rapidez llega a 8 m/s solo al final. El número 0,8 es 8 : 10. Esa es la aceleración, no la distancia.",
+      "reviewed": false
+    },
+    {
+      "prompt": "La gráfica rapidez-tiempo de un coche es una línea recta que baja hasta 0. ¿Qué hace el coche?",
+      "choices": ["Va cada vez más despacio hasta que se detiene", "Vuelve al lugar donde empezó", "Baja una colina con rapidez constante"],
+      "answer": 0,
+      "explanation": "La rapidez disminuye hasta llegar a 0, así que el coche va cada vez más despacio y se detiene. La gráfica no muestra que el coche cambie de sentido. La línea baja porque la rapidez baja. No muestra que el coche vuelva atrás ni que baje una colina. Con una rapidez constante, la línea sería horizontal.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "From siyavula.com: Physical Sciences Grade 10, section 21.2, Reference frame, part on displacement and distance. https://www.siyavula.com/read/za/physical-sciences/grade-10/motion-in-one-dimension/21-motion-in-one-dimension-02 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 21.3, Speed and velocity. https://www.siyavula.com/read/za/physical-sciences/grade-10/motion-in-one-dimension/21-motion-in-one-dimension-03 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 21.4, Acceleration. https://www.siyavula.com/read/za/physical-sciences/grade-10/motion-in-one-dimension/21-motion-in-one-dimension-04 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 21.6, Description of motion. https://www.siyavula.com/read/za/physical-sciences/grade-10/motion-in-one-dimension/21-motion-in-one-dimension-06 (CC BY 3.0)",
+    "NASA Glenn Research Center, Displacement, Velocity, Acceleration. https://www.grc.nasa.gov/WWW/K-12/airplane/disvelac.html",
+    "Department for Education, England, Biology, chemistry and physics GCSE subject content, Forces and motion. https://assets.publishing.service.gov.uk/media/5cd2b951ed915d50c208b4d5/GCSE_single_science_updated_May_2019.pdf",
+    "The Siyavula pages are under a Creative Commons Attribution License. We used their facts and wrote our own words.",
+    "Contains public sector information licensed under the Open Government Licence v3.0.",
+    "Uses information from NASA pages. NASA has not checked this lesson."
+  ]
+}

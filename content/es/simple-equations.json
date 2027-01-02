@@ -1,0 +1,106 @@
+{
+  "formatVersion": 2,
+  "id": "simple-equations-es",
+  "translationOf": "simple-equations",
+  "title": "Cómo resolver ecuaciones sencillas",
+  "language": "es",
+  "subject": "Matemáticas",
+  "level": "De 11 a 14 años",
+  "edition": 2,
+  "lesson": [
+    {
+      "heading": "Una ecuación dice que sus dos lados son iguales",
+      "body": "Podemos escribir una letra en lugar de un número que todavía no conocemos. Aquí la letra es x.\n\nx + 6 = 15\n\nEsto es una ecuación. Dice que sus dos lados (o miembros), el izquierdo y el derecho, son iguales. Un número más 6 es igual a 15.\n\nResolver una ecuación significa encontrar el número que la hace verdadera. Ese número se llama solución.\n\nPara probar un número, escríbelo en lugar de x. Eso se llama sustituir x por ese número.\n\nPrueba con 8. El lado izquierdo es 8 + 6 = 14. El lado derecho es 15, así que x no es 8.\n\nPrueba con 9. El lado izquierdo es 9 + 6 = 15. Los dos lados son iguales, así que x = 9."
+    },
+    {
+      "heading": "Haz lo mismo en los dos lados",
+      "body": "Piensa en una balanza de dos platillos, con la misma masa en cada platillo. Los dos platillos están a la misma altura. Si quitas 2 kg de cada platillo, los dos siguen a la misma altura.\n\nUna ecuación también funciona así. Si haces exactamente lo mismo en los dos lados, los dos lados siguen siendo iguales entre sí.\n\nLa resta deshace la suma, y la suma deshace la resta. Empieza con 20. Suma 7 y después resta 7. Vuelves a tener 20.\n\nEjemplo: Resuelve x + 7 = 18.\n\nAl número x se le sumó 7. Para deshacer esa suma, resta 7 en los dos lados.\n\nx + 7 − 7 = 18 − 7\nx = 11\n\nEjemplo: Resuelve x − 4 = 9.\n\nAl número x se le restó 4. Para deshacer esa resta, suma 4 en los dos lados.\n\nx − 4 + 4 = 9 + 4\nx = 13"
+    },
+    {
+      "heading": "Deshaz multiplicaciones y divisiones",
+      "body": "En esta lección usamos el signo · para multiplicar y el signo : para dividir. En algunos países se usan × y ÷.\n\n3x significa 3 · x, es decir, 3 por x. Si x es 5, entonces 3x es 3 · 5 = 15. No es 35.\n\nx/4 significa x : 4, es decir, x dividido entre 4. En algunos países se dice «dividido por 4». En los libros, la x está a menudo encima de una línea, y el 4 está debajo.\n\nLa división deshace la multiplicación, y la multiplicación deshace la división. Empieza con 10. Multiplica por 3 y después divide entre 3. Vuelves a tener 10.\n\nEjemplo: Resuelve 6x = 48.\n\nEl número x se multiplicó por 6. Para deshacer esa multiplicación, divide los dos lados entre 6.\n\n6x : 6 = 48 : 6\nx = 8\n\nEjemplo: Resuelve x/5 = 4.\n\nEl número x se dividió entre 5. Para deshacer esa división, multiplica los dos lados por 5.\n\n(x : 5) · 5 = 4 · 5\nx = 20"
+    },
+    {
+      "heading": "Ecuaciones de dos pasos",
+      "body": "Ejemplo: Resuelve 4x + 3 = 31.\n\nPrimero, el número x se multiplicó por 4. Después, a 4x se le sumó 3. La suma fue la última operación, así que deshaz primero la suma.\n\n1. Resta 3 en los dos lados.\n4x + 3 − 3 = 31 − 3\n4x = 28\n\n2. Divide los dos lados entre 4.\n4x : 4 = 28 : 4\nx = 7\n\n¿Por qué no conviene dividir primero? Porque tendrías que dividir entre 4 las tres partes, que son el 4x, el 3 y el 31. Eso es más difícil.\n\nAhora comprueba la solución. Escribe 7 en lugar de x en la ecuación inicial, 4x + 3 = 31.\n4 · 7 + 3 = 28 + 3 = 31\nEl lado derecho también es 31, así que x = 7 es correcto.\n\nComprueba siempre la solución en la ecuación inicial. En las líneas siguientes ya puede haber un error."
+    },
+    {
+      "heading": "Cuando x está en los dos lados",
+      "body": "A veces x está en los dos lados. En los dos lugares es el mismo número.\n\nEjemplo: Resuelve 7x + 2 = 4x + 20.\n\n1. Haz que x quede en un solo lado. El número que multiplica a x es menor en el lado derecho. Allí es 4, y en el lado izquierdo es 7. Por eso, resta 4x en los dos lados.\n\n7x significa x + x + x + x + x + x + x. Si quitas cuatro x, quedan tres. Por eso, 7x − 4x = 3x.\n\n7x + 2 − 4x = 4x + 20 − 4x\n3x + 2 = 20\n\n2. Resta 2 en los dos lados.\n3x = 18\n\n3. Divide los dos lados entre 3.\nx = 6\n\nComprueba la solución. Calcula los dos lados de la ecuación inicial.\nEl lado izquierdo es 7 · 6 + 2 = 42 + 2 = 44.\nEl lado derecho es 4 · 6 + 20 = 24 + 20 = 44.\nSon iguales, así que x = 6 es correcto."
+    },
+    {
+      "heading": "Convierte un problema en una ecuación",
+      "body": "1. Identifica el número que te pide el problema. Llámalo x.\n2. Escribe el problema como una ecuación y resuélvela.\n3. Di qué significa la respuesta. Comprueba si cumple lo que dice el problema.\n\nEjemplo: Un tanque (depósito) tenía 20 litros de agua. Kofi echó más agua con un balde (cubo o cubeta). Cada balde lleno contiene 8 litros. Ahora el tanque tiene 60 litros. ¿Cuántos baldes llenos de agua echó Kofi en el tanque?\n\nx es el número de baldes llenos. Entonces, x baldes llenos contienen 8x litros. El tanque ya tenía 20 litros, así que suma 20 a 8x.\n\n8x + 20 = 60\n\nResta 20 en los dos lados.\n8x = 40\n\nDivide los dos lados entre 8.\nx = 5\n\nKofi echó 5 baldes llenos.\n\nComprueba la respuesta. 5 baldes llenos contienen 5 · 8 = 40 litros, y 40 + 20 = 60. La respuesta cumple lo que dice el problema.\n\nLas ecuaciones también ayudan en la vida diaria, cuando conoces un total, pero te falta uno de los números que lo forman.\n\nEjemplo: Cuatro bolígrafos cuestan 60 monedas en total, y todos cuestan lo mismo. Llama x al precio de un bolígrafo. Entonces, 4x = 60, así que x = 15. Un bolígrafo cuesta 15 monedas.\n\n¿Y si los bolígrafos tuvieran precios diferentes? Entonces 4x no serviría, porque x tiene que ser el mismo número para los cuatro bolígrafos.\n\nAhora piensa en tu vida diaria. ¿En qué situación conoces un total, pero te falta uno de los números que lo forman? Escribe una ecuación para esa situación y resuélvela."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "¿Qué ecuación es verdadera cuando x es 5?",
+      "choices": ["x + 7 = 5", "x + 8 = 13", "x − 3 = 8"],
+      "answer": 1,
+      "explanation": "Si escribes 5 en lugar de x, obtienes 5 + 8 = 13, así que la ecuación x + 8 = 13 es verdadera. Si elegiste x + 7 = 5, buscaste un 5 en el lado derecho. Pero 5 + 7 = 12, no 5.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Resuelve x − 6 = 15.",
+      "choices": ["21", "9", "15"],
+      "answer": 0,
+      "explanation": "Al número x se le restó 6. Para deshacer esa resta, suma 6 en los dos lados. 15 + 6 = 21, así que x = 21. Si elegiste 9, le restaste 6 a 15 en vez de sumarle 6.",
+      "reviewed": false
+    },
+    {
+      "prompt": "¿Cuánto es 5x cuando x es 4?",
+      "choices": ["9", "54", "20"],
+      "answer": 2,
+      "explanation": "5x significa 5 · x. Cuando x es 4, obtienes 5 · 4 = 20. Si elegiste 54, escribiste el 5 y el 4 juntos en vez de multiplicarlos.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Resuelve x/3 = 15.",
+      "choices": ["5", "45", "18"],
+      "answer": 1,
+      "explanation": "El número x se dividió entre 3. Para deshacer esa división, multiplica los dos lados por 3. Obtienes 15 · 3 = 45, así que x = 45. Si elegiste 5, dividiste 15 entre 3 en vez de multiplicar 15 por 3.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Resuelve 3x + 6 = 30.",
+      "choices": ["8", "4", "12"],
+      "answer": 0,
+      "explanation": "A 3x se le sumó 6, así que resta 6 en los dos lados. Ahora 3x = 24. Divide los dos lados entre 3 y obtienes x = 8. Si elegiste 4, primero dividiste 30 entre 3, pero no dividiste el 6. Después, 10 − 6 te dio 4. Si elegiste 12, le sumaste 6 a 30 en vez de restarle 6.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Leila resuelve 4x + 9 = 29. La línea 1 dice 4x = 20. La línea 2 dice x = 16. Pero la ecuación inicial no es verdadera cuando x es 16. ¿Cómo puede Leila corregir el error?",
+      "choices": ["Cambiar la línea 1: sumar 9 en los dos lados de la ecuación inicial", "Cambiar la línea 2: multiplicar por 4 los dos lados de la línea 1", "Cambiar la línea 2: dividir entre 4 los dos lados de la línea 1"],
+      "answer": 2,
+      "explanation": "La línea 1 es correcta, porque 29 − 9 = 20. En la línea 2, Leila le restó 4 a 20. Pero 4x significa 4 · x, así que hay que dividir entre 4 los dos lados de 4x = 20. Obtienes 20 : 4 = 5, así que x = 5. Comprueba la solución en la ecuación inicial. 4 · 5 + 9 = 29. Si elegiste cambiar la línea 1, recuerda que el + 9 se deshace restando 9.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Resuelve 5x + 4 = 3x + 28.",
+      "choices": ["12", "3", "24"],
+      "answer": 0,
+      "explanation": "Resta 3x en los dos lados. Ahora 2x + 4 = 28. Resta 4 en los dos lados y obtienes 2x = 24. Divide los dos lados entre 2 y obtienes x = 12. Si elegiste 3, le sumaste 3x a 5x en vez de restarle 3x. Si elegiste 24, no dividiste entre 2.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Sofía tiene 55 semillas. Hace 4 filas y siembra x semillas en cada una. Al final le sobran 7 semillas. ¿Qué ecuación representa este problema?",
+      "choices": ["4x − 7 = 55", "4x + 7 = 55", "7x + 4 = 55"],
+      "answer": 1,
+      "explanation": "En 4 filas de x semillas hay 4x semillas. Suma a 4x las 7 semillas que sobran y obtienes las 55 semillas. Por eso, 4x + 7 = 55. Si elegiste 4x − 7 = 55, les restaste 7 a las semillas sembradas. Pero esas 7 semillas nunca se sembraron.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Durante los primeros 4 días, Arjun leyó el mismo número de páginas cada día. El quinto día leyó 8 páginas. En esos 5 días leyó 64 páginas en total. ¿Cuántas páginas leyó el primer día?",
+      "choices": ["56 páginas", "18 páginas", "14 páginas"],
+      "answer": 2,
+      "explanation": "x es el número de páginas que leyó el primer día. Arjun leyó x páginas en cada uno de los primeros 4 días, es decir, 4x páginas en total. Suma 8 a 4x para obtener todas las páginas. La ecuación es 4x + 8 = 64. Resta 8 en los dos lados y obtienes 4x = 56. Divide los dos lados entre 4 y obtienes x = 14. Si elegiste 56, calculaste las páginas de los primeros 4 días juntos.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "Siyavula, Mathematics Grade 8, sections 7.2, 7.3, 9.2, 9.3 and 9.5, and Mathematics Grade 9, chapter 9, Equations. From siyavula.com",
+    "Australian Mathematical Sciences Institute, Linear Equations: A guide for teachers, Years 7 to 8, June 2011, pages 1 to 9. amsi.org.au/teacher_modules",
+    "England, Department for Education, National curriculum: mathematics programmes of study, key stage 3 (used to choose what to teach). gov.uk"
+  ]
+}

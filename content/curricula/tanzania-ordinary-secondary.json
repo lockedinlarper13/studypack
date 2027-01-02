@@ -1,0 +1,17 @@
+{
+  "place": "Tanzania",
+  "country": "TZ",
+  "name": "Ordinary Secondary Education, Form I–IV",
+  "language": "en",
+  "source": "https://www.tie.go.tz/",
+  "checked": "2026-12-30",
+  "courses": [
+    { "id": "form-1-biology", "name": "Form I Biology", "packs": ["photosynthesis", "plant-and-animal-cells"] },
+    { "id": "form-1-mathematics", "name": "Form I Mathematics", "packs": ["ratio"] },
+    { "id": "form-2-mathematics", "name": "Form II Mathematics", "packs": ["quadratic-equations"] },
+    { "id": "form-2-physics", "name": "Form II Physics", "packs": ["electric-circuits"] },
+    { "id": "form-3-physics", "name": "Form III Physics", "packs": ["forces-and-motion"] },
+    { "id": "form-4-mathematics", "name": "Form IV Mathematics", "packs": ["averages-and-charts", "probability"] },
+    { "id": "form-4-physics", "name": "Form IV Physics", "packs": ["energy"] }
+  ]
+}

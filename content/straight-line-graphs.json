@@ -1,0 +1,153 @@
+{
+  "formatVersion": 2,
+  "id": "straight-line-graphs",
+  "title": "Straight-line graphs",
+  "language": "en",
+  "subject": "Maths",
+  "level": "Ages 14 to 16",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "Some rules give points that make a straight line",
+      "body": "A graph can show how two numbers are connected. We often call the numbers x and y.\n\nHere is a rule: y = 2x + 1. \"2x\" means 2 × x. So take x, multiply it by 2, and then add 1.\n\nx = 0: y = 2 × 0 + 1 = 1\nx = 1: y = 2 × 1 + 1 = 3\nx = 2: y = 2 × 2 + 1 = 5\nx = 3: y = 2 × 3 + 1 = 7\n\nEach pair of numbers is a point. We write x first and y second: (0, 1), (1, 3), (2, 5), (3, 7).\n\nTo draw the graph, you need two number lines. The x-axis goes across. The y-axis goes up. They cross at 0. For the point (2, 5), go 2 right and then 5 up. If x is negative, go left. If y is negative, go down. For (0, −2), start at 0 and go 2 down.\n\nMark all four points. They are in one straight line. Two points are enough to draw the line. A third point is a good check."
+    },
+    {
+      "heading": "The gradient tells you how steep the line is",
+      "body": "On a line, when x goes up by 1, how much does y change? The gradient tells you.\n\ngradient = change in y ÷ change in x\n\nExample: a line goes through (2, 5) and (6, 17).\nChange in y: 17 − 5 = 12.\nChange in x: 6 − 2 = 4.\nGradient: 12 ÷ 4 = 3.\n\nSo y goes up by 3 each time x goes up by 1.\n\nStart with the same point both times. Here we did \"second point minus first point\" for y and for x. If you mix the order, the sign (+ or −) is wrong.\n\nOn a straight line, the gradient is the same between any two points. This is why the line is straight. When lines on the same graph go up, a larger gradient gives a steeper line."
+    },
+    {
+      "heading": "In y = mx + c, m gives the gradient and c gives the y-intercept",
+      "body": "Many books write the rule of a straight line like this:\ny = mx + c\n\nThe number m, in front of x, is the gradient. Its sign (+ or −) is part of it. This works only when y is alone on one side. The number c tells you where the line crosses the y-axis. This number is called the y-intercept. Where the line crosses, x is 0, so y = m × 0 + c = c.\n\nExample: y = 3x − 2.\nThe gradient is 3. The y-intercept is −2, so the line crosses the y-axis at (0, −2).\n\nYou can draw it from these two numbers. Start at (0, −2). Go 1 across and 3 up, to (1, 1). Do it again, to (2, 4). Join the points.\n\nRead the rule with care. It can be in another order. In y = 4 + 2x, the gradient is 2, because 2 is in front of x. The y-intercept is 4.\n\nIn y = x + 6, x has no number and no minus sign in front. The gradient is 1. In y = 6 − x, the gradient is −1, because there is a minus sign in front of x."
+    },
+    {
+      "heading": "Lines can go up, go down or stay flat",
+      "body": "Always read a line from left to right.\n\nA positive gradient means that the line goes up.\nA negative gradient means that the line goes down.\nA gradient of 0 means that the line is flat.\n\nExample: a line goes through (1, 8) and (3, 4).\nChange in y: 4 − 8 = −4.\nChange in x: 3 − 1 = 2.\nGradient: −4 ÷ 2 = −2.\nSo y goes down by 2 each time x goes up by 1. On the same graph, a line with gradient −5 goes down more steeply than this one.\n\nA flat line has a rule such as y = 4. Here y is 4 for every x, so y does not change.\n\nA vertical line goes straight up. It has no gradient, not even 0. The change in x is 0, and you cannot divide by 0.\n\nTwo lines are parallel if they always stay the same distance apart. They never meet. Parallel lines have the same gradient. (Two different vertical lines are parallel too, but they have no gradient.) For example, y = 2x + 1 and y = 2x + 5 are parallel. They cross the y-axis at different places."
+    },
+    {
+      "heading": "You can find the rule from two points",
+      "body": "A line goes through (2, 11) and (5, 20). What is its rule?\n\nStep 1: find the gradient, m.\n(20 − 11) ÷ (5 − 2) = 9 ÷ 3 = 3.\nSo the rule is y = 3x + c.\n\nStep 2: find c. Put one of the points into the rule. In (2, 11), x is 2 and y is 11.\n11 = 3 × 2 + c\n11 = 6 + c\nc = 11 − 6 = 5.\n\nThe rule is y = 3x + 5.\n\nStep 3: check with the other point, (5, 20).\n3 × 5 + 5 = 20. This is right.\n\nBe careful: c is the y when x is 0. Do not use the y of another point as c."
+    },
+    {
+      "heading": "In real life, the gradient tells you how fast something changes",
+      "body": "A tank has 40 litres of water. A pipe lets out 5 litres each minute. Let x be the time in minutes, and let y be the water in litres.\n\ny = 40 − 5x\n\nThe y-intercept is 40. This is the water at the start, when x is 0.\nThe gradient is −5. The water goes down by 5 litres each minute.\n\nHow much water is there after 3 minutes?\ny = 40 − 5 × 3 = 40 − 15 = 25 litres.\n\nWhen is the tank empty? Then y is 0.\n0 = 40 − 5x\nAdd 5x to both sides:\n5x = 40\nx = 40 ÷ 5 = 8 minutes.\nOn the graph, this is where the line crosses the x-axis.\n\nThe rule stops being true after 8 minutes. An empty tank cannot lose more water. So always ask if an answer makes sense."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "The rule is y = 4x − 3. What is y when x is 2?",
+      "choices": [
+        "39",
+        "3",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "4x means 4 × x. So y = 4 × 2 − 3 = 8 − 3 = 5. You get 39 if you read 4x as the number 42 and take away 3. You get 3 if you add: 4 + 2 − 3.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Which point is on the line y = 2x + 3?",
+      "choices": [
+        "(1, 5)",
+        "(5, 1)",
+        "(2, 5)"
+      ],
+      "answer": 0,
+      "explanation": "Put x into the rule and see if you get y. For x = 1, y = 2 × 1 + 3 = 5, so (1, 5) is on the line. (5, 1) has the same numbers in the wrong order: x comes first. For x = 2, y is 2 × 2 + 3 = 7, not 5. You get 5 if you forget to multiply.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A line goes through (1, 4) and (5, 12). What is its gradient?",
+      "choices": [
+        "0.5",
+        "2",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "Change in y: 12 − 4 = 8. Change in x: 5 − 1 = 4. The gradient is 8 ÷ 4 = 2. You get 0.5 if you divide the wrong way, 4 ÷ 8. 8 is only the change in y. You still have to divide by the change in x.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Look at the rule y = 7 − 3x. Which sentence is right?",
+      "choices": [
+        "The gradient is 7, and the line crosses the y-axis at −3",
+        "The gradient is −3, and the line crosses the y-axis at 7",
+        "The gradient is 3, and the line crosses the y-axis at 7"
+      ],
+      "answer": 1,
+      "explanation": "The gradient is the number in front of x, with its sign. Here it is −3, so the line goes down. When x is 0, y is 7, so the line crosses the y-axis at 7. The gradient is not always the first number in the rule.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A line goes through (0, 6) and (3, 0). What is its gradient?",
+      "choices": [
+        "2",
+        "−0.5",
+        "−2"
+      ],
+      "answer": 2,
+      "explanation": "Change in y: 0 − 6 = −6. Change in x: 3 − 0 = 3. The gradient is −6 ÷ 3 = −2. From left to right, y goes from 6 down to 0, so the gradient must be negative. You get −0.5 if you divide 3 by −6.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Which line is parallel to y = 3x + 1?",
+      "choices": [
+        "y = 3x − 4",
+        "y = 4x + 1",
+        "y = 1 − 3x"
+      ],
+      "answer": 0,
+      "explanation": "Parallel lines have the same gradient. The gradient of y = 3x + 1 is 3. The rule y = 3x − 4 has 3 in front of x too. The other two lines cross the y-axis at 1, the same place as the line in the question. So they meet it there, and they are not parallel.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A line goes through (2, 7) and (4, 13). What is its rule?",
+      "choices": [
+        "y = 3x + 7",
+        "y = 3x + 1",
+        "y = 6x − 5"
+      ],
+      "answer": 1,
+      "explanation": "Gradient: (13 − 7) ÷ (4 − 2) = 6 ÷ 2 = 3. Then 7 = 3 × 2 + c, so c = 1. Check: 3 × 4 + 1 = 13. In y = 3x + 7, the 7 is the y of the first point. It is not the y when x is 0. In y = 6x − 5, the 6 is only the change in y. It gives 19 when x is 4.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Water leaves a pool. After x minutes, there are y litres in the pool, and y = 600 − 4x. What does the 4 tell you?",
+      "choices": [
+        "4 litres leave the pool each minute",
+        "The pool has 4 litres at the start",
+        "The pool is empty after 4 minutes"
+      ],
+      "answer": 0,
+      "explanation": "The gradient is −4. So y goes down by 4 each time x goes up by 1: 4 litres each minute. At the start, x is 0 and y is 600 litres. After 4 minutes there are 600 − 16 = 584 litres, so the pool is far from empty.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A candle burns down. After x hours its height is y centimetres, and y = 24 − 3x. How long does it take until nothing is left of the candle?",
+      "choices": [
+        "21 hours",
+        "72 hours",
+        "8 hours"
+      ],
+      "answer": 2,
+      "explanation": "Nothing is left when y is 0. Then 3x must be 24, so x = 24 ÷ 3 = 8 hours. Check: 24 − 3 × 8 = 0. You get 21 from 24 − 3. That is the height after 1 hour. You get 72 if you multiply 24 by 3.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Two plants grow. After x weeks, the first plant is 2x + 10 centimetres tall, and the second is 3x + 4. Which one grows faster?",
+      "choices": [
+        "The first, because it is taller at the start",
+        "The second, because its gradient is larger",
+        "Neither, because both lines go up"
+      ],
+      "answer": 1,
+      "explanation": "The gradient tells you how fast each plant grows. The first grows 2 centimetres each week, and the second grows 3. The first is taller at the start, 10 against 4, but this does not tell you the speed. Both lines go up, but the second is steeper.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "From siyavula.com: Mathematics Grade 9, chapter 7, Functions and relationships. https://www.siyavula.com/read/za/mathematics/grade-9/functions-and-relationships/07-functions-and-relationships",
+    "From siyavula.com: Mathematics Grade 10, section 6.2, Linear functions. https://www.siyavula.com/read/za/mathematics/grade-10/functions/06-functions-01",
+    "From siyavula.com: Mathematics Grade 10, section 8.3, Gradient of a line. https://www.siyavula.com/read/za/mathematics/grade-10/analytical-geometry/08-analytical-geometry-02",
+    "The Siyavula pages are under a Creative Commons Attribution License. We used their facts and wrote our own words."
+  ]
+}

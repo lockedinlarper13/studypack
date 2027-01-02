@@ -1,0 +1,12 @@
+{
+  "place": "Pakistan",
+  "country": "PK",
+  "name": "National Curriculum of Pakistan 2022-23",
+  "language": "en",
+  "source": "https://ncc.gov.pk/",
+  "checked": "2026-12-30",
+  "courses": [
+    { "id": "grade-6-science", "name": "Grade 6 Science", "packs": ["plant-and-animal-cells", "energy", "electric-circuits"] },
+    { "id": "grade-7-science", "name": "Grade 7 Science", "packs": ["photosynthesis"] }
+  ]
+}

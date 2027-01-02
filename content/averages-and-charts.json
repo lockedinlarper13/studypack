@@ -1,0 +1,166 @@
+{
+  "formatVersion": 2,
+  "id": "averages-and-charts",
+  "title": "Averages and charts",
+  "language": "en",
+  "subject": "Maths",
+  "level": "Ages 11 to 16",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "The mean shares the total equally",
+      "body": "An average is one value that tries to show what is typical, or usual, in a group. Three common averages are the mean, the median and the mode.\n\nTo find the mean:\n\n1. Add all the numbers. This gives the total.\n2. Divide the total by how many numbers there are.\n\nExample: Four friends pick mangoes. Ana picks 3, Omar picks 8, Lin picks 2 and Kofi picks 7.\n\n3 + 8 + 2 + 7 = 20\n20 ÷ 4 = 5\n\nThe mean is 5 mangoes. If the friends shared all the mangoes equally, each of them would get 5.\n\nIn daily life, the word \"average\" usually refers to the mean.\n\nYou can also use the mean to find a missing number. Multiply the mean by how many numbers there are, counting the missing one. This gives the total. Then subtract the numbers that you know.\n\nExample: There are five bags of oranges. The mean number of oranges in a bag is 8. Four of the bags hold 6, 11, 4 and 10 oranges. How many oranges are in the fifth bag?\n\n5 × 8 = 40, so the five bags hold 40 oranges together.\n6 + 11 + 4 + 10 = 31\n40 − 31 = 9\n\nThe fifth bag holds 9 oranges."
+    },
+    {
+      "heading": "Put the numbers in order to find the median",
+      "body": "The median is the middle number when the numbers are in order, from smallest to largest.\n\nExample: Five plants have 12, 5, 24, 8 and 17 leaves.\n\nFirst, put the numbers in order: 5, 8, 12, 17, 24.\n\nThe median is 12. Half of the other numbers come before it, and half come after it.\n\nNow look at the first list again. The number in the middle was 24, but 24 is the largest number. That is why you must put the numbers in order first.\n\nSometimes there are two middle numbers. This happens when the count of numbers is even. For example, a list of six numbers has two middle numbers. The median is then halfway between the two. Add them and divide by 2.\n\nExample: A sixth plant has 10 leaves.\n\nIn order: 5, 8, 10, 12, 17, 24\nThe two middle numbers are 10 and 12.\n10 + 12 = 22\n22 ÷ 2 = 11\n\nThe median is now 11. No plant has 11 leaves. The median does not have to be a number in the list.\n\nIf a number appears more than once, write it every time."
+    },
+    {
+      "heading": "One very large or very small number can change the mean and the range a lot",
+      "body": "The range is the largest number minus the smallest number. A bigger range means that these two numbers are further apart.\n\nThe range is not an average. It does not tell you what is typical. It uses only two numbers, so one very large number can make it much bigger.\n\nExample: Five students read 4, 6, 7, 8 and 10 books in a year.\n\nMean: 4 + 6 + 7 + 8 + 10 = 35, and 35 ÷ 5 = 7\nMedian: 7\nRange: 10 − 4 = 6\n\nNow imagine that the last student read 40 books, not 10. A number that is far from the others is called an outlier.\n\nMean: 4 + 6 + 7 + 8 + 40 = 65, and 65 ÷ 5 = 13\nMedian: 7\nRange: 40 − 4 = 36\n\nThe mean went up from 7 to 13, because the total includes every number. The range went up too. The median is still 7, because 7 is still in the middle.\n\nFour of the five students read fewer than 13 books. So here the median describes the group better than the mean.\n\nThe median does not always stay exactly the same. If you add an extra number to a list, the median can move. But an outlier usually changes the mean more than the median."
+    },
+    {
+      "heading": "Find the mode and the mean from a frequency table",
+      "body": "A value is what one piece of information says. It can be a number, or a word such as a colour. The same value can appear several times.\n\nThe mode is the value that appears most often.\n\nExample: Seven bags are red, blue, blue, green, blue, red and black. The mode is blue.\n\nThere can be more than one mode. In the list 4, 4, 5, 6, 6, the numbers 4 and 6 both appear twice. The modes are 4 and 6. If every value appears the same number of times, we can say that there is no mode.\n\nThe frequency of a value is how many times it appears. A frequency table lists each value with its frequency.\n\nExample: Ten students say how many languages they speak. Each line below is one row of the table.\n\n1 language: 2 students\n2 languages: 5 students\n3 languages: 2 students\n4 languages: 1 student\n\nThe mode is 2 languages. It is not 5. The 5 is the frequency, so it tells you how many students gave that answer.\n\nThe table is a short way to write this list: 1, 1, 2, 2, 2, 2, 2, 3, 3, 4. So to find the total, multiply each value by its frequency. Then add.\n\n1 × 2 = 2\n2 × 5 = 10\n3 × 2 = 6\n4 × 1 = 4\n2 + 10 + 6 + 4 = 22\n\nTo find how many numbers are in the list, add the frequencies: 2 + 5 + 2 + 1 = 10. This is one number for each student.\n\nSo the mean is 22 ÷ 10 = 2.2 languages. The mean does not have to be a whole number. Nobody speaks 2.2 languages, but 2.2 describes the group.\n\nDo not divide by 4, the number of rows. That gives 22 ÷ 4 = 5.5. This cannot be the mean, because no student speaks more than 4 languages."
+    },
+    {
+      "heading": "Read the scale on bar charts and line graphs",
+      "body": "A bar chart compares separate groups. Each group has its own bar. The scale is the line of numbers next to the bars. It tells you how much each bar shows.\n\nExample: A bar chart shows how people cross a bridge in one hour. The scale has marks at 0, 20, 40 and 60.\n\nThe bar for walking reaches 60, so 60 people walked.\nThe bar for cars reaches 40, so 40 people came by car.\nThe bar for bicycles ends halfway between 20 and 40, so 30 people cycled.\n\nHere each bar counts people, so the tallest bar shows the mode. The mode is walking. It is not 60. If the bars show something else, such as the heights of trees, the tallest bar only shows the largest one.\n\nThe scale of a bar chart should start at 0. If it does not, a small difference can look big.\n\nExample: Museum A has 110 visitors and museum B has 120. The scale starts at 100, so you see only the part of each bar above 100. You see 10 for museum A and 20 for museum B.\n\nThe bar for museum B looks twice as tall. But museum B has only 10 more visitors. Read the numbers, not just the height of the bars.\n\nA line graph shows how something changes over time. Time is marked along the bottom. The scale for the measurements is at the side. Each measurement is a point, and lines join the points.\n\nExample: A candle burns for two hours. Then it stops burning. A line graph shows the height of the candle in centimetres (cm).\n\nAt the start: 20 cm\nAfter 1 hour: 17 cm\nAfter 2 hours: 14 cm\nAfter 3 hours: 14 cm\n\nThe line goes down for two hours, because the candle gets shorter. Then the line is flat (horizontal). A flat line means no change. The candle is still 14 cm tall.\n\nThe scale of a line graph can start above 0. This can make small changes look big, so read the numbers here too."
+    },
+    {
+      "heading": "A pie chart shows the parts of one whole",
+      "body": "A pie chart is a circle cut into slices. The full circle is one whole, such as a group of people. Each slice is one part of it.\n\nPercent means \"out of 100\". Its sign is %. The full circle is 100%.\n\nTo write a part as a percentage, multiply the part by 100. Then divide by the whole.\n\nExample: 20 students choose one club each.\n\nMusic: 10 students. 10 × 100 ÷ 20 = 50, so 50%.\nChess: 5 students. 5 × 100 ÷ 20 = 25, so 25%.\nArt: 3 students. 3 × 100 ÷ 20 = 15, so 15%.\nDance: 2 students. 2 × 100 ÷ 20 = 10, so 10%.\n\nCheck: 50 + 25 + 15 + 10 = 100\n\nThe slice for music is half of the circle. The slice for chess is a quarter.\n\nInside one pie chart, a bigger slice means a bigger amount. Here it means more students. When you compare two pie charts, this is not always true.\n\nExample: A second group has 200 students, and 20% of them choose music. To change a percentage back to a number, multiply the whole by the number before the % sign. Then divide by 100.\n\n200 × 20 ÷ 100 = 40 students\n\nDraw both pie charts the same size. The music slice is bigger in the first one, because 50% is more than 20%. But only 10 students chose music there. In the second group, 40 students chose it. A slice shows a part of its own group, not a number of people.\n\nHow to choose a chart:\n\nTo compare separate groups, use a bar chart.\nTo show change over time, use a line graph.\nTo show the parts of one whole, use a pie chart.\n\nA pie chart works best with five parts or fewer. But if the parts are almost the same size, a bar chart is easier to read."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Six houses have this many windows: 4, 10, 6, 10, 2, 8. What is the median number of windows?",
+      "choices": [
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "In order, the numbers are 2, 4, 6, 8, 10, 10. The two middle numbers are 6 and 8, and halfway between them is 7. If you chose 8, you may have used the middle of the list before you put it in order. If you chose 6, you may have written 10 only once.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Four parcels have a mean mass of 6 kilograms (kg). Three of them are 5 kg, 2 kg and 8 kg. What is the mass of the fourth parcel?",
+      "choices": [
+        "5 kg",
+        "6 kg",
+        "9 kg"
+      ],
+      "answer": 2,
+      "explanation": "The mean is 6 kg, so the four parcels together are 4 × 6 = 24 kg. The three known parcels are 5 + 2 + 8 = 15 kg. So the fourth parcel is 24 − 15 = 9 kg. If you chose 5 kg, you found the mean of the three known parcels. If you chose 6 kg, you gave the mean, but each parcel can be more or less than the mean.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Two groups take the same quiz. The mean score is 30 in both groups. The range is 5 in group A and 20 in group B. What does this tell you?",
+      "choices": [
+        "The highest and lowest scores are further apart in group B.",
+        "The scores in group B are higher on average than in group A.",
+        "There are more students in group B than in group A."
+      ],
+      "answer": 0,
+      "explanation": "The range is the highest score minus the lowest score. A bigger range means that these two scores are further apart. The range is not an average, so it does not show that group B did better. Both means are 30. The range does not count the students either.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Five buses carry 20, 22, 25, 27 and 31 people. Then the bus with 20 people carries only 5. The other buses do not change. What happens to the mean and the median?",
+      "choices": [
+        "The median goes down and the mean stays the same.",
+        "The mean goes down and the median also goes down.",
+        "The mean goes down and the median stays the same."
+      ],
+      "answer": 2,
+      "explanation": "The total goes from 125 to 110. So the mean goes down from 125 ÷ 5 = 25 to 110 ÷ 5 = 22. In order, the numbers are now 5, 22, 25, 27, 31. The middle number is still 25, so the median stays the same. If you said the median goes down, look at the middle of the new list. The smallest number changed, but the middle number did not. If you said the mean stays the same, remember that the total includes every number.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Dina counts the pencils in some boxes. 11 boxes have 4 pencils each, 3 boxes have 5 pencils each and 9 boxes have 6 pencils each. What is the mode of the number of pencils in a box?",
+      "choices": [
+        "4",
+        "6",
+        "11"
+      ],
+      "answer": 0,
+      "explanation": "More boxes have 4 pencils than any other number, so the mode is 4. If you chose 11, you gave the frequency. It counts the boxes, not the pencils. If you chose 6, you gave the largest number of pencils in a box. The mode is the number that appears most often.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A frequency table shows the eggs in some nests. 6 nests have 1 egg each, 3 nests have 2 eggs each and 1 nest has 3 eggs. What is the mean number of eggs in a nest?",
+      "choices": [
+        "1.5",
+        "2",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "Multiply each number of eggs by its frequency: 1 × 6 = 6, 2 × 3 = 6 and 3 × 1 = 3. The total is 6 + 6 + 3 = 15 eggs. There are 6 + 3 + 1 = 10 nests. So the mean is 15 ÷ 10 = 1.5 eggs. If you chose 5, you divided by 3, the number of rows. But no nest has more than 3 eggs. If you chose 2, you found the mean of 1, 2 and 3 and did not use the frequencies.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Which of these is best shown in a pie chart?",
+      "choices": [
+        "How the mass of a baby changes in one year",
+        "How tall five different mountains are",
+        "How one farm divides its land between four crops"
+      ],
+      "answer": 2,
+      "explanation": "The land for each crop is one part of the whole farm. Together the four parts make 100%, so a pie chart fits. The mass of a baby changes over time, so a line graph fits. The mountains are separate things to compare, so a bar chart fits. Their heights are not parts of one whole.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A bar chart shows that shop A sold 210 books and shop B sold 230 books. The scale starts at 200, so bar B looks three times as tall as bar A. Which sentence is true?",
+      "choices": [
+        "Shop B sold 30 more books than shop A.",
+        "Shop B sold 20 more books than shop A.",
+        "Shop B sold three times as many books as shop A."
+      ],
+      "answer": 1,
+      "explanation": "230 − 210 = 20, so shop B sold 20 more books. The scale starts at 200, so you see only 10 of bar A and 30 of bar B. That is why bar B looks three times as tall. If you chose 30 more, you used the part of bar B that you can see. If you chose three times as many, you compared the heights and not the numbers.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Eva weighs the rice in a bag every evening and draws a line graph. The line is flat at 8 kilograms (kg) from Tuesday to Wednesday. What does this show?",
+      "choices": [
+        "The bag was empty on both evenings.",
+        "The bag held the same amount on both evenings.",
+        "The bag lost 8 kg of rice between the evenings."
+      ],
+      "answer": 1,
+      "explanation": "A flat line means no change. The bag held 8 kg of rice on both evenings. If the bag were empty, the line would be at 0, not at 8. If the bag lost rice, the line would go down. The 8 kg is the amount in the bag, not a change.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Group A has 20 people, and 8 of them choose tea. Group B has 40 people, and 8 of them choose tea. Each group draws a pie chart, and the two circles are the same size. Which sentence is true?",
+      "choices": [
+        "Group A has the bigger tea slice.",
+        "Group B has the bigger tea slice.",
+        "The two tea slices are the same size."
+      ],
+      "answer": 0,
+      "explanation": "In group A, 8 × 100 ÷ 20 = 40, so the slice is 40%. In group B, 8 × 100 ÷ 40 = 20, so the slice is 20%. The slice is bigger in group A, even though 8 people chose tea in both groups. If you chose the same size, you compared the number of people. If you chose group B, you looked at the size of the whole group. A slice shows the part of its own group.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "Department for Education (England), Mathematics guidance: Key Stage 3, 2021, Statistical representations and measures, pages 170 to 174, Statistical analysis, pages 177 to 182, and glossary, pages 287, 288 and 290. https://assets.publishing.service.gov.uk/media/621629ac8fa8f5490d52ee78/KS3_NonStatutory_Guidance_Sept_2021_FINAL_NCETM.pdf",
+    "From siyavula.com: Siyavula, Mathematics Grade 8, section 18.3, Organise data. https://www.siyavula.com/read/za/mathematics/grade-8/collect-organise-and-summarise-data/18-collect-organise-and-summarise-data-03",
+    "From siyavula.com: Siyavula, Mathematics Grade 8, section 18.4, Summarise data. https://www.siyavula.com/read/za/mathematics/grade-8/collect-organise-and-summarise-data/18-collect-organise-and-summarise-data-04",
+    "From siyavula.com: Siyavula, Mathematics Grade 8, section 19.2, Bar graphs. https://www.siyavula.com/read/za/mathematics/grade-8/represent-data/19-represent-data-02",
+    "From siyavula.com: Siyavula, Mathematics Grade 8, section 19.3, Pie charts. https://www.siyavula.com/read/za/mathematics/grade-8/represent-data/19-represent-data-03",
+    "From siyavula.com: Siyavula, Mathematics Grade 8, section 19.5, Broken-line graphs. https://www.siyavula.com/read/za/mathematics/grade-8/represent-data/19-represent-data-05",
+    "From siyavula.com: Siyavula, Mathematics Grade 8, section 20.3, Analyse data. https://www.siyavula.com/read/za/mathematics/grade-8/interpret-analyse-and-report-data/20-interpret-analyse-and-report-data-03",
+    "From siyavula.com: Siyavula, Mathematics Grade 8, section 13.4, Calculations using percentages. https://www.siyavula.com/read/za/mathematics/grade-8/fractions/13-fractions-04",
+    "From siyavula.com: Siyavula, Mathematics Grade 10, section 10.2, Measures of central tendency. https://www.siyavula.com/read/za/mathematics/grade-10/statistics/10-statistics-01",
+    "From siyavula.com: Siyavula, Mathematics Grade 10, section 10.3, Grouping data. https://www.siyavula.com/read/za/mathematics/grade-10/statistics/10-statistics-02",
+    "From siyavula.com: Siyavula, Mathematics Grade 10, section 10.4, Measures of dispersion. https://www.siyavula.com/read/za/mathematics/grade-10/statistics/10-statistics-03",
+    "UK Government Analysis Function, Data visualisation: charts, sections on bar charts, line charts and pie charts. https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/",
+    "National Institute of Standards and Technology (US), e-Handbook of Statistical Methods, section 1.3.5.1, Measures of Location. https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm",
+    "National Center for Education Statistics (US), Kids' Zone, Create a Graph Tutorial, Learning Line Graphs. https://nces.ed.gov/nceskids/help/user_guide/graph/line.asp",
+    "Australian Mathematical Sciences Institute, Data investigation and interpretation, Year 7, Exploring and interpreting quantitative data: mean and median. https://amsi.org.au/teacher_modules/Data_Investigation_and_interpretation7.html",
+    "The Siyavula pages are under a Creative Commons Attribution License. We used their facts and wrote our own words.",
+    "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+}

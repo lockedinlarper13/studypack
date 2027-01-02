@@ -1,0 +1,165 @@
+{
+  "formatVersion": 2,
+  "id": "atoms-and-periodic-table-es",
+  "translationOf": "atoms-and-periodic-table",
+  "title": "Los átomos y la tabla periódica",
+  "language": "es",
+  "subject": "Química",
+  "level": "De 14 a 16 años",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "Un átomo tiene un núcleo diminuto y electrones a su alrededor",
+      "body": "Todos los objetos están formados por átomos. Un átomo es demasiado pequeño para verlo a simple vista.\n\nEl centro de un átomo se llama núcleo. No es lo mismo que el núcleo de una célula. En el núcleo de un átomo hay dos tipos de partículas: protones y neutrones. El átomo de hidrógeno más común es una excepción, porque no tiene neutrones. Los electrones son un tercer tipo de partícula. Están alrededor del núcleo.\n\nLa carga es una propiedad eléctrica. Puede ser positiva (+) o negativa (−). Si hay la misma cantidad de carga positiva que de carga negativa, las dos se compensan y el total es 0.\n\nProtón: está en el núcleo. Su carga es +1. Su masa es aproximadamente 1.\nNeutrón: está en el núcleo. No tiene carga. Su masa es aproximadamente 1.\nElectrón: está alrededor del núcleo. Su carga es −1. Su masa es casi 0.\n\nEstos números sirven para comparar las masas. En esta escala, la masa de un protón es aproximadamente 1. Harían falta más de 1800 electrones para igualar la masa de un solo protón. Por eso, casi toda la masa de un átomo está en su núcleo.\n\nPero el núcleo es muy pequeño. El ancho del átomo entero es aproximadamente de 10000 (diez mil) a 100000 (cien mil) veces el ancho del núcleo, según el átomo. Imagina que el núcleo es una bola de 1 centímetro de ancho. Entonces el átomo tendría al menos 100 metros de ancho. Una cosa pequeña puede tener la mayor parte de la masa."
+    },
+    {
+      "heading": "El número de protones indica qué elemento es",
+      "body": "Un elemento es una sustancia en la que todos los átomos tienen el mismo número de protones. El oro, el oxígeno y el carbono son elementos. Los átomos de elementos distintos tienen distinto número de protones.\n\nEl número atómico es el número de protones. Todo átomo con 13 protones es aluminio. Un átomo con 14 protones no es aluminio. Es silicio.\n\nEl número másico (o número de masa) es el número de protones y neutrones juntos. Los electrones no se cuentan, porque no están en el núcleo y su masa es muy pequeña.\n\nPor eso, puedes hallar el número de neutrones con una resta.\nneutrones = número másico − número atómico\n\nPiensa en un átomo de aluminio. Su número atómico es 13 y su número másico es 27.\nProtones: 13.\nNeutrones: 27 − 13 = 14.\nComprueba el resultado. 13 + 14 = 27.\n\nEl número másico no es el número de neutrones. El número másico ya incluye los protones, así que tienes que restar los protones.\n\n¿Cuántos electrones tiene este átomo? La carga total de un átomo es 0, así que sus electrones deben compensar a sus protones. Hay 13 protones, así que hay 13 electrones. En total, +13 y −13 suman 0."
+    },
+    {
+      "heading": "Los iones tienen carga, y los isótopos tienen distinto número de neutrones",
+      "body": "Un átomo puede perder o ganar electrones. Entonces tiene carga y lo llamamos ion. El núcleo no cambia. Por eso, sigue siendo el mismo elemento.\n\nUn átomo de magnesio tiene 12 protones y 12 electrones. Los átomos pueden reaccionar. Esto significa que los átomos se separan y se unen de otra manera, y se forma una sustancia nueva. Cuando un átomo de magnesio reacciona, puede perder 2 electrones.\nProtones: 12, que dan +12.\nElectrones: 10, que dan −10.\nCarga del ion: +2. También se escribe 2+.\nEl átomo perdió algo, pero ahora su carga es positiva. Esto ocurre porque perdió electrones, y los electrones son negativos.\n\nUn átomo de oxígeno tiene 8 protones y 8 electrones. Puede ganar 2 electrones. Entonces tiene +8 y −10, así que la carga del ion es −2.\n\nLos isótopos son otra cosa. Son átomos de un mismo elemento con distinto número de neutrones. El número de protones es el mismo. El magnesio natural tiene tres isótopos.\nEl isótopo de número másico 24 tiene 12 protones y 12 neutrones.\nEl isótopo de número másico 25 tiene 12 protones y 13 neutrones.\nEl isótopo de número másico 26 tiene 12 protones y 14 neutrones.\nLos tres son magnesio, y reaccionan casi exactamente de la misma manera.\n\nLas tablas impresas de los elementos muestran a menudo una masa con decimales, por ejemplo, 24,3 para el magnesio. En algunos países se usa el punto, y se escribe 24.3. El número 24,3 es una media (o promedio). En esa media, los isótopos comunes cuentan más que los poco comunes. La mayoría de los átomos de magnesio tienen número másico 24. Ningún átomo tiene 24,3 partículas en su núcleo. El número másico de un átomo es siempre un número entero."
+    },
+    {
+      "heading": "Los electrones llenan las capas, empezando cerca del núcleo",
+      "body": "Este es un modelo sencillo. Los electrones están en varias zonas, una alrededor de otra, con el núcleo en el centro. Estas zonas se llaman capas (o niveles). La primera capa es la más cercana al núcleo, y es la primera que se llena.\n\nEn la capa 1 caben hasta 2 electrones.\nEn la capa 2 caben hasta 8 electrones.\nCuando la capa 3 ya tiene 8 electrones, los 2 siguientes van a la capa 4.\n\nUn átomo de fósforo tiene 15 electrones. Pon 2 en la capa 1. Quedan 13. Pon 8 en la capa 2. Quedan 5, que van a la capa 3. Escribimos 2, 8, 5. Cada número corresponde a una capa. Las comas separan las capas. No son comas decimales.\nComprueba el resultado. 2 + 8 + 5 = 15.\n\nUn átomo de calcio tiene 20 electrones. Escribimos 2, 8, 8, 2.\n\nLos electrones de la última capa ocupada son los electrones externos (o electrones de valencia). El fósforo tiene 5 electrones externos. El calcio tiene 2.\n\nEste modelo tiene límites. El patrón 2, 8, 8 sirve para los números atómicos del 1 al 20. Después, el patrón no es tan sencillo. Además, una capa no es un camino. Los planetas se mueven por caminos fijos alrededor del Sol. Los electrones no siguen caminos fijos alrededor del núcleo. Los científicos describen un espacio alrededor del núcleo donde se pueden encontrar los electrones. Llaman nube a ese espacio."
+    },
+    {
+      "heading": "La tabla periódica pone los elementos en orden",
+      "body": "La tabla periódica es un cuadro con todos los elementos. Están en orden de número atómico. Empieza por arriba. Avanza de izquierda a derecha y después baja a la fila siguiente.\n\nUna fila se llama período. Hay 7 períodos. Muchas tablas también tienen dos filas largas debajo de las demás. El lugar de esas dos filas está dentro de la tabla, pero se ponen debajo para que la tabla no sea tan ancha.\nUna columna, de arriba abajo, se llama grupo. Hay 18 grupos. Algunas tablas dan otros números a los grupos.\n\nEstos son los primeros 20 elementos, en orden.\nPeríodo 1: hidrógeno, helio.\nPeríodo 2: litio, berilio, boro, carbono, nitrógeno, oxígeno, flúor, neón.\nPeríodo 3: sodio, magnesio, aluminio, silicio, fósforo, azufre, cloro, argón.\nEl período 4 empieza con el potasio y el calcio.\n\nLas capas te ayudan a encontrar un elemento. Esto sirve para los números atómicos del 1 al 20.\nEl número de capas ocupadas es igual al número del período.\nLos elementos del mismo grupo tienen el mismo número de electrones externos. El helio es una excepción. Tiene 2 electrones externos, pero está en el grupo 18, donde los demás tienen 8.\n\nEl nitrógeno tiene 2 electrones en la capa 1 y 5 en la capa 2. Escribimos 2, 5. Tiene dos capas ocupadas, así que está en el período 2.\nEl fósforo tiene 2 electrones en la capa 1, 8 en la capa 2 y 5 en la capa 3. Escribimos 2, 8, 5. Tiene tres capas ocupadas, así que está en el período 3.\nLos dos tienen 5 electrones externos, así que están en el mismo grupo. El fósforo está justo debajo del nitrógeno.\n\nLos metales ocupan la mayor parte de la tabla. La mayoría de los no metales están arriba a la derecha. Entre los metales y los no metales hay unos pocos elementos. En parte se parecen a los metales, y en parte a los no metales. El hidrógeno es un caso especial. Generalmente está a la izquierda, en el grupo 1, pero es un no metal."
+    },
+    {
+      "heading": "Los elementos de un mismo grupo reaccionan a menudo de forma parecida",
+      "body": "Cuando los átomos reaccionan, son sobre todo los electrones externos los que cambian de lugar o se comparten. Por eso, los elementos con el mismo número de electrones externos reaccionan a menudo de forma parecida. Esto se ve mejor en los lados izquierdo y derecho de la tabla. En el centro hay más excepciones.\n\nMira cómo se reparten los electrones de tres metales del grupo 1.\nLitio: 2, 1.\nSodio: 2, 8, 1.\nPotasio: 2, 8, 8, 1.\nCada uno tiene 1 electrón externo. Los tres reaccionan con el agua y producen los mismos tipos de sustancias nuevas. Pero la reacción es cada vez más fuerte a medida que bajas por el grupo. Hacia abajo, los átomos son más grandes, y es más fácil quitarles el electrón externo. Estas reacciones pueden causar una explosión. Por eso, nunca intentes hacer estas reacciones.\n\nAhora mira el grupo 18, el de los gases nobles.\nHelio: 2.\nNeón: 2, 8.\nArgón: 2, 8, 8.\nEl helio tiene llena la primera capa. El neón y el argón tienen 8 electrones externos. Estas distribuciones de los electrones son muy estables. Esto significa que los átomos no pierden, ni ganan, ni comparten electrones fácilmente. Por eso, los gases nobles reaccionan muy poco.\n\nPuedes usar la tabla para predecir. Imagina que sabes cómo reacciona un elemento de un grupo. Entonces, a menudo puedes predecir bastante bien cómo reacciona el elemento que está debajo. Es solo una predicción, así que los científicos la ponen a prueba de todos modos."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Casi toda la masa de un átomo está en su núcleo. Ravi dice: «Entonces el núcleo debe de ser casi tan ancho como el átomo». ¿Cuál es la mejor respuesta para Ravi?",
+      "choices": [
+        "Ravi tiene razón, porque una cosa pesada tiene que ser grande.",
+        "Ravi se equivoca, porque una cosa pequeña puede tener la mayor parte de la masa.",
+        "Ravi se equivoca, porque los electrones tienen la mayor parte de la masa."
+      ],
+      "answer": 1,
+      "explanation": "La masa y el tamaño son cosas distintas. Los protones y los neutrones son mucho más pesados que los electrones, así que el núcleo tiene casi toda la masa. Pero el ancho del átomo es aproximadamente de 10000 a 100000 veces el ancho de su núcleo. La mayor parte del átomo es el espacio que hay alrededor del núcleo, donde están los electrones. Los electrones casi no tienen masa.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un átomo de plata tiene número atómico 47 y número másico 109. ¿Cuántos neutrones tiene?",
+      "choices": [
+        "62",
+        "109",
+        "156"
+      ],
+      "answer": 0,
+      "explanation": "El número másico cuenta los protones y los neutrones juntos. Resta los 47 protones. 109 − 47 = 62. El número másico, 109, no cuenta únicamente los neutrones. El número 156 sale de sumar 109 y 47, y así los protones se cuentan dos veces.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un átomo tiene 7 protones, 8 neutrones y 7 electrones. El número atómico del nitrógeno es 7, el del oxígeno es 8 y el del fósforo es 15. ¿Qué elemento es?",
+      "choices": [
+        "Oxígeno",
+        "Fósforo",
+        "Nitrógeno"
+      ],
+      "answer": 2,
+      "explanation": "Solo el número de protones indica qué elemento es. Hay 7 protones, así que es nitrógeno. Los 8 neutrones no lo convierten en oxígeno. El número 15 es el número másico, porque 7 + 8 = 15. No es el número atómico, así que este átomo no es fósforo.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un átomo o un ion tiene 16 protones, 16 neutrones y 18 electrones. ¿Cuál es su carga?",
+      "choices": [
+        "+2",
+        "0",
+        "−2"
+      ],
+      "answer": 2,
+      "explanation": "Los protones dan +16 y los electrones dan −18. En total, la carga es −2. Si hay más electrones que protones, la carga es negativa, porque los electrones son negativos. Los neutrones no tienen carga. Por eso, tener el mismo número de protones que de neutrones no hace que la carga sea 0.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un átomo de calcio tiene 20 protones, 20 neutrones y 20 electrones. ¿Cuál de estos es otro isótopo del calcio?",
+      "choices": [
+        "20 protones, 24 neutrones, 20 electrones",
+        "20 protones, 20 neutrones, 18 electrones",
+        "19 protones, 20 neutrones, 19 electrones"
+      ],
+      "answer": 0,
+      "explanation": "Los isótopos tienen el mismo número de protones y distinto número de neutrones. Con 18 electrones, el átomo ha perdido 2 electrones. Es un ion con el mismo número de neutrones, no otro isótopo. Con 19 protones, es un elemento distinto.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un átomo tiene 14 electrones. ¿Cómo se reparten en sus capas? Los números van en orden: capa 1, capa 2 y, si hace falta, capa 3.",
+      "choices": [
+        "8, 6",
+        "2, 8, 4",
+        "2, 12"
+      ],
+      "answer": 1,
+      "explanation": "En la capa 1 solo caben 2, así que quedan 12. En la capa 2 solo caben 8, así que quedan 4 para la capa 3. Comprueba el resultado. 2 + 8 + 4 = 14. La respuesta «8, 6» pone demasiados electrones en la capa 1. La respuesta «2, 12» pone demasiados electrones en la capa 2.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Los electrones de un átomo tienen la distribución 2, 6. Es decir, hay 2 en la capa 1 y 6 en la capa 2. ¿Qué otro átomo está en el mismo grupo?",
+      "choices": [
+        "Un átomo con la distribución 2, 7",
+        "Un átomo con la distribución 2, 8",
+        "Un átomo con la distribución 2, 8, 6"
+      ],
+      "answer": 2,
+      "explanation": "Los átomos del mismo grupo generalmente tienen el mismo número de electrones externos. Aquí ese número es 6, así que la respuesta correcta es «2, 8, 6». El átomo con la distribución 2, 7 tiene el mismo número de capas, así que está en el mismo período. El átomo con la distribución 2, 8 tiene 8 electrones externos. Sumar 2 y 6 para obtener 8 no indica cuál es el grupo.",
+      "reviewed": false
+    },
+    {
+      "prompt": "El rubidio está justo debajo del potasio en el grupo 1. ¿Qué esperas que ocurra si el rubidio toca el agua?",
+      "choices": [
+        "Una reacción más fuerte que la del potasio.",
+        "Una reacción más débil que la del potasio.",
+        "Ninguna reacción, porque sus átomos son demasiado grandes."
+      ],
+      "answer": 0,
+      "explanation": "En el grupo 1, la reacción con el agua es cada vez más fuerte a medida que bajas. El rubidio también tiene 1 electrón externo, así que reacciona de forma parecida. Sus átomos son más grandes, y por eso es más fácil quitarles el electrón externo, no más difícil. Así que la reacción debería ser más fuerte. Puede causar una explosión. Por eso, nunca intentes hacerla.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una tabla impresa muestra 63,5 para el cobre. ¿Qué indica este número?",
+      "choices": [
+        "Todos los átomos de cobre tienen 63,5 partículas en su núcleo.",
+        "Los átomos de cobre tienen una masa media (o promedio) de 63,5.",
+        "Un átomo de cobre tiene 63,5 protones en su núcleo."
+      ],
+      "answer": 1,
+      "explanation": "El cobre tiene isótopos con distintos números másicos. La tabla muestra una media (o promedio). En esa media cuentan más los isótopos comunes. Un promedio puede tener decimales. No puede haber medio protón ni medio neutrón. Por eso, el número másico de un átomo es siempre un número entero.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Las tablas periódicas muestran una masa de 58,9 para el cobalto y de 58,7 para el níquel. Pero el cobalto está antes que el níquel. ¿Por qué?",
+      "choices": [
+        "La tabla está en orden de masa, y esto es un error.",
+        "La tabla está en orden de número de protones, y el cobalto tiene menos.",
+        "La tabla está en orden de número de neutrones, y el cobalto tiene menos."
+      ],
+      "answer": 1,
+      "explanation": "La tabla está en orden de número atómico, que es el número de protones. El cobalto tiene 27 protones y el níquel tiene 28, así que el cobalto está primero. La masa también suele aumentar a lo largo de la tabla, pero no siempre. Ni los neutrones ni la masa deciden el orden.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "From siyavula.com: Physical Sciences Grade 10, section 4.4, Structure of the atom. https://www.siyavula.com/read/za/physical-sciences/grade-10/the-atom/04-the-atom-04 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 4.5, Isotopes. https://www.siyavula.com/read/za/physical-sciences/grade-10/the-atom/04-the-atom-05 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 4.6, Electronic configuration. https://www.siyavula.com/read/za/physical-sciences/grade-10/the-atom/04-the-atom-06 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 5.1, The arrangement of the elements. https://www.siyavula.com/read/za/physical-sciences/grade-10/the-periodic-table/05-the-periodic-table-01 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 5.2, Chemical properties of the groups. https://www.siyavula.com/read/za/physical-sciences/grade-10/the-periodic-table/05-the-periodic-table-02 (CC BY 3.0)",
+    "From siyavula.com: Natural Sciences Grade 8, chapter 5, Atoms. https://www.siyavula.com/read/za/natural-sciences/grade-8/atoms/05-atoms (CC BY 3.0)",
+    "From siyavula.com: Natural Sciences Grade 9, chapter 7, Compounds, parts on the Periodic Table and the alkali metals. https://www.siyavula.com/read/za/natural-sciences/grade-9/compounds/07-compounds (CC BY 3.0)",
+    "From siyavula.com: Natural Sciences Grade 9, section 17.1, What is resistance?, part on electric charge. https://www.siyavula.com/read/za/natural-sciences/grade-9/resistance/17-resistance (CC BY 3.0)",
+    "U.S. Department of Energy, Fundamentals Handbook: Chemistry, volume 1, DOE-HDBK-1015/1-93, PDF pages 25, 36, 38 to 40, 42 and 43. https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1015-93_VOL1.pdf",
+    "U.S. Department of Energy, Fundamentals Handbook: Nuclear Physics and Reactor Theory, volume 1, DOE-HDBK-1019/1-93, PDF pages 28, 30 and 31. https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1019-93_VOL1.pdf",
+    "U.S. Department of Energy, DOE Explains...Nuclei. https://www.energy.gov/science/doe-explainsnuclei",
+    "National Institute of Standards and Technology (NIST), Atomic Weights and Isotopic Compositions for All Elements. https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ele=&ascii=html&isotype=some",
+    "National Institute of Standards and Technology (NIST), Atomic Spectra Database, Ground States and Ionization Energies, hydrogen to scandium. https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=H-Sc+I&submit=Retrieve+Data&units=1&format=1&order=0&at_num_out=on&sp_name_out=on&ion_charge_out=on&el_name_out=on&seq_out=on&shells_out=on&level_out=on&ion_conf_out=on&e_out=0&unc_out=on&biblio=on",
+    "National Institute of Standards and Technology (NIST), Proton-electron mass ratio, 2022 CODATA value. https://physics.nist.gov/cgi-bin/cuu/Value?mpsme",
+    "The Siyavula pages are under a Creative Commons Attribution License. We used their facts and wrote our own words."
+  ]
+}

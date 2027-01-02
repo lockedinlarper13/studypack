@@ -1,0 +1,98 @@
+{
+  "formatVersion": 2,
+  "id": "how-to-study-it",
+  "translationOf": "how-to-study",
+  "title": "Come studiare per ricordare",
+  "language": "it",
+  "subject": "Metodo di studio",
+  "level": "Dai 13 anni in su",
+  "edition": 2,
+  "lesson": [
+    {
+      "heading": "Rileggere non basta",
+      "body": "Molti studenti studiano rileggendo gli appunti più volte. È facile da fare, e presto la pagina ti sembra familiare, cioè già conosciuta.\n\nMa se una pagina ti sembra familiare, non vuol dire che la ricordi. Quello che impari rileggendo potrebbe non durare.\n\nEvidenziare le frasi con un colore ha lo stesso problema. Può essere un inizio, ma devi fare di più.\n\nEsempio: Kofi legge una pagina tre volte e si sente pronto. Poi chiude il libro. Non riesce a spiegare l'idea principale."
+    },
+    {
+      "heading": "Mettiti alla prova senza guardare",
+      "body": "Chiudi gli appunti e prova a ricordare che cosa dicono. Questo si chiama autoverifica.\n\nRichiamare alla mente una risposta ti aiuta a ricordarla più avanti.\n\nL'autoverifica funziona meglio quando richiami tu la risposta dalla memoria. Se un quiz ti dà delle risposte tra cui scegliere, prova a rispondere prima di guardarle.\n\nEsempio: Mei studia le parti del fiore. Copre gli appunti. Scrive tutte le parti che riesce a ricordare. Poi scopre gli appunti e confronta."
+    },
+    {
+      "heading": "Controlla le tue risposte",
+      "body": "Dopo ogni autoverifica, controlla sempre le tue risposte. Se non lo fai, un errore può restarti in mente.\n\nUna risposta sbagliata è utile. Ti mostra che cosa devi studiare ancora.\n\nEsempio: Mei prepara 10 cartoncini. Su ogni cartoncino c'è una domanda davanti e la risposta dietro.\n\n1. Legge la domanda e dice la risposta.\n2. Gira il cartoncino per controllare.\n3. Se la risposta è corretta, mette da parte il cartoncino.\n4. Se la risposta è sbagliata, mette il cartoncino in fondo al mazzo.\n\nContinua finché non ha risposto correttamente a tutte le domande. Un altro giorno rifà tutto."
+    },
+    {
+      "heading": "Distribuisci lo studio su più giorni",
+      "body": "Studiare tutto in una sola lunga sessione, poco prima di una verifica, si chiama studiare all'ultimo momento. Studiare in sessioni più brevi, in giorni diversi, si chiama studio distribuito.\n\nLo studio distribuito ti aiuta a ricordare più a lungo, anche se il tempo totale è lo stesso.\n\nEsempio: Yara ha in tutto 2 ore di studio per preparare una verifica.\n\nAll'ultimo momento: 2 ore la sera prima.\nStudio distribuito: 30 minuti al giorno, in 4 giorni diversi.\n\nCiascun piano richiede in tutto 2 ore. Lo studio distribuito aiuterà Yara a ricordare più a lungo."
+    },
+    {
+      "heading": "Dimenticare un po' è normale",
+      "body": "Quando torni su un argomento dopo qualche giorno, ne avrai dimenticato una parte. Può essere spiacevole, ma non è un fallimento.\n\nImparare di nuovo una cosa è più facile che impararla la prima volta. Dopo, la dimentichi più lentamente.\n\nStudiare all'ultimo momento sembra più facile, perché hai ancora gli appunti freschi in mente. Spesso questa sensazione non dura.\n\nEsempio: lunedì Kofi impara 10 parole nuove. Venerdì ne ricorda solo 6. Controlla le altre 4 e le impara di nuovo."
+    },
+    {
+      "heading": "Fai un piano semplice",
+      "body": "Comincia molti giorni prima della verifica e, ogni volta che studi, fai due cose. Mettiti alla prova sugli argomenti già studiati. Poi impara qualcosa di nuovo.\n\nEsempio: Yara ha una verifica il giorno 10. Ecco un piano che potrebbe seguire.\n\nGiorno 1: impara l'argomento A.\nGiorno 3: si mette alla prova su A. Impara l'argomento B.\nGiorno 6: si mette alla prova su A e B. Impara l'argomento C.\nGiorno 9: si mette alla prova su A, B e C. Ripassa quello che ha sbagliato.\n\nDevi ricordare qualcosa anche dopo la verifica? Mettiti di nuovo alla prova dopo qualche settimana, e ancora dopo qualche mese."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Kofi ha letto i suoi appunti tre volte, e gli sembrano familiari. Come può scoprire se li sa davvero?",
+      "choices": ["Rileggere gli appunti un'altra volta", "Chiudere gli appunti e spiegarli", "Evidenziare le frasi più importanti"],
+      "answer": 1,
+      "explanation": "Gli appunti possono sembrare familiari anche quando non riesci a ricordarli. Kofi scoprirà se li sa davvero solo se li chiude e prova a spiegare le idee senza guardare.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Quale di queste è un'autoverifica?",
+      "choices": ["Ricopiare gli appunti in bella copia", "Leggere gli appunti ad alta voce a un amico", "Scrivere quello che ricordi, senza gli appunti"],
+      "answer": 2,
+      "explanation": "Fare un'autoverifica vuol dire richiamare le risposte alla mente. Quando copi gli appunti o li leggi ad alta voce, hai le risposte davanti, quindi non hai bisogno di ricordarle.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Ti metti alla prova e sbagli una risposta. Che cosa devi fare dopo?",
+      "choices": ["Imparare la risposta corretta, poi riprovare", "Saltarla e ripassare quello che sai bene", "Smettere e leggere soltanto gli appunti"],
+      "answer": 0,
+      "explanation": "Una risposta sbagliata ti mostra che cosa studiare. Guarda qual è la risposta corretta, per evitare che l'errore ti resti in mente. Poi mettiti di nuovo alla prova su quella domanda.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Oggi hai risposto correttamente a tutte le domande dei tuoi cartoncini. Che cosa ti aiuterà a ricordare le risposte più a lungo?",
+      "choices": ["Rileggere subito tutti i cartoncini", "Rimetterti alla prova un altro giorno", "Lasciarli lì fino alla mattina della verifica"],
+      "answer": 1,
+      "explanation": "Rispondere correttamente una volta è un buon inizio. Riprendere i cartoncini un altro giorno e rimetterti alla prova ti aiuta a ricordare più a lungo.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Yara ha 2 ore in tutto per studiare. Quale piano la aiuterà a ricordare più a lungo?",
+      "choices": ["2 ore la sera prima della verifica", "2 ore in una sola sessione, una settimana prima", "30 minuti al giorno, in 4 giorni diversi"],
+      "answer": 2,
+      "explanation": "Tutti e tre i piani richiedono 2 ore. Se distribuisci il tempo su più giorni, ricordi più a lungo che se lo usi tutto in una sola sessione.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Torni su un argomento dopo una settimana e scopri che ne hai dimenticato una parte. Che cosa vuol dire?",
+      "choices": ["La prima sessione è stata tempo perso", "È normale, quindi studia di nuovo quella parte", "È meglio studiare tutto in un solo giorno"],
+      "answer": 1,
+      "explanation": "Tutti dimenticano una parte di quello che imparano. Impararla di nuovo è più facile della prima volta, e dopo la dimentichi più lentamente.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Alcuni studenti studiano tutto in una sola lunga sessione, la sera prima di una verifica. Perché può sembrare che funzioni?",
+      "choices": ["Una sola lunga sessione fa ricordare più a lungo", "Ti mostra che cosa hai dimenticato", "Presto gli appunti cominciano a sembrarti familiari"],
+      "answer": 2,
+      "explanation": "In una sola lunga sessione, presto gli appunti ti sembrano familiari e facili. Spesso questa sensazione non dura. Lo studio distribuito può sembrare più difficile, ma ti aiuta a ricordare più a lungo.",
+      "reviewed": false
+    },
+    {
+      "prompt": "La tua verifica è il giorno 10. Il giorno 1 hai imparato l'argomento A. Qual è un buon piano per il giorno 3?",
+      "choices": ["Metterti alla prova su A, poi imparare l'argomento B", "Imparare l'argomento B, e non tornare più su A", "Rileggere l'argomento A, e non fare nient'altro"],
+      "answer": 0,
+      "explanation": "Ogni volta che studi, mettiti alla prova sugli argomenti già studiati, poi impara qualcosa di nuovo. Così distribuisci lo studio su più giorni e vedi che cosa devi studiare di nuovo.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "John Dunlosky, Strengthening the Student Toolbox: Study Strategies to Boost Learning, American Educator, Fall 2013. aft.org/ae/fall2013/dunlosky",
+    "Pashler and others, Organizing Instruction and Study to Improve Student Learning, US Department of Education, 2007, recommendations 1, 5b and 6b. ies.ed.gov/ncee/wwc/Docs/PracticeGuide/20072004.pdf"
+  ]
+}

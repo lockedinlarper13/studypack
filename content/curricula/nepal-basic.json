@@ -1,0 +1,16 @@
+{
+  "place": "Nepal",
+  "country": "NP",
+  "name": "आधारभूत शिक्षा पाठ्यक्रम, २०७७ (कक्षा ६-८)",
+  "language": "ne",
+  "source": "https://moecdc.gov.np/content/472/basic-teaching-courses--2079--class-6-8--mandatory/",
+  "checked": "2026-12-30",
+  "courses": [
+    { "id": "class-6-maths", "name": "गणित, कक्षा ६", "packs": ["percentages", "simple-equations"] },
+    { "id": "class-7-maths", "name": "गणित, कक्षा ७", "packs": ["ratio"] },
+    { "id": "class-8-maths", "name": "गणित, कक्षा ८", "packs": ["ratio", "averages-and-charts"] },
+    { "id": "class-6-science", "name": "विज्ञान तथा प्रविधि, कक्षा ६", "packs": ["photosynthesis", "energy"] },
+    { "id": "class-7-science", "name": "विज्ञान तथा प्रविधि, कक्षा ७", "packs": ["moon-phases", "plant-and-animal-cells", "energy"] },
+    { "id": "class-8-science", "name": "विज्ञान तथा प्रविधि, कक्षा ८", "packs": ["plant-and-animal-cells"] }
+  ]
+}

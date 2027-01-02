@@ -1,0 +1,16 @@
+{
+  "place": "India",
+  "country": "IN",
+  "name": "NCERT school books",
+  "language": "en",
+  "source": "https://ncert.nic.in/textbook.php",
+  "checked": "2026-12-30",
+  "board": "NCERT",
+  "courses": [
+    { "id": "grade-7-mathematics", "name": "Grade 7 Mathematics", "packs": ["simple-equations", "averages-and-charts"] },
+    { "id": "grade-7-science", "name": "Grade 7 Science", "packs": ["photosynthesis", "electric-circuits"] },
+    { "id": "grade-8-mathematics", "name": "Grade 8 Mathematics", "packs": ["percentages", "ratio", "averages-and-charts"] },
+    { "id": "grade-8-science", "name": "Grade 8 Science", "packs": ["moon-phases", "plant-and-animal-cells"] },
+    { "id": "grade-9-science", "name": "Grade 9 Science", "packs": ["plant-and-animal-cells", "forces-and-motion", "energy", "atoms-and-periodic-table", "work-and-power", "chemical-reactions"] }
+  ]
+}

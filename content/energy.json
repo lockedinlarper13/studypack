@@ -1,0 +1,176 @@
+{
+  "formatVersion": 2,
+  "id": "energy",
+  "title": "Energy: where it comes from and where it goes",
+  "language": "en",
+  "subject": "Physics",
+  "level": "Ages 11 to 16",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "Energy can be stored, and it can move",
+      "body": "Energy is an amount that we can measure. A thing that has energy can make something happen. It can move things, warm them or make them give light.\n\nWe measure energy in joules, J. When you lift a 100 gram object 1 metre higher, you give it about 1 joule. In many countries, food packets show kilojoules, kJ. 1 kilojoule is 1000 joules.\n\nA thing can have energy for different reasons.\nChemicals: food, fuel and batteries store energy in their chemicals.\nStretching: a stretched rubber band stores energy.\nHeight: a stone on top of a wall stores energy, because it can fall. Energy stored because of height is one kind of potential energy.\nWarmth: this is called thermal energy. A thing has more of it when it is hot than when it is cold.\nMovement: a moving thing has kinetic energy.\n\nA thing can have a lot of energy even when it does not move. A stretched rubber band does nothing while you hold it. Let it go, and it moves fast.\n\nEnergy also moves from one thing to another. We say that it is transferred. Heat is energy that moves from a hotter thing to a colder thing. An electric current (electricity that flows through a wire), light, sound and a push can transfer energy too.\n\nFollow the energy when Linh watches a video on a phone. First it is stored in the chemicals of the battery. An electric current moves it to the screen and the speaker. Then it leaves the phone as light and sound. The phone and the air around it also get a little warmer."
+    },
+    {
+      "heading": "Energy is never made and never destroyed",
+      "body": "Energy can only move to another thing, or change to another kind. Add up the energy of everything that takes part in a change. The total energy before the change is the same as the total after it. This rule is called the conservation of energy.\n\nA 4 kilogram bag of rice sits on a shelf, 1 metre above the floor. Then it falls. These numbers are rounded, and they ignore the effect of the air.\n\nOn the shelf: 40 J because of its height, 0 J kinetic. Total 40 J.\nFalling, near the floor: 10 J because of its height, 30 J kinetic. Total 40 J.\nJust before it lands: 0 J because of its height, 40 J kinetic. Total 40 J.\n\nThe bag gets faster as it falls. The energy it had because of its height becomes kinetic energy. In real life, a little energy also goes into the air during the fall.\n\nThen the bag hits the floor and stops. The 40 J still exist. A little of it leaves as the sound that we hear. The rest is now in the bag, the floor and the air, which are all a tiny bit warmer.\n\nA book that slides along a table slows down and stops too. It rubs against the table and pushes through the air. Rubbing changes kinetic energy into thermal energy. The book, the table and the air get slightly warmer. The change is usually too small to feel.\n\nPeople often say that energy is \"used up\". But the energy has only spread out. None of it is lost, but we cannot easily collect it again.\n\nFuel is different. We can use up all the fuel in a car. The energy that was in it still exists somewhere."
+    },
+    {
+      "heading": "Efficiency is the useful share of the energy",
+      "body": "We give a machine energy to do a job. The energy that does the job is useful energy. The rest is wasted energy. It often warms the air or makes sound.\n\nWasted does not mean destroyed. It means that the energy went where we did not want it.\n\nSo first ask what the job is. A lamp must give light, so its heat is wasted. An electric stove must heat food, so that heat is useful. Heat that only warms the kitchen is wasted.\n\nA share is a part of the whole. Efficiency tells you what share of the energy is useful.\nefficiency = useful energy ÷ energy taken in × 100%\n\nHere is an example with invented numbers. An electric pump lifts water. It takes in 800 J, and 520 J goes into lifting the water.\n520 ÷ 800 = 0.65\n0.65 × 100% = 65%\nThe pump is 65% efficient. % means \"out of 100\". So 65 J of every 100 J is useful. Of the 800 J, the other 280 J warms the pump and the air, and makes sound. 520 J + 280 J = 800 J, so no energy is missing.\n\nEfficiency does not tell you how powerful a machine is. Power is how much energy a machine transfers each second. Compare two pumps that lift water to the same height. These numbers are invented too.\nSmall pump: takes in 200 J each second. 120 J is useful. 120 ÷ 200 × 100% = 60%.\nBig pump: takes in 2000 J each second. 900 J is useful. 900 ÷ 2000 × 100% = 45%.\n\nThe big pump is more powerful. It lifts more water each second. The small pump is more efficient. It wastes a smaller share of its energy."
+    },
+    {
+      "heading": "Renewable sources are replaced as we use them",
+      "body": "An energy source is something that we can take energy from.\n\nNature keeps replacing a renewable source, so we can go on using it.\nSunlight: new light keeps arriving. The Sun will go on shining for a very long time.\nWind: the Sun warms some air more than other air, and this keeps making new wind.\nMoving water: rain keeps filling the rivers again.\n\nThere is only a limited amount of a non-renewable source. It is not replaced as we use it.\nCoal, oil and natural gas: these are called fossil fuels. Plants and animals died and were buried long ago. Very slowly, over millions of years, they became these fuels.\nUranium: this is a metal that nuclear power stations use to make electricity. It is dug out of the ground, and there is a limited amount.\n\nWood can be renewable, but only when enough new trees grow to replace the ones that people cut. Imagine a forest with 1000 trees. Each year people cut 80 trees, and only 50 new ones grow. The forest loses 30 trees every year. If nothing changes, one day all the trees will be gone.\n\nRenewable does not mean \"always there\". A solar panel makes no electricity in the dark. The wind can stop. A drought is a long time with very little rain. Then rivers carry less water, so they can give less electricity."
+    },
+    {
+      "heading": "A power station changes energy into electricity",
+      "body": "A power station does not create energy. It takes energy from a source and changes some of it into electricity. This is what \"making electricity\" means.\n\nA coal power station works in steps.\nStep 1: coal burns, and its stored energy heats water.\nStep 2: the water boils and becomes steam, which is a hot gas.\nStep 3: the steam pushes the blades of a turbine, and the turbine spins. A turbine is like a fan, but the steam pushes it and makes it turn.\nStep 4: the turbine makes a generator spin. A generator is a machine that makes electricity only while something turns it.\nStep 5: wires carry the electricity to homes.\nAfter the steam leaves the turbine, it is cooled. It becomes water again and goes back to be heated.\n\nFollow the energy. It is stored in the coal. Then it is thermal energy in the steam. Then it is kinetic energy in the turbine. Then part of it leaves as electricity. On the way, a lot of the energy escapes as heat, and some escapes as sound. This energy is wasted.\n\nMany power stations that burn oil or natural gas work in a similar way. In a nuclear power station, nothing burns. Uranium, like everything around us, is made of very tiny parts called atoms. When uranium atoms split, they give out energy, and this heats the water. The steam then makes a turbine spin.\n\nWind and water do not need steam. Moving air can push a turbine and make it spin. Water that falls at a dam can do this too. A dam is a wall that holds back a river. With wind and with water, the turbine then makes a generator spin.\n\nIn this lesson, a solar panel means the kind that makes electricity. It has no turbine and no moving parts. It changes light into electricity. It needs light, not heat. Under cloud it still works, but it gives less, and sometimes very little. In the same light, a very hot panel works less well than a cool one."
+    },
+    {
+      "heading": "Every source has good and bad points",
+      "body": "Here are some points to compare. This is not a full list. Some of the points are about carbon dioxide. This is a gas that makes Earth warmer when more of it goes into the air.\n\nSunlight. Good: a solar panel gives off no carbon dioxide while it works, and it needs little care. Bad: it gives less under cloud and nothing in the dark.\n\nWind. Good: a wind turbine gives off no carbon dioxide while it works. Bad: it makes little electricity when the wind is weak. People who live near many turbines may hear them.\n\nMoving water. Good: rain refills the rivers, and no fuel burns. Bad: a dam changes the land around it and can harm the plants and animals there.\n\nWood. Good: new trees can grow. Bad: wood smoke is harmful to breathe. Burning wood also gives off gases that warm Earth, and new trees need years to grow.\n\nCoal, oil and natural gas. Good: they store a lot of energy, and burning is a simple way to release it. Bad: they are limited. Burning them gives off carbon dioxide. Carbon dioxide in the air makes heat leave Earth more slowly, so Earth gets warmer. Burning coal can also put smoke and harmful gases into the air. Some power stations remove part of the smoke and gases before they reach the air.\n\nUranium. Good: a small amount gives a lot of energy. The power station gives off almost no carbon dioxide while it works. Bad: it is limited. Uranium fuel does not burn, and it does not disappear after use. Waste is left, and it is dangerous to living things for a very long time. It must be stored with care. A serious accident can harm people and nature for many years.\n\nNow compare uranium and dams. Uranium is non-renewable, but its power stations give off almost no carbon dioxide while they work. Moving water is renewable, but a dam can harm nature.\n\nSo \"renewable\" does not mean \"harmless\". Renewable tells you that the source is replaced. It does not tell you what harm the source does."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Omar has a small lamp with a battery. The lamp is switched off. Where is the energy for its light now?",
+      "choices": [
+        "It does not exist until the lamp is on",
+        "It is in the bulb, ready to become light",
+        "It is in the chemicals inside the battery"
+      ],
+      "answer": 2,
+      "explanation": "A battery stores energy in its chemicals, even when the lamp is off. A thing can have energy when nothing moves or shines. The energy reaches the bulb only when a current moves it there. Switching on the lamp does not make new energy.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A box is on a high shelf. It has 80 J because of its height. Then it falls. At one moment, it still has 30 J because of its height. How much kinetic energy does the box have at that moment? The numbers are invented, and we ignore the effect of the air.",
+      "choices": [
+        "50 J",
+        "80 J",
+        "110 J"
+      ],
+      "answer": 0,
+      "explanation": "The total stays at 80 J. 30 J is still there because of the height, so 80 J − 30 J = 50 J is kinetic. It has 80 J of kinetic energy only just before it lands. 110 J comes from adding 80 and 30, but falling does not make new energy.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Ana rides a bicycle on a flat road. The brakes rub on the wheels, and the bicycle stops. Where did most of its kinetic energy go?",
+      "choices": [
+        "It was destroyed, so it is not anywhere now",
+        "It became thermal energy in the brakes and wheels",
+        "It is stored in the bicycle, ready to move it again"
+      ],
+      "answer": 1,
+      "explanation": "Rubbing changes kinetic energy into thermal energy, so the brakes and wheels get warmer. The bicycle is still, so it looks as if the energy is gone. But energy is never destroyed. It is not ready to move the bicycle again either. Ana must push the pedals to start again.",
+      "reviewed": false
+    },
+    {
+      "prompt": "An oven heats the bread inside it. A phone gets warm while it plays music. Which heat is wasted energy?",
+      "choices": [
+        "Only the heat that goes into the bread",
+        "Only the heat that warms the phone",
+        "The heat in both, because heat is never useful"
+      ],
+      "answer": 1,
+      "explanation": "First ask what the job is. The job of the oven is to heat the bread, so that energy is useful. The job of the phone is to play music, so warming the phone does not help. Heat is not always wasted. It depends on the job.",
+      "reviewed": false
+    },
+    {
+      "prompt": "An electric fan takes in 500 J of energy. 300 J of this is wasted. What is the efficiency of the fan? The numbers are invented.",
+      "choices": [
+        "40%",
+        "60%",
+        "67%"
+      ],
+      "answer": 0,
+      "explanation": "First find the useful energy: 500 J − 300 J = 200 J. Then divide by all the energy taken in: 200 ÷ 500 × 100% = 40%. 60% is the wasted share, 300 ÷ 500 × 100%. You get about 67% if you divide 200 by the wasted 300, not by the full 500.",
+      "reviewed": false
+    },
+    {
+      "prompt": "The red machine is 90% efficient. The blue machine is 50% efficient. You know nothing else about them. What can you be sure of?",
+      "choices": [
+        "The red machine transfers more energy each second",
+        "The red machine takes in more energy than the blue one",
+        "The red machine wastes a smaller share of its energy"
+      ],
+      "answer": 2,
+      "explanation": "The red machine wastes 10% of its energy, and the blue one wastes 50%. Efficiency is a share, so it does not tell you an amount. The blue machine could be much bigger. Then it could take in more energy, and transfer more energy each second, than the red one.",
+      "reviewed": false
+    },
+    {
+      "prompt": "These three sentences about coal are all true. Which one tells you why coal is non-renewable?",
+      "choices": [
+        "Burning coal gives off carbon dioxide",
+        "New coal takes millions of years to form",
+        "Coal holds a large amount of energy"
+      ],
+      "answer": 1,
+      "explanation": "Non-renewable means that the source is not replaced as we use it. New coal forms far too slowly for that. The carbon dioxide is a bad point of coal, and the stored energy is a good point. But they do not tell you if coal is replaced.",
+      "reviewed": false
+    },
+    {
+      "prompt": "In a coal power station, the coal burns and the water boils. But the turbine is broken and cannot spin. What happens?",
+      "choices": [
+        "Less electricity is made, because the coal still gives some energy",
+        "The same electricity is made, because steam moves into the wires",
+        "No electricity is made, because nothing turns the generator"
+      ],
+      "answer": 2,
+      "explanation": "A generator makes electricity only while something turns it. Here the turbine must do that. The burning coal still gives energy, but in the end this energy only escapes as heat. Steam does not go into the wires. Its job is to push the turbine.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A solar panel that makes electricity is in a room that is very hot and completely dark. How much electricity does it make?",
+      "choices": [
+        "None, because it has no light to use",
+        "A little, because it can use some of the heat",
+        "A lot, because the room is very hot"
+      ],
+      "answer": 0,
+      "explanation": "A solar panel changes light into electricity. With no light, it makes nothing. It cannot use the heat of the room. Sunny days are often warm, so it is easy to think that the heat does the work. In fact, in the same light, a very hot panel works less well than a cool one.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Kofi says: \"This new dam cannot harm nature, because moving water is renewable.\" What is the best reply?",
+      "choices": [
+        "You are right. A renewable source does no harm.",
+        "You are wrong. \"Renewable\" tells you only that the source is replaced.",
+        "You are wrong. Moving water is not renewable, because rain can stop."
+      ],
+      "answer": 1,
+      "explanation": "Renewable tells you that nature replaces the source. It does not tell you about harm. A dam changes the land and can harm plants and animals. Moving water is still renewable. A drought can make it less for a time, but rain fills the rivers again.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "From siyavula.com: Natural Sciences Grade 7, section 11.1, Renewable and non-renewable energy. https://www.siyavula.com/read/za/natural-sciences/grade-7/sources-of-energy/11-sources-of-energy (CC BY 3.0)",
+    "From siyavula.com: Natural Sciences Grade 7, chapter 12, Potential and kinetic energy. https://www.siyavula.com/read/za/natural-sciences/grade-7/potential-and-kinetic-energy/12-potential-and-kinetic-energy (CC BY 3.0)",
+    "From siyavula.com: Natural Sciences Grade 7, section 15.1, Useful and wasted energy. https://www.siyavula.com/read/za/natural-sciences/grade-7/energy-transfer-to-surroundings/15-energy-transfer-to-surroundings (CC BY 3.0)",
+    "From siyavula.com: Natural Sciences Grade 7, section 13.1, Heating as a transfer of energy. https://www.siyavula.com/read/za/natural-sciences/grade-7/heat-energy-transfer/13-heat-energy-transfer (CC BY 3.0)",
+    "From siyavula.com: Natural Sciences Grade 7, section 17.1, Energy and Change Glossary. https://www.siyavula.com/read/za/natural-sciences/grade-7/energy-and-change-glossary/17-energy-and-change-glossary (CC BY 3.0)",
+    "From siyavula.com: Natural Sciences Grade 8, section 10.1, Circuits and current electricity, part on cells. https://www.siyavula.com/read/za/natural-sciences/grade-8/energy-transfer-in-electrical-systems/10-energy-transfer-in-electrical-systems (CC BY 3.0)",
+    "From siyavula.com: Natural Sciences Grade 9, section 17.1, What is resistance?, part on useful resistance. https://www.siyavula.com/read/za/natural-sciences/grade-9/resistance/17-resistance (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 22.2, Potential energy. https://www.siyavula.com/read/za/physical-sciences/grade-10/mechanical-energy/22-mechanical-energy-02 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 22.5, Conservation of mechanical energy. https://www.siyavula.com/read/za/physical-sciences/grade-10/mechanical-energy/22-mechanical-energy-05 (CC BY 3.0)",
+    "U.S. Department of Energy, Fossil Energy Study Guide: Coal, pages 1, 5, 6 and 7. https://www.energy.gov/sites/prod/files/Elem_Coal_Studyguide.pdf",
+    "U.S. Department of Energy, Fossil. https://www.energy.gov/fossil",
+    "U.S. Department of Energy, Nuclear 101: How Does a Nuclear Reactor Work? https://www.energy.gov/ne/articles/nuclear-101-how-does-nuclear-reactor-work",
+    "U.S. Department of Energy, Nuclear Fuel Facts: Uranium. https://www.energy.gov/ne/nuclear-fuel-facts-uranium",
+    "U.S. Department of Energy, How Do Wind Turbines Work? https://www.energy.gov/cmei/systems/how-do-wind-turbines-work",
+    "U.S. Department of Energy, How Hydropower Works. https://www.energy.gov/cmei/water/how-hydropower-works",
+    "U.S. Department of Energy, Effects of Climate Change on Federal Hydropower, December 2023, PDF pages 3, 14 and 17. https://www.energy.gov/sites/default/files/2024-05/effects-of-climate-change-on-hydropower_2023-12.pdf",
+    "U.S. Department of Energy, How Does Solar Energy Work?, part on photovoltaics. https://www.energy.gov/cmei/systems/how-does-solar-energy-work",
+    "U.S. Department of Energy, Solar Photovoltaic Performance and Efficiency Basics, part on temperature. https://www.energy.gov/cmei/systems/solar-photovoltaic-performance-and-efficiency-basics",
+    "U.S. Department of Energy, Forrestal solar fact sheet, 2008, page 2. https://www.energy.gov/articles/forrestalsolarfactsheetpdf",
+    "U.S. Department of Energy, 2023 Billion-Ton Report, chapter 4, Biomass from the Forested Land Base, PDF pages 6 and 8. https://www.energy.gov/sites/default/files/2024-03/beto-2023-billion-ton-report_4-forestry.pdf",
+    "U.S. Environmental Protection Agency, Wood Smoke and Your Health, last updated October 13, 2026. https://www.epa.gov/burnwise/wood-smoke-and-your-health",
+    "NASA, The Causes of Climate Change. https://science.nasa.gov/climate-change/causes/",
+    "Department for Education, England, Biology, Chemistry and Physics GCSE subject content, June 2015, PDF pages 34 and 46. https://assets.publishing.service.gov.uk/media/5cd2b951ed915d50c208b4d5/GCSE_single_science_updated_May_2019.pdf (Open Government Licence v3.0)",
+    "Department for Education, England, National curriculum in England: science programmes of study, key stage 3 physics, Energy. https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study (Open Government Licence v3.0)",
+    "The Siyavula pages are under a Creative Commons Attribution License. We used their facts and wrote our own words.",
+    "Contains public sector information licensed under the Open Government Licence v3.0.",
+    "Uses information from NASA pages. NASA has not checked this lesson."
+  ]
+}

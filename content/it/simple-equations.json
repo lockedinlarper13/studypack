@@ -1,0 +1,106 @@
+{
+  "formatVersion": 2,
+  "id": "simple-equations-it",
+  "translationOf": "simple-equations",
+  "title": "Come risolvere equazioni semplici",
+  "language": "it",
+  "subject": "Matematica",
+  "level": "Dagli 11 ai 14 anni",
+  "edition": 2,
+  "lesson": [
+    {
+      "heading": "Un'equazione dice che i due membri sono uguali",
+      "body": "Possiamo scrivere una lettera al posto di un numero che non conosciamo ancora. Qui la lettera è x.\n\nx + 6 = 15\n\nQuesta è un'equazione. Le due parti, a sinistra e a destra del segno =, si chiamano membri. L'equazione dice che il membro di sinistra (o primo membro) e il membro di destra (o secondo membro) sono uguali. Un numero più 6 è uguale a 15.\n\nRisolvere un'equazione vuol dire trovare il numero che la rende vera. Questo numero si chiama soluzione.\n\nPer provare un numero, scrivilo al posto di x.\n\nProva con 8. Il membro di sinistra è 8 + 6 = 14. Il membro di destra è 15, quindi x non è 8.\n\nProva con 9. Il membro di sinistra è 9 + 6 = 15. I due membri sono uguali, quindi x = 9."
+    },
+    {
+      "heading": "Fai la stessa cosa in entrambi i membri",
+      "body": "Immagina una bilancia a due piatti, con la stessa massa su ogni piatto. La bilancia è in equilibrio, cioè i due piatti sono alla stessa altezza. Se togli 2 kg da ogni piatto, i piatti restano alla stessa altezza.\n\nAnche un'equazione funziona così. Se fai la stessa cosa in entrambi i membri, i due membri restano uguali tra loro.\n\nL'addizione e la sottrazione si annullano a vicenda. Parti da 20. Aggiungi 7, poi sottrai 7. Ottieni di nuovo 20.\n\nEsempio: risolvi x + 7 = 18.\n\nQui a x è stato aggiunto 7. Per annullare questa operazione, sottrai 7 da entrambi i membri.\n\nx + 7 − 7 = 18 − 7\nx = 11\n\nEsempio: risolvi x − 4 = 9.\n\nQui da x è stato sottratto 4. Per annullare questa operazione, aggiungi 4 a entrambi i membri.\n\nx − 4 + 4 = 9 + 4\nx = 13"
+    },
+    {
+      "heading": "Come annullare una moltiplicazione o una divisione",
+      "body": "3x vuol dire 3 × x. Se x è 5, allora 3x è 3 × 5 = 15. Non è 35.\n\nx/4 vuol dire x : 4. Nei libri trovi spesso x sopra una linea e 4 sotto.\n\nLa moltiplicazione e la divisione si annullano a vicenda. Parti da 10. Moltiplica per 3, poi dividi per 3. Ottieni di nuovo 10.\n\nEsempio: risolvi 6x = 48.\n\nQui x è moltiplicato per 6. Per annullare questa operazione, dividi entrambi i membri per 6.\n\n6x : 6 = 48 : 6\nx = 8\n\nEsempio: risolvi x/5 = 4.\n\nQui x è diviso per 5. Per annullare questa operazione, moltiplica entrambi i membri per 5.\n\nx : 5 × 5 = 4 × 5\nx = 20"
+    },
+    {
+      "heading": "Equazioni in due passaggi",
+      "body": "Esempio: risolvi 4x + 3 = 31.\n\nNel membro di sinistra, x è prima moltiplicato per 4. Poi a 4x è aggiunto 3. L'addizione è l'ultima operazione, quindi annullala per prima.\n\n1. Sottrai 3 da entrambi i membri.\n4x + 3 − 3 = 31 − 3\n4x = 28\n\n2. Dividi entrambi i membri per 4.\n4x : 4 = 28 : 4\nx = 7\n\nPerché non conviene cominciare dalla divisione? Perché dovresti dividere per 4 anche il 3, oltre a 4x e a 31. È più difficile.\n\nAdesso verifica la soluzione. Scrivi 7 al posto di x nell'equazione di partenza, 4x + 3 = 31.\n4 × 7 + 3 = 28 + 3 = 31\nAnche il membro di destra è 31, quindi x = 7 è corretto.\n\nVerifica sempre la soluzione nell'equazione di partenza. In una riga successiva potrebbe esserci già un errore."
+    },
+    {
+      "heading": "Quando x è in entrambi i membri",
+      "body": "A volte x compare in entrambi i membri. In tutti e due i posti è lo stesso numero.\n\nEsempio: risolvi 7x + 2 = 4x + 20.\n\n1. Fai in modo che x resti in un membro soltanto. A destra x è moltiplicato per un numero più piccolo, cioè per 4 e non per 7. Quindi sottrai 4x da entrambi i membri.\n\n7x vuol dire x + x + x + x + x + x + x. Se togli quattro x, ne restano tre. Quindi 7x − 4x = 3x.\n\n7x + 2 − 4x = 4x + 20 − 4x\n3x + 2 = 20\n\n2. Sottrai 2 da entrambi i membri.\n3x = 18\n\n3. Dividi entrambi i membri per 3.\nx = 6\n\nVerifica la soluzione: calcola entrambi i membri dell'equazione di partenza.\nIl membro di sinistra è 7 × 6 + 2 = 42 + 2 = 44\nIl membro di destra è 4 × 6 + 20 = 24 + 20 = 44\nSono uguali, quindi x = 6 è corretto."
+    },
+    {
+      "heading": "Trasforma un problema in un'equazione",
+      "body": "1. Individua il numero che il problema ti chiede di trovare. Chiamalo x.\n2. Traduci il problema in un'equazione e risolvila.\n3. Spiega che cosa vuol dire la risposta. Controlla che vada bene per il problema.\n\nEsempio: in una cisterna c'erano 20 litri d'acqua. Kofi ci ha versato altra acqua con un secchio. Ogni secchio pieno contiene 8 litri. Adesso nella cisterna ci sono 60 litri. Quanti secchi pieni ha versato Kofi?\n\nx è il numero di secchi pieni. Quindi x secchi contengono 8x litri. Nella cisterna c'erano già 20 litri, quindi aggiungi 20 a 8x.\n\n8x + 20 = 60\n\nSottrai 20 da entrambi i membri.\n8x = 40\n\nDividi entrambi i membri per 8.\nx = 5\n\nKofi ha versato 5 secchi pieni.\n\nVerifica: 5 secchi contengono 5 × 8 = 40 litri, e 40 + 20 = 60. La risposta va bene per questo problema.\n\nLe equazioni aiutano anche nella vita di tutti i giorni. Sono utili quando conosci un totale, ma ti manca uno dei numeri che lo formano.\n\nEsempio: 4 penne costano 60 monete, e tutte le penne hanno lo stesso prezzo. Chiama x il prezzo di una penna. Allora 4x = 60, quindi x = 15. Una penna costa 15 monete.\n\nE se le penne avessero prezzi diversi? Allora 4x non andrebbe bene, perché x deve essere ogni volta lo stesso numero.\n\nAdesso pensa alla tua giornata. In quale situazione conosci un totale, ma ti manca uno dei numeri che lo formano? Scrivi un'equazione per quella situazione e risolvila."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Quale equazione è vera quando x è 5?",
+      "choices": ["x + 7 = 5", "x + 8 = 13", "x − 3 = 8"],
+      "answer": 1,
+      "explanation": "Scrivi 5 al posto di x. 5 + 8 = 13, quindi x + 8 = 13 è vera. Se hai scelto x + 7 = 5, hai cercato un 5 nel membro di destra. Ma 5 + 7 = 12, non 5.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Risolvi x − 6 = 15.",
+      "choices": ["21", "9", "15"],
+      "answer": 0,
+      "explanation": "Qui da x è stato sottratto 6. Per annullare questa operazione, aggiungi 6 a entrambi i membri. 15 + 6 = 21, quindi x = 21. Se hai scelto 9, hai sottratto 6 da 15 invece di aggiungere 6 a 15.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Quanto vale 5x quando x è 4?",
+      "choices": ["9", "54", "20"],
+      "answer": 2,
+      "explanation": "5x vuol dire 5 × x. Quando x è 4, ottieni 5 × 4 = 20. Se hai scelto 54, hai scritto 5 e 4 uno accanto all'altro invece di moltiplicarli.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Risolvi x/3 = 15.",
+      "choices": ["5", "45", "18"],
+      "answer": 1,
+      "explanation": "Qui x è diviso per 3. Per annullare questa operazione, moltiplica entrambi i membri per 3. 15 × 3 = 45, quindi x = 45. Se hai scelto 5, hai diviso 15 per 3 invece di moltiplicare 15 per 3.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Risolvi 3x + 6 = 30.",
+      "choices": ["8", "4", "12"],
+      "answer": 0,
+      "explanation": "Qui a 3x è stato aggiunto 6, quindi sottrai 6 da entrambi i membri. Adesso 3x = 24. Dividi entrambi i membri per 3 e ottieni x = 8. Se hai scelto 4, hai diviso subito 30 per 3, ma non hai diviso il 6. Poi 10 − 6 ti ha dato 4. Se hai scelto 12, hai aggiunto 6 a 30 invece di sottrarre 6 da 30.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Leila risolve 4x + 9 = 29. Nella riga 1 scrive 4x = 20. Nella riga 2 scrive x = 16. Ma 16 non va bene nell'equazione di partenza. Che cosa deve fare Leila per correggere l'errore?",
+      "choices": ["Cambiare la riga 1: aggiungere 9 a entrambi i membri dell'equazione di partenza", "Cambiare la riga 2: moltiplicare per 4 entrambi i membri della riga 1", "Cambiare la riga 2: dividere per 4 entrambi i membri della riga 1"],
+      "answer": 2,
+      "explanation": "La riga 1 è corretta, perché 29 − 9 = 20. Nella riga 2, Leila ha sottratto 4 da 20. Ma 4x vuol dire 4 × x, quindi deve dividere per 4 entrambi i membri di 4x = 20. 20 : 4 = 5, quindi x = 5. Verifica la soluzione nell'equazione di partenza: 4 × 5 + 9 = 29. Se hai scelto la riga 1, ricorda che per annullare + 9 bisogna sottrarre 9.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Risolvi 5x + 4 = 3x + 28.",
+      "choices": ["12", "3", "24"],
+      "answer": 0,
+      "explanation": "Sottrai 3x da entrambi i membri. Adesso 2x + 4 = 28. Sottrai 4 da entrambi i membri e ottieni 2x = 24. Dividi entrambi i membri per 2 e ottieni x = 12. Se hai scelto 3, hai aggiunto 3x a 5x invece di sottrarre 3x da 5x. Se hai scelto 24, non hai diviso per 2.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Sofia ha 55 semi. Fa 4 file e pianta x semi in ogni fila. Alla fine avanzano 7 semi. Quale equazione corrisponde a questo problema?",
+      "choices": ["4x − 7 = 55", "4x + 7 = 55", "7x + 4 = 55"],
+      "answer": 1,
+      "explanation": "4 file di x semi sono 4x semi. Aggiungi a 4x i 7 semi avanzati e ottieni tutti i 55 semi. Quindi 4x + 7 = 55. Se hai scelto 4x − 7 = 55, hai sottratto 7 dai semi piantati. Ma quei 7 semi non sono mai stati piantati.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Per 4 giorni Arjun legge ogni giorno lo stesso numero di pagine. Il quinto giorno legge 8 pagine. In questi 5 giorni legge in tutto 64 pagine. Quante pagine legge il primo giorno?",
+      "choices": ["56 pagine", "18 pagine", "14 pagine"],
+      "answer": 2,
+      "explanation": "x è il numero di pagine lette il primo giorno. Nei primi 4 giorni Arjun legge x pagine al giorno, quindi in tutto 4x pagine. Aggiungi 8 a 4x per avere tutte le pagine: 4x + 8 = 64. Sottrai 8 da entrambi i membri e ottieni 4x = 56. Dividi entrambi i membri per 4 e ottieni x = 14. Se hai scelto 56, hai trovato le pagine dei primi 4 giorni insieme.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "Siyavula, Mathematics Grade 8, sections 7.2, 7.3, 9.2, 9.3 and 9.5, and Mathematics Grade 9, chapter 9, Equations. From siyavula.com",
+    "Australian Mathematical Sciences Institute, Linear Equations: A guide for teachers, Years 7 to 8, June 2011, pages 1 to 9. amsi.org.au/teacher_modules",
+    "England, Department for Education, National curriculum: mathematics programmes of study, key stage 3 (used to choose what to teach). gov.uk"
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "formatVersion": 2,
+  "id": "photosynthesis",
+  "title": "How plants make their food",
+  "language": "en",
+  "subject": "Biology",
+  "level": "Ages 11 to 14",
+  "curriculum": "National curriculum in England",
+  "class": "Key stage 3",
+  "edition": 2,
+  "lesson": [
+    {
+      "heading": "Green plants make their own food",
+      "body": "Food gives living things energy. Animals get food by eating. Green plants have no need to eat. They make food themselves.\n\nA plant's food is glucose. Glucose is a kind of sugar. The plant makes glucose in its green parts, such as its leaves.\n\nSoil is not food for the plant. But the roots do take water and minerals from the soil. Minerals are substances in the soil that help a plant grow.\n\nExample: Linh grows a pepper plant in a pot of soil.\n\nThe roots take water and minerals from the soil.\nThe leaves make glucose.\n\nThe plant needs the water, the minerals and the glucose. But only the glucose is its food."
+    },
+    {
+      "heading": "Carbon dioxide and water change into glucose and oxygen",
+      "body": "Plants make their food by photosynthesis. We say that plants photosynthesise.\n\nIn photosynthesis, a plant changes two substances:\n1. Carbon dioxide, which is a gas in the air.\n2. Water, which the roots take from the soil.\n\nLight from the Sun gives the energy. Photosynthesis uses the Sun's light, not its warmth.\n\nThe plant makes two things:\n1. Glucose, which stays in the plant as its food.\n2. Oxygen, which is a gas that the plant releases.\n\nHere is the word equation. The arrow means \"change into\".\n\ncarbon dioxide + water → glucose + oxygen\n\nYou may see the word \"light\" written above the arrow. Light gives the energy for the change. But light is energy, not a substance, so light does not turn into glucose. The glucose stores energy that came from the light.\n\nExample: A mango tree stands in sunlight.\n\nIts leaves take in carbon dioxide and light.\nIts roots take in water.\nThe tree makes glucose and oxygen.\nThe glucose stays in the tree. The oxygen goes into the air."
+    },
+    {
+      "heading": "Chlorophyll takes in the light",
+      "body": "All living things are made of tiny parts called cells. In the green parts of a plant, cells contain even smaller parts called chloroplasts. Photosynthesis happens inside the chloroplasts.\n\nChloroplasts contain a green substance called chlorophyll. Chlorophyll takes in light energy for photosynthesis. Plants look green because of their chlorophyll.\n\nExample: Mateo has a plant with green and white stripes on its leaves.\n\nThe green stripes contain chlorophyll. They take in light energy and make glucose.\n\nThe white stripes have no chlorophyll. They do not make glucose, even in bright light."
+    },
+    {
+      "heading": "Plants use glucose, store it and build with it",
+      "body": "A plant uses its glucose in three main ways.\n\n1. It uses some glucose for energy.\n2. It changes some glucose into starch. Starch is a store of food for later.\n3. It uses some glucose to build new parts, such as stems and leaves.\n\nGlucose dissolves in water, but starch does not. So starch is easier for the plant to store.\n\nExample: Mr Tamang shows his class how to find starch in a leaf. He uses iodine solution, a brown-orange liquid. Iodine solution turns blue-black when it touches starch.\n\nHe has two plants of the same kind. First, he keeps both plants in the dark for two days. In the dark, the plants use the starch they stored. Now their leaves have little or no starch.\n\nNext, plant A stands in the light for a day. Plant B stays in the dark.\n\nThen Mr Tamang takes one leaf from each plant. He uses hot water and hot alcohol to take the green colour out of both leaves. Now a new colour will be easy to see. Only a teacher may do this step, because the liquids are hot and alcohol burns easily. Do not try this test.\n\nLast, he puts iodine solution on each leaf.\n\nLeaf A turns blue-black, so it contains starch. In the light, plant A made glucose and stored some of it as starch.\n\nLeaf B does not turn blue-black, so it has little or no starch. In the dark, plant B could not photosynthesise.\n\nThe test shows that plants need light for photosynthesis."
+    },
+    {
+      "heading": "Plants get energy from glucose day and night",
+      "body": "Plants need energy all the time, not only in the day. They get this energy from glucose by respiration.\n\nIn respiration, a plant uses oxygen to release the energy stored in glucose. Here is the word equation:\n\nglucose + oxygen → carbon dioxide + water + energy\n\nEnergy is not a substance. The word \"energy\" is there to show what respiration releases.\n\nWe say that the plant respires. Animals respire too. Respiration is not the same as breathing. Breathing moves air in and out of the body. Respiration releases energy from glucose.\n\nPhotosynthesis and respiration are different.\n\nPhotosynthesis uses carbon dioxide and water.\nRespiration uses glucose and oxygen.\n\nPhotosynthesis makes glucose and oxygen.\nRespiration makes carbon dioxide and water.\n\nPhotosynthesis stores energy in glucose.\nRespiration releases energy from glucose.\n\nPhotosynthesis happens only in the light.\nRespiration happens day and night.\n\nExample: Kwame grows maize.\n\nAt midday, the sun shines on the maize plants. They photosynthesise and respire at the same time.\n\nAt midnight, it is dark. The maize plants cannot photosynthesise, but they still respire. They use the glucose and starch that they stored earlier."
+    },
+    {
+      "heading": "Nearly all life depends on photosynthesis",
+      "body": "People and other animals get energy from food. Some animals eat plants. Some eat other animals that ate plants. Without plants, the plant-eaters would have no food. Then the animals that eat them would have no food.\n\nExample: A food chain shows what eats what. In a food chain, the arrow means \"is eaten by\".\n\nleaf → caterpillar → bird\n\nThe leaf takes in light and stores energy in glucose.\nThe caterpillar eats the leaf and gets energy from it.\nThe bird eats the caterpillar and gets energy from it.\n\nThe bird does not eat the leaf. But the bird's energy first came from light that the leaf took in.\n\nPlants also release oxygen. People and other animals use oxygen in respiration.\n\nPlants are not the only living things that photosynthesise. Some very tiny living things in the ocean photosynthesise too, and some animals eat them. So nearly all life on Earth depends on plants, or on other living things that photosynthesise."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "A young lemon tree grows in a pot of soil. How does the tree get its food?",
+      "choices": [
+        "The roots take food from the soil.",
+        "The leaves make food using light.",
+        "Water from the soil brings food into the tree."
+      ],
+      "answer": 1,
+      "explanation": "A green plant makes its own food, called glucose, in its green parts, such as its leaves. Light gives the energy. The roots do take water and minerals from the soil, and the tree needs both. But water and minerals are not its food.",
+      "reviewed": false
+    },
+    {
+      "prompt": "In photosynthesis, which two things change into glucose and oxygen?",
+      "choices": [
+        "Water and minerals",
+        "Light and chlorophyll",
+        "Carbon dioxide and water"
+      ],
+      "answer": 2,
+      "explanation": "Carbon dioxide comes from the air, and water comes from the soil. They change into glucose and oxygen. If you chose light and chlorophyll, remember their jobs. Chlorophyll takes in light, and light gives the energy. Light and chlorophyll do not turn into glucose. Minerals help the plant grow, but they are not part of this change.",
+      "reviewed": false
+    },
+    {
+      "prompt": "What does light do in photosynthesis?",
+      "choices": [
+        "It gives the energy for the change.",
+        "It turns into glucose in the leaf.",
+        "It keeps the leaf warm enough."
+      ],
+      "answer": 0,
+      "explanation": "Light gives the energy to change carbon dioxide and water into glucose and oxygen. Light does not turn into glucose, because light is energy, not a substance. The Sun also gives warmth, but photosynthesis uses the light.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A leaf is green in the middle and white at the edge. The whole leaf is in bright light. Where does the leaf make glucose?",
+      "choices": [
+        "Only in the white edge",
+        "Only in the green middle",
+        "In the middle and the edge"
+      ],
+      "answer": 1,
+      "explanation": "The green middle contains chlorophyll, which takes in light energy. The white edge has no chlorophyll. So the white edge cannot make glucose, even though light shines on it.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A plant makes glucose and oxygen. What can happen to the glucose?",
+      "choices": [
+        "It goes into the air with the oxygen.",
+        "It turns into minerals for the roots.",
+        "It changes into starch and new plant parts."
+      ],
+      "answer": 2,
+      "explanation": "Glucose is the plant's food, so it stays in the plant. The plant uses some for energy, stores some as starch and builds new parts with some. The oxygen goes into the air, but the glucose does not. Minerals come from the soil, not from glucose.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A teacher keeps plant A in the light and plant B in the dark. Then the teacher tests a leaf from each plant with iodine solution. Only leaf A turns blue-black. What does this show about leaf A?",
+      "choices": [
+        "It stored starch made from glucose.",
+        "It took in starch from the soil.",
+        "It kept its green chlorophyll."
+      ],
+      "answer": 0,
+      "explanation": "Iodine solution turns blue-black when it touches starch. In the light, plant A made glucose and stored some of it as starch. Starch does not come from the soil. The blue-black colour shows starch, not chlorophyll.",
+      "reviewed": false
+    },
+    {
+      "prompt": "An orange tree grows outdoors. When does the tree photosynthesise, and when does it respire?",
+      "choices": [
+        "It photosynthesises by day and respires only at night.",
+        "It photosynthesises all the time and respires only at night.",
+        "It photosynthesises by day and respires all the time."
+      ],
+      "answer": 2,
+      "explanation": "Photosynthesis needs light, so it happens by day. Respiration releases the energy that the tree needs, so it happens day and night. If you chose \"only at night\", remember that the tree needs energy in the day too.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A mouse eats seeds from a plant. Then an owl eats the mouse. Where did the energy in the owl's food first come from?",
+      "choices": [
+        "From food that the roots took in",
+        "From light that the leaves took in",
+        "From the mouse's own body"
+      ],
+      "answer": 1,
+      "explanation": "The leaves took in light, and the plant stored energy in the food it made. Some of that food went into its seeds. The mouse got energy from the seeds, and the owl got energy from the mouse. The mouse passed energy on, but the energy did not start in the mouse. The soil gave the plant water and minerals, not food.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "Siyavula, Natural Sciences Grade 8, chapter 1, Photosynthesis and respiration, sections 1.1 and 1.2. From siyavula.com",
+    "NASA Earth Observatory, The Carbon Cycle, by Holli Riebeek, June 16, 2011. science.nasa.gov/earth/earth-observatory/the-carbon-cycle",
+    "Uses information from NASA pages. NASA has not checked this lesson.",
+    "England, Department for Education, National curriculum: science programmes of study, key stage 3 (used to choose what to teach). gov.uk"
+  ]
+}

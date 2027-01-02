@@ -1,0 +1,137 @@
+{
+  "formatVersion": 2,
+  "id": "energy-es",
+  "translationOf": "energy",
+  "title": "Energía: de dónde viene y a dónde va",
+  "language": "es",
+  "subject": "Física",
+  "level": "De 11 a 16 años",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "La energía se puede almacenar y puede pasar de una cosa a otra",
+      "body": "La energía es una magnitud, es decir, algo que podemos medir. Una cosa que tiene energía puede hacer que algo ocurra. Puede mover otras cosas, calentarlas o hacer que brillen.\n\nMedimos la energía en joules (o julios). El símbolo es J. Cuando levantas un objeto de 100 gramos desde el suelo hasta 1 metro de altura, le das alrededor de 1 joule de energía. En muchos países, los envases de los alimentos indican la energía en kilojoules, kJ. 1 kilojoule son 1000 joules.\n\nUna cosa puede tener energía por motivos diferentes.\nSustancias químicas: los alimentos, los combustibles y las baterías (también las pilas) almacenan energía en sus sustancias químicas.\nEstiramiento: una banda elástica (goma o liga) estirada almacena energía.\nAltura: una piedra que está encima de un muro almacena energía, porque puede caer. La energía almacenada debido a la altura es un tipo de energía potencial.\nTemperatura: la energía que depende de lo caliente que está una cosa se llama energía térmica. Una cosa tiene más energía térmica cuando está caliente que cuando está fría.\nMovimiento: una cosa que se mueve tiene energía cinética.\n\nUna cosa puede tener mucha energía aunque no se mueva. Una banda elástica estirada no hace nada mientras la sujetas. Si la sueltas, se mueve rápido.\n\nLa energía también pasa de una cosa a otra. Decimos que se transfiere. El calor es energía que pasa de una cosa más caliente a otra más fría. Una corriente eléctrica (electricidad que circula por un cable), la luz, el sonido y un empujón también pueden transferir energía.\n\nSigue el camino de la energía cuando Linh mira un vídeo en un teléfono. Al principio, la energía está almacenada en las sustancias químicas de la batería. Una corriente eléctrica la lleva a la pantalla y al altavoz (parlante o bocina). Después, la energía sale del teléfono en forma de luz y de sonido. Además, el teléfono y el aire que lo rodea se calientan un poco."
+    },
+    {
+      "heading": "La energía nunca se crea y nunca se destruye",
+      "body": "La energía solo puede pasar a otra cosa o transformarse en otro tipo de energía. Suma la energía de todo lo que participa en un cambio. La energía total antes del cambio es igual a la energía total después del cambio. Esta regla se llama conservación de la energía.\n\nUna bolsa de arroz de 4 kilogramos está en un estante, a 1 metro del suelo (el piso). Luego se cae. Estos números están redondeados y no tienen en cuenta el efecto del aire.\n\nEn el estante, la bolsa tiene 40 J debidos a la altura y 0 J de energía cinética. En total son 40 J.\nDurante la caída, cerca del suelo, tiene 10 J debidos a la altura y 30 J de energía cinética. En total son 40 J.\nJusto antes de llegar al suelo, tiene 0 J debidos a la altura y 40 J de energía cinética. En total son 40 J.\n\nMientras cae, la bolsa va cada vez más rápido. La energía que tenía debido a la altura se transforma en energía cinética. En la realidad, durante la caída también pasa un poco de energía al aire.\n\nDespués, la bolsa choca contra el suelo y se detiene. Los 40 J todavía existen. Una pequeña parte se va con el sonido que oímos. El resto está ahora en la bolsa, en el suelo y en el aire. Los tres están un poquito más calientes.\n\nUn libro que se desliza por una mesa también se frena y se detiene. El libro roza contra la mesa y empuja el aire que encuentra. El rozamiento (la fricción) transforma energía cinética en energía térmica. El libro, la mesa y el aire se calientan ligeramente. Generalmente, el cambio es demasiado pequeño para sentirlo.\n\nA menudo la gente dice que la energía «se gasta». Pero la energía solo se ha repartido por todo lo que hay alrededor. No se ha perdido nada de energía, pero no es fácil volver a reunirla.\n\nCon el combustible es diferente. Podemos gastar todo el combustible de un coche (carro o auto). La energía que tenía ese combustible todavía existe en algún lugar."
+    },
+    {
+      "heading": "La eficiencia es el porcentaje de energía útil",
+      "body": "Le damos energía a un aparato para que cumpla una función. La energía que sirve para cumplir esa función es energía útil. El resto es energía disipada, es decir, energía que no aprovechamos. A menudo, la energía disipada calienta el aire o produce sonido.\n\nDisipada no significa destruida. Significa que la energía fue a un lugar donde no la queríamos.\n\nPor eso, primero pregúntate cuál es la función del aparato. La función de una lámpara es iluminar, así que su calor es energía disipada. Una cocina eléctrica es un aparato para cocinar. En algunos países se llama estufa. Su función es calentar la comida, así que el calor que llega a la comida es energía útil. El calor que solo calienta el aire de alrededor es energía disipada.\n\nUn porcentaje indica una parte de un total. La eficiencia (o rendimiento) indica qué porcentaje de la energía es útil. Aquí escribimos los decimales con coma, y usamos · para multiplicar y : para dividir. En algunos países se usan el punto, × y ÷.\n\neficiencia = (energía útil : energía recibida) · 100 %\n\nEste es un ejemplo con números inventados. Una bomba de agua eléctrica es un aparato que sube agua. La bomba recibe 800 J, y 520 J sirven para subir el agua.\n520 : 800 = 0,65\n0,65 · 100 % = 65 %\nLa eficiencia de la bomba es del 65 %. El signo % significa «de cada 100». Así que, de cada 100 J que recibe la bomba, 65 J son útiles. De los 800 J que recibe, 520 J son útiles. Los otros 280 J calientan la bomba y el aire, y producen sonido. 520 J + 280 J = 800 J, así que no falta nada de energía.\n\nLa eficiencia no indica lo potente que es un aparato. La potencia es la cantidad de energía que un aparato transfiere cada segundo. Compara dos bombas que suben agua a la misma altura. Estos números también son inventados.\nBomba pequeña: recibe 200 J cada segundo. De esos 200 J, 120 J son útiles. (120 : 200) · 100 % = 60 %.\nBomba grande: recibe 2000 J cada segundo. De esos 2000 J, 900 J son útiles. (900 : 2000) · 100 % = 45 %.\n\nLa bomba grande es más potente. Sube más agua cada segundo. La bomba pequeña es más eficiente. Disipa un porcentaje menor de su energía."
+    },
+    {
+      "heading": "Las fuentes renovables se reponen a medida que las usamos",
+      "body": "Una fuente de energía es algo de lo que podemos obtener energía.\n\nLa naturaleza repone todo el tiempo una fuente renovable, así que podemos seguir usándola.\nLuz del Sol: sigue llegando luz nueva. El Sol seguirá brillando durante muchísimo tiempo.\nViento: el Sol calienta unas partes del aire más que otras, y así se forma viento nuevo todo el tiempo.\nAgua en movimiento: la lluvia vuelve a llenar los ríos una y otra vez.\n\nDe una fuente no renovable hay solo una cantidad limitada. No se repone a medida que la usamos.\nCarbón, petróleo y gas natural: se llaman combustibles fósiles. En esta lección, «carbón» es el carbón mineral, no el carbón vegetal, que se hace con madera. Hace mucho tiempo, plantas y animales murieron y quedaron enterrados. Muy lentamente, durante millones de años, se transformaron en estos combustibles.\nUranio: es un metal que las centrales nucleares (o plantas nucleares) usan para producir electricidad. Se extrae del subsuelo, y hay una cantidad limitada.\n\nLa leña es madera para quemar. Puede ser renovable, pero solo cuando crecen suficientes árboles nuevos para reemplazar los que se cortan. Imagina un bosque con 1000 árboles. Cada año se cortan 80 árboles, y solo crecen 50 árboles nuevos. El bosque pierde 30 árboles cada año. Si nada cambia, un día ya no quedará ningún árbol.\n\nRenovable no significa «siempre disponible». Un panel solar no produce electricidad en la oscuridad. El viento puede parar. Una sequía es un período largo con muy poca lluvia. Durante una sequía, los ríos llevan menos agua, así que pueden dar menos electricidad."
+    },
+    {
+      "heading": "Una central eléctrica transforma energía en electricidad",
+      "body": "Una central eléctrica (planta eléctrica o usina, según el país) no crea energía. Toma energía de una fuente y transforma una parte de ella en electricidad. Eso es lo que significa «producir electricidad».\n\nUna central de carbón funciona en varios pasos.\nPaso 1. El carbón se quema, y la energía que tenía almacenada calienta agua.\nPaso 2. El agua hierve y se convierte en vapor, que es un gas caliente.\nPaso 3. El vapor empuja las aspas (o palas) de una turbina, y la turbina gira. Una turbina se parece a un ventilador, pero es el vapor lo que la empuja y la hace girar.\nPaso 4. La turbina hace girar un generador. Un generador es una máquina que produce electricidad solo mientras algo la hace girar.\nPaso 5. Los cables llevan la electricidad a las casas.\nEl vapor que sale de la turbina se enfría y se convierte otra vez en agua. Esa agua regresa para calentarse de nuevo.\n\nSigue el camino de la energía. Primero está almacenada en el carbón. Luego es energía térmica en el vapor. Después es energía cinética en la turbina. Al final, una parte sale en forma de electricidad. Por el camino, mucha energía se escapa en forma de calor. Otra parte se escapa en forma de sonido. Esta energía que se escapa es energía disipada.\n\nMuchas centrales que queman petróleo o gas natural funcionan de manera parecida. En una central nuclear no se quema nada. El uranio, como todo lo que nos rodea, está formado por partes pequeñísimas llamadas átomos. Cuando los átomos de uranio se parten, liberan energía, y esa energía calienta el agua. Luego, el vapor hace girar una turbina.\n\nCon el viento y con el agua no hace falta vapor. El aire en movimiento puede empujar una turbina y hacerla girar. El agua que cae desde una represa (o presa) también puede hacerlo. Una represa es un muro que retiene el agua de un río. Tanto con el viento como con el agua, la turbina hace girar después un generador.\n\nEn esta lección, llamamos «panel solar» al tipo de panel que produce electricidad (el panel fotovoltaico). No tiene turbina ni partes que se muevan. Transforma luz en electricidad. Necesita luz, no calor. Cuando el cielo está nublado, sigue funcionando, pero produce menos electricidad, y a veces muy poca. Con la misma luz, un panel muy caliente no funciona tan bien como uno menos caliente."
+    },
+    {
+      "heading": "Todas las fuentes tienen ventajas y desventajas",
+      "body": "Aquí tienes algunos puntos para comparar. La lista no está completa. Algunos puntos hablan del dióxido de carbono. Es un gas. Cuando aumenta la cantidad de este gas en el aire, la Tierra se calienta más.\n\nLuz del Sol. Ventajas: un panel solar no emite dióxido de carbono mientras funciona, y necesita poco mantenimiento. Desventajas: produce menos electricidad cuando el cielo está nublado, y no produce nada en la oscuridad.\n\nViento. Ventajas: una turbina eólica (o aerogenerador), es decir, una turbina que gira con el viento, no emite dióxido de carbono mientras funciona. Desventajas: produce poca electricidad cuando el viento es débil. Es posible que las personas que viven cerca de muchas turbinas las oigan.\n\nAgua en movimiento. Ventajas: la lluvia vuelve a llenar los ríos, y no se quema ningún combustible. Desventajas: una represa cambia el terreno que la rodea. También puede hacer daño a las plantas y a los animales de ese lugar.\n\nLeña. Ventajas: pueden crecer árboles nuevos. Desventajas: respirar el humo de la leña es dañino para la salud. Además, al quemarse, la leña emite gases que calientan la Tierra, y los árboles nuevos necesitan años para crecer.\n\nCarbón, petróleo y gas natural. Ventajas: almacenan mucha energía, y quemarlos es una forma sencilla de liberarla. Desventajas: su cantidad es limitada. Al quemarse, emiten dióxido de carbono. El dióxido de carbono del aire hace que el calor salga de la Tierra más despacio. Por eso, la Tierra se calienta más. Al quemarse, el carbón también puede echar al aire humo y gases dañinos. Algunas centrales eliminan una parte del humo y de los gases antes de que lleguen al aire.\n\nUranio. Ventajas: una cantidad pequeña da mucha energía. La central casi no emite dióxido de carbono mientras funciona. Desventajas: su cantidad es limitada. El combustible de uranio no se quema, y no desaparece después de usarlo. Quedan residuos (desechos), y esos residuos son peligrosos para los seres vivos durante muchísimo tiempo. Hay que almacenar los residuos con cuidado. Un accidente grave puede hacer daño a las personas y a la naturaleza durante muchos años.\n\nAhora compara el uranio y las represas. El uranio no es renovable, pero sus centrales casi no emiten dióxido de carbono mientras funcionan. El agua en movimiento es renovable, pero una represa puede hacer daño a la naturaleza.\n\nPor eso, «renovable» no significa «que no hace daño». «Renovable» significa que la fuente se repone. Esa palabra no indica qué daño hace la fuente."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Omar tiene una lámpara pequeña con una bombilla (un foco) y una batería. La lámpara está apagada. ¿Dónde está ahora la energía que la lámpara necesita para iluminar?",
+      "choices": ["No existe hasta que la lámpara se enciende", "Está en la bombilla, lista para transformarse en luz", "Está en las sustancias químicas de la batería"],
+      "answer": 2,
+      "explanation": "Una batería almacena energía en sus sustancias químicas, aunque la lámpara esté apagada. Una cosa puede tener energía aunque nada se mueva ni brille. La energía llega a la bombilla solo cuando una corriente la lleva hasta allí. Encender la lámpara no crea energía nueva.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una caja está en un estante alto. Tiene 80 J debidos a la altura a la que está. Luego se cae. En cierto momento, todavía tiene 30 J debidos a la altura. ¿Cuánta energía cinética tiene la caja en ese momento? Los números son inventados, y no tenemos en cuenta el efecto del aire.",
+      "choices": ["50 J", "80 J", "110 J"],
+      "answer": 0,
+      "explanation": "El total sigue siendo de 80 J. Todavía hay 30 J debidos a la altura. 80 J − 30 J = 50 J, así que la energía cinética es de 50 J. La energía cinética llega a 80 J únicamente al final, justo antes de que la caja llegue al suelo. Si elegiste 110 J, sumaste 80 y 30, pero la caída no crea energía nueva.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Ana va en bicicleta por una carretera plana. Los frenos rozan contra las ruedas, y la bicicleta se detiene. ¿Qué pasó con la mayor parte de la energía cinética de la bicicleta?",
+      "choices": ["Se destruyó, así que ahora no está en ninguna parte", "Se transformó en energía térmica en los frenos y las ruedas", "Está almacenada en la bicicleta, lista para moverla otra vez"],
+      "answer": 1,
+      "explanation": "El rozamiento transforma energía cinética en energía térmica, así que los frenos y las ruedas se calientan. La bicicleta está quieta, y por eso parece que la energía ya no existe. Pero la energía nunca se destruye. Tampoco está lista para mover otra vez la bicicleta. Para volver a arrancar, Ana tiene que pedalear.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un horno calienta el pan que tiene dentro. Un teléfono se calienta mientras reproduce música. ¿Qué calor es energía disipada?",
+      "choices": ["Solo el calor que pasa al pan", "Solo el calor que calienta el teléfono", "Los dos, porque el calor nunca es útil"],
+      "answer": 1,
+      "explanation": "Primero pregúntate cuál es la función de cada aparato. La función del horno es calentar el pan, así que esa energía es útil. La función del teléfono es reproducir música, así que el calor del teléfono es energía disipada. El calor no siempre es energía disipada. Depende de la función del aparato.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un ventilador eléctrico recibe 500 J de energía. De esos 500 J, 300 J son energía disipada. ¿Cuál es la eficiencia del ventilador? Los números son inventados.",
+      "choices": ["40 %", "60 %", "67 %"],
+      "answer": 0,
+      "explanation": "Primero calcula la energía útil. 500 J − 300 J = 200 J. Después, divide la energía útil entre toda la energía recibida. (200 : 500) · 100 % = 40 %. El 60 % es el porcentaje de energía disipada, porque (300 : 500) · 100 % = 60 %. Si divides 200 entre los 300 J de energía disipada, obtienes más o menos el 67 %. Pero hay que dividir entre toda la energía recibida, es decir, entre 500 J.",
+      "reviewed": false
+    },
+    {
+      "prompt": "El aparato rojo tiene una eficiencia del 90 %. El aparato azul tiene una eficiencia del 50 %. No sabes nada más sobre ellos. ¿Qué puedes afirmar con seguridad?",
+      "choices": ["El aparato rojo transfiere más energía cada segundo", "El aparato rojo recibe más energía que el azul", "El aparato rojo disipa un porcentaje menor de su energía"],
+      "answer": 2,
+      "explanation": "El aparato rojo disipa el 10 % de su energía, y el azul disipa el 50 %. La eficiencia es un porcentaje, así que no indica una cantidad de energía. El aparato azul podría ser mucho más grande. Entonces podría recibir más energía que el rojo, y también transferir más energía cada segundo.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Estas tres frases sobre el carbón son verdaderas. ¿Cuál explica por qué el carbón no es renovable?",
+      "choices": ["Al quemarse, el carbón emite dióxido de carbono", "El carbón nuevo tarda millones de años en formarse", "El carbón contiene una gran cantidad de energía"],
+      "answer": 1,
+      "explanation": "«No renovable» significa que la fuente no se repone a medida que la usamos. El carbón nuevo se forma demasiado despacio para eso. El dióxido de carbono es una desventaja del carbón, y la energía almacenada es una ventaja. Pero esas dos frases no dicen si el carbón se repone.",
+      "reviewed": false
+    },
+    {
+      "prompt": "En una central de carbón, el carbón se quema y el agua hierve. Pero la turbina está rota y no puede girar. ¿Qué pasa?",
+      "choices": ["Se produce menos electricidad, porque el carbón todavía da algo de energía", "Se produce la misma cantidad, porque el vapor entra en los cables", "No se produce electricidad, porque nada hace girar el generador"],
+      "answer": 2,
+      "explanation": "Un generador produce electricidad solo mientras algo lo hace girar. Aquí tiene que hacerlo la turbina. El carbón que se quema todavía da energía, pero al final esa energía solo se escapa en forma de calor. El vapor no entra en los cables. Su función es empujar la turbina.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un panel solar, del tipo que produce electricidad, está en una habitación muy caliente y completamente oscura. ¿Cuánta electricidad produce?",
+      "choices": ["Ninguna, porque no le llega ninguna luz", "Un poco, porque puede usar una parte del calor", "Mucha, porque la habitación está muy caliente"],
+      "answer": 0,
+      "explanation": "Un panel solar transforma luz en electricidad. Sin luz, no produce nada. No puede usar el calor de la habitación. En los días de sol a menudo hace calor, así que es fácil pensar que la electricidad viene del calor. En realidad, con la misma luz, un panel muy caliente no funciona tan bien como uno menos caliente.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Kofi dice: «Esta represa nueva no puede hacer daño a la naturaleza, porque el agua en movimiento es renovable». ¿Cuál es la mejor respuesta?",
+      "choices": ["Tienes razón. Una fuente renovable no hace ningún daño.", "Te equivocas. «Renovable» solo significa que la fuente se repone.", "Te equivocas. El agua en movimiento no es renovable, porque la lluvia puede parar."],
+      "answer": 1,
+      "explanation": "«Renovable» significa que la naturaleza repone la fuente. Esa palabra no dice nada sobre el daño. Una represa cambia el terreno y puede hacer daño a las plantas y a los animales. El agua en movimiento sigue siendo renovable. Durante una sequía puede haber menos agua por un tiempo, pero la lluvia vuelve a llenar los ríos.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "From siyavula.com: Natural Sciences Grade 7, section 11.1, Renewable and non-renewable energy. https://www.siyavula.com/read/za/natural-sciences/grade-7/sources-of-energy/11-sources-of-energy (CC BY 3.0)",
+    "From siyavula.com: Natural Sciences Grade 7, chapter 12, Potential and kinetic energy. https://www.siyavula.com/read/za/natural-sciences/grade-7/potential-and-kinetic-energy/12-potential-and-kinetic-energy (CC BY 3.0)",
+    "From siyavula.com: Natural Sciences Grade 7, section 15.1, Useful and wasted energy. https://www.siyavula.com/read/za/natural-sciences/grade-7/energy-transfer-to-surroundings/15-energy-transfer-to-surroundings (CC BY 3.0)",
+    "From siyavula.com: Natural Sciences Grade 7, section 13.1, Heating as a transfer of energy. https://www.siyavula.com/read/za/natural-sciences/grade-7/heat-energy-transfer/13-heat-energy-transfer (CC BY 3.0)",
+    "From siyavula.com: Natural Sciences Grade 7, section 17.1, Energy and Change Glossary. https://www.siyavula.com/read/za/natural-sciences/grade-7/energy-and-change-glossary/17-energy-and-change-glossary (CC BY 3.0)",
+    "From siyavula.com: Natural Sciences Grade 8, section 10.1, Circuits and current electricity, part on cells. https://www.siyavula.com/read/za/natural-sciences/grade-8/energy-transfer-in-electrical-systems/10-energy-transfer-in-electrical-systems (CC BY 3.0)",
+    "From siyavula.com: Natural Sciences Grade 9, section 17.1, What is resistance?, part on useful resistance. https://www.siyavula.com/read/za/natural-sciences/grade-9/resistance/17-resistance (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 22.2, Potential energy. https://www.siyavula.com/read/za/physical-sciences/grade-10/mechanical-energy/22-mechanical-energy-02 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 22.5, Conservation of mechanical energy. https://www.siyavula.com/read/za/physical-sciences/grade-10/mechanical-energy/22-mechanical-energy-05 (CC BY 3.0)",
+    "U.S. Department of Energy, Fossil Energy Study Guide: Coal, pages 1, 5, 6 and 7. https://www.energy.gov/sites/prod/files/Elem_Coal_Studyguide.pdf",
+    "U.S. Department of Energy, Fossil. https://www.energy.gov/fossil",
+    "U.S. Department of Energy, Nuclear 101: How Does a Nuclear Reactor Work? https://www.energy.gov/ne/articles/nuclear-101-how-does-nuclear-reactor-work",
+    "U.S. Department of Energy, Nuclear Fuel Facts: Uranium. https://www.energy.gov/ne/nuclear-fuel-facts-uranium",
+    "U.S. Department of Energy, How Do Wind Turbines Work? https://www.energy.gov/cmei/systems/how-do-wind-turbines-work",
+    "U.S. Department of Energy, How Hydropower Works. https://www.energy.gov/cmei/water/how-hydropower-works",
+    "U.S. Department of Energy, Effects of Climate Change on Federal Hydropower, December 2023, PDF pages 3, 14 and 17. https://www.energy.gov/sites/default/files/2024-05/effects-of-climate-change-on-hydropower_2023-12.pdf",
+    "U.S. Department of Energy, How Does Solar Energy Work?, part on photovoltaics. https://www.energy.gov/cmei/systems/how-does-solar-energy-work",
+    "U.S. Department of Energy, Solar Photovoltaic Performance and Efficiency Basics, part on temperature. https://www.energy.gov/cmei/systems/solar-photovoltaic-performance-and-efficiency-basics",
+    "U.S. Department of Energy, Forrestal solar fact sheet, 2008, page 2. https://www.energy.gov/articles/forrestalsolarfactsheetpdf",
+    "U.S. Department of Energy, 2023 Billion-Ton Report, chapter 4, Biomass from the Forested Land Base, PDF pages 6 and 8. https://www.energy.gov/sites/default/files/2024-03/beto-2023-billion-ton-report_4-forestry.pdf",
+    "U.S. Environmental Protection Agency, Wood Smoke and Your Health, last updated October 13, 2026. https://www.epa.gov/burnwise/wood-smoke-and-your-health",
+    "NASA, The Causes of Climate Change. https://science.nasa.gov/climate-change/causes/",
+    "Department for Education, England, Biology, Chemistry and Physics GCSE subject content, June 2015, PDF pages 34 and 46. https://assets.publishing.service.gov.uk/media/5cd2b951ed915d50c208b4d5/GCSE_single_science_updated_May_2019.pdf (Open Government Licence v3.0)",
+    "Department for Education, England, National curriculum in England: science programmes of study, key stage 3 physics, Energy. https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study (Open Government Licence v3.0)",
+    "The Siyavula pages are under a Creative Commons Attribution License. We used their facts and wrote our own words.",
+    "Contains public sector information licensed under the Open Government Licence v3.0.",
+    "Uses information from NASA pages. NASA has not checked this lesson."
+  ]
+}

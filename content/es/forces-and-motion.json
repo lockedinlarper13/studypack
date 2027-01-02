@@ -1,0 +1,316 @@
+{
+  "formatVersion": 2,
+  "id": "forces-and-motion-es",
+  "translationOf": "forces-and-motion",
+  "title": "Fuerzas y movimiento: la lección completa",
+  "language": "es",
+  "subject": "Física",
+  "level": "De 14 a 16 años",
+  "edition": 2,
+  "lesson": [
+    {
+      "heading": "Qué es una fuerza",
+      "body": "Una fuerza es un empujón o un tirón. En algunos países, tirar de algo se dice «jalar». Una fuerza puede cambiar lo rápido que va un objeto, hacia dónde va o su forma.\n\nMedimos la fuerza en newtons. El símbolo del newton es N.\n\nEjemplo: Mei aprieta una bola de arcilla blanda. La fuerza de su mano cambia la forma de la bola. Después Mei la lanza. La fuerza de su mano pone la bola en movimiento. Una pared detiene la bola. La fuerza de la pared cambia la velocidad de la bola. En esta lección, velocidad significa lo rápido que va algo."
+    },
+    {
+      "heading": "Fuerzas de contacto",
+      "body": "Algunas fuerzas solo actúan cuando dos cosas se tocan.\n\nFuerza normal: una superficie empuja lo que está apoyado en ella. Muchos libros la llaman solo «la normal».\nRozamiento: actúa cuando dos superficies se deslizan, o tienden a deslizarse, una sobre otra. También se llama fricción.\nTensión: la fuerza con la que tira una cuerda o un hilo.\nResistencia del aire: el aire empuja en contra de las cosas que se mueven a través de él.\n\nEjemplo: Yusuf arrastra una caja por el suelo (el piso) con una cuerda. La tensión de la cuerda tira de la caja hacia adelante. El rozamiento con el suelo empuja la caja hacia atrás. El suelo también empuja la caja hacia arriba. Esa es la fuerza normal."
+    },
+    {
+      "heading": "Fuerzas a distancia",
+      "body": "Algunas fuerzas actúan sin que las cosas se toquen.\n\nLa gravedad de la Tierra atrae las cosas hacia ella.\nUn imán puede atraer un clip de acero sin tocarlo.\nLas cargas eléctricas pueden atraerse o repelerse, es decir, empujarse.\n\nEjemplo: Diego lanza una pelota al aire de una patada. Su pie la empuja solo mientras la toca. La gravedad atrae la pelota hacia abajo todo el tiempo, cuando sube y cuando baja."
+    },
+    {
+      "heading": "Una fuerza tiene intensidad, dirección y sentido",
+      "body": "Para describir una fuerza, di cuánto vale y hacia dónde apunta. Ese valor es su intensidad, que también se llama módulo. En algunos países se llama magnitud. La dirección es la línea en la que actúa la fuerza, por ejemplo, horizontal o vertical. El sentido es hacia qué lado de esa línea apunta. 10 N hacia la izquierda no es lo mismo que 10 N hacia la derecha. La dirección es la misma, pero el sentido es el contrario.\n\nEn un dibujo, usa una flecha. La flecha apunta hacia donde apunta la fuerza. Una flecha más larga significa una fuerza mayor.\n\nEjemplo: Dos amigos empujan una puerta pesada. Cada uno empuja con 60 N. Si los dos empujan hacia el mismo lado, la puerta se abre. Si empujan en el mismo sitio, pero cada uno desde un lado, la puerta no se mueve."
+    },
+    {
+      "heading": "La masa y el peso son diferentes",
+      "body": "La masa es la cantidad de materia que tiene un objeto. La medimos en kilogramos (kg). Es la misma en todas partes.\n\nEl peso es la atracción de la gravedad sobre el objeto. Es una fuerza, así que lo medimos en newtons (N). Cambia de un lugar a otro.\n\nEn la Tierra, la gravedad atrae cada kilogramo con una fuerza de unos 9,8 N.\npeso = masa · 9,8\n\nAlgunas escuelas usan 10 o 9,81. Usa el número que te den en clase. Aquí escribimos los decimales con coma, y usamos · para multiplicar y : para dividir. En algunos países se usan el punto, × y ÷.\n\nEjemplo: Una bolsa tiene una masa de 5 kg.\nEn la Tierra, 5 · 9,8 = 49\nSu peso es de 49 N.\n\nLa gravedad de la Luna es más o menos la sexta parte de la gravedad de la Tierra.\nEn la Luna, 49 : 6 es más o menos 8\nSu peso es de unos 8 N. Su masa sigue siendo de 5 kg."
+    },
+    {
+      "heading": "Cuánta fuerza es un newton",
+      "body": "Pon un objeto de 100 g sobre tu mano abierta. 100 g son 0,1 kg.\n0,1 · 9,8 = 0,98\nEl objeto empuja tu mano hacia abajo con más o menos 1 N.\n\nAhora piensa en cosas más grandes.\n\nUna bolsa de arroz de 1 kg pesa unos 10 N.\nUn niño con una masa de 30 kg pesa unos 300 N.\nUn coche (carro o auto) pequeño, con una masa de 1000 kg, pesa unos 9800 N.\n\nEstos números te ayudan a comprobar tus respuestas. Si te sale que una mochila escolar pesa 5000 N, algo está mal.\n\nEjemplo: Nadia calcula el peso de una caja de 6 kg y le sale 0,6 N. Eso es menos que el peso de 100 g. Nadia repasa la cuenta y descubre que dividió 6 entre 9,8. La respuesta correcta es 6 · 9,8 = 58,8, es decir, 58,8 N."
+    },
+    {
+      "heading": "La fuerza normal",
+      "body": "Un libro que está sobre una mesa no se cae. La gravedad lo atrae hacia abajo, y la mesa lo empuja hacia arriba. La fuerza que la mesa ejerce (hace) sobre el libro es la fuerza normal.\n\nUna superficie horizontal no tiene pendiente. Así son los suelos planos y las carreteras planas de esta lección. En una superficie horizontal, la fuerza normal suele valer lo mismo que el peso. Esto se cumple si el objeto no sube ni baja y ninguna otra fuerza actúa en la dirección vertical.\n\nEjemplo: Una caja de 3 kg está apoyada en un suelo horizontal.\n3 · 9,8 = 29,4\nLa gravedad la atrae hacia abajo con 29,4 N. El suelo la empuja hacia arriba con 29,4 N.\n\nAhora pon encima otra caja de 3 kg. El suelo empuja hacia arriba la caja de abajo con 58,8 N, porque sostiene las dos cajas."
+    },
+    {
+      "heading": "Qué hace el rozamiento",
+      "body": "El rozamiento actúa a lo largo de una superficie. Se opone a que las cosas se deslicen.\n\nEl rozamiento máximo que puede haber depende de dos cosas. Una es cómo son las superficies. La otra es con cuánta fuerza se aprietan una contra otra. Con superficies ásperas, el rozamiento máximo suele ser mayor que con superficies lisas. Una caja pesada puede tener más rozamiento con el suelo que una caja ligera.\n\nEl rozamiento puede ser útil. Sin él, tus zapatos resbalarían y los frenos no funcionarían. También puede ser un problema. Calienta las piezas que se mueven y las desgasta.\n\nEjemplo: Frótate las manos rápido. Se calientan. Eso es el rozamiento. Ahora aprieta más una mano contra la otra y frota otra vez. Cuesta más moverlas, porque hay más rozamiento."
+    },
+    {
+      "heading": "El rozamiento puede crecer, hasta un límite",
+      "body": "Si empujas con poca fuerza una caja pesada, no se mueve. El rozamiento empuja la caja en sentido contrario, con la misma fuerza que tú. Si empujas más, el rozamiento también crece. Pero tiene un límite. Si empujas con más fuerza que ese límite, la caja empieza a moverse.\n\nEjemplo: Para una caja, el límite es de 80 N.\n\nEmpujas con 30 N. El rozamiento es de 30 N. La caja sigue quieta.\nEmpujas con 70 N. El rozamiento es de 70 N. La caja sigue quieta.\nEmpujas con 100 N. Es más que el límite, así que la caja se mueve. Cuando ya se desliza, el rozamiento es de unos 80 N o un poco menos. No crece hasta 100 N.\n\nUn error común es decir que aquí el rozamiento siempre es de 80 N. Cuando la caja está quieta, el rozamiento solo iguala la fuerza con la que empujas."
+    },
+    {
+      "heading": "Cómo dibujar un diagrama de fuerzas",
+      "body": "Un diagrama de fuerzas muestra todas las fuerzas que actúan sobre un objeto. También se llama diagrama de cuerpo libre.\n\n1. Dibuja el objeto como un rectángulo o un punto.\n2. Dibuja una flecha recta hacia abajo para su peso.\n3. Pregúntate qué cosas tocan el objeto. Dibuja una flecha para cada fuerza que esas cosas ejercen sobre él. Si hay cerca un imán o una carga eléctrica, dibuja también su fuerza.\n4. Haz más largas las flechas de las fuerzas mayores.\n5. Escribe junto a cada flecha el nombre de la fuerza y cuánto vale.\n\nDibuja solo las fuerzas que actúan sobre el objeto. No dibujes las fuerzas que el objeto ejerce sobre otras cosas.\n\nEjemplo: Una lámpara cuelga de un cable y no se mueve. Dibuja dos flechas. El peso apunta hacia abajo. La tensión del cable apunta hacia arriba. Las flechas miden lo mismo, porque la lámpara está quieta."
+    },
+    {
+      "heading": "Suma las fuerzas que actúan en una misma dirección",
+      "body": "La fuerza resultante es la fuerza que, ella sola, tendría el mismo efecto que todas las fuerzas juntas. Algunos libros la llaman fuerza neta.\n\n1. Suma las fuerzas que tienen un mismo sentido.\n2. Suma las fuerzas que tienen el sentido contrario.\n3. Al total mayor, réstale el total menor. La fuerza resultante tiene el sentido del total mayor. Si los dos totales son iguales, la fuerza resultante es de 0 N.\n\nEjemplo 1: Lina empuja una caja hacia la derecha con 50 N. El rozamiento empuja la caja hacia la izquierda con 20 N.\n50 − 20 = 30\nLa fuerza resultante es de 30 N hacia la derecha.\n\nEjemplo 2: Lina y Omar empujan un carrito hacia la derecha, con 40 N y 35 N. El rozamiento empuja el carrito hacia la izquierda con 25 N.\n40 + 35 = 75\n75 − 25 = 50\nLa fuerza resultante es de 50 N hacia la derecha."
+    },
+    {
+      "heading": "Estudia cada dirección por separado",
+      "body": "Las fuerzas verticales (hacia arriba o hacia abajo) no anulan las fuerzas horizontales (hacia la izquierda o hacia la derecha). Por eso, haz las cuentas de cada dirección por separado.\n\nEjemplo: Alguien arrastra una caja de 10 kg por un suelo horizontal.\n\nEn vertical:\nEl peso es 10 · 9,8 = 98, es decir, 98 N hacia abajo.\nLa fuerza normal es de 98 N hacia arriba.\n98 − 98 = 0\n\nEn horizontal:\nLa fuerza que tira de la caja es de 60 N hacia la derecha.\nEl rozamiento es de 45 N hacia la izquierda.\n60 − 45 = 15\n\nLa fuerza resultante es de 15 N hacia la derecha. La caja no se mueve hacia arriba ni hacia abajo."
+    },
+    {
+      "heading": "Fuerzas equilibradas: la primera ley de Newton",
+      "body": "Si la fuerza resultante es de 0 N, las fuerzas están equilibradas. Entonces el movimiento no cambia.\n\nUn objeto que está quieto (en reposo) sigue quieto.\nUn objeto que se mueve mantiene la misma velocidad, en línea recta.\n\nEsta es la primera ley de Newton.\n\nEjemplo 1: Una taza está apoyada en un estante. Su peso y la fuerza normal se equilibran. La taza sigue quieta.\n\nEjemplo 2: Un tren va por una vía recta y horizontal, siempre a 20 metros por segundo. Su velocidad no cambia. Tampoco cambian su dirección ni su sentido. Por eso, las fuerzas que actúan sobre él también tienen que estar equilibradas."
+    },
+    {
+      "heading": "Por qué los objetos en movimiento se frenan y se detienen",
+      "body": "Cuando dejas de empujar un objeto en movimiento, suele ir cada vez más despacio hasta detenerse. Mucha gente cree que se le ha gastado la fuerza. Eso es falso. Un objeto no lleva una fuerza dentro. Si ninguna fuerza actúa en contra de él, sigue moviéndose sin que nadie lo empuje.\n\nLa mayoría de las cosas que nos rodean se frenan porque el rozamiento y la resistencia del aire actúan en contra de ellas.\n\nEjemplo 1: Una pelota rueda sobre la hierba (el pasto) y se detiene pronto. Sobre hielo liso llega mucho más lejos, porque hay menos rozamiento.\n\nEjemplo 2: Mariam va en bicicleta por una carretera recta y horizontal, a una velocidad constante. El rozamiento y la resistencia del aire empujan hacia atrás a Mariam y a la bicicleta, con 20 N en total. Cuando Mariam pedalea, la carretera empuja la bicicleta hacia adelante con 20 N. Las fuerzas están equilibradas, así que su velocidad no cambia. Si deja de pedalear, las fuerzas hacia atrás ya no están equilibradas. Entonces Mariam va cada vez más despacio."
+    },
+    {
+      "heading": "La inercia: por qué usamos el cinturón de seguridad",
+      "body": "Un objeto sigue quieto, o sigue moviéndose igual, mientras la fuerza resultante sobre él es de 0 N. Esto se llama inercia.\n\nUn objeto con más masa tiene más inercia. Cuesta más ponerlo en marcha, detenerlo o cambiar su dirección.\n\nEjemplo: Un coche va a 15 metros por segundo. Las personas que van dentro también se mueven a 15 metros por segundo. El coche choca contra algo y se detiene. Todavía ninguna fuerza ha detenido a las personas, así que siguen moviéndose hacia adelante. El cinturón de seguridad tira de ellas hacia atrás y las frena.\n\nNada las lanza hacia adelante. Ya se estaban moviendo."
+    },
+    {
+      "heading": "Qué significa la aceleración",
+      "body": "La aceleración te dice si la velocidad o la dirección de un objeto cambian rápido o despacio.\n\nPara un movimiento en línea recta, divide el cambio de velocidad entre el tiempo:\naceleración = cambio de velocidad / tiempo\n\nLa velocidad se mide en metros por segundo (m/s). El tiempo se mide en segundos (s). Por eso, la aceleración se mide en m/s².\n\nEjemplo 1: Un autobús parte del reposo, es decir, de 0 m/s. Después de 6 segundos va a 12 m/s.\n12 − 0 = 12\n12 : 6 = 2\nSu aceleración es de 2 m/s². Su velocidad aumenta 2 m/s cada segundo.\n\nEjemplo 2: Una bicicleta frena y pasa de 10 m/s a 0 m/s en 5 segundos.\n10 − 0 = 10\n10 : 5 = 2\nSu velocidad disminuye 2 m/s cada segundo. Su aceleración es de 2 m/s², hacia atrás.\n\nMuchos libros lo escriben así: −2 m/s². Aquí, hacia adelante es positivo, así que el signo menos significa hacia atrás."
+    },
+    {
+      "heading": "Fuerzas no equilibradas: la segunda ley de Newton",
+      "body": "Si la fuerza resultante no es de 0 N, el objeto acelera. Acelera en la misma dirección y en el mismo sentido que la fuerza resultante.\n\nfuerza resultante = masa · aceleración\n\nLa fuerza se mide en N. La masa se mide en kg. La aceleración se mide en m/s².\n\nUna forma corta de escribirlo es F = ma. F es la fuerza resultante, m es la masa y a es la aceleración.\n\nEjemplo: Sobre una caja de 10 kg actúa una fuerza resultante de 30 N hacia la derecha.\naceleración = fuerza resultante / masa\n30 : 10 = 3\nLa caja acelera a 3 m/s² hacia la derecha.\n\nSi la fuerza resultante sobre la misma caja es el doble, su aceleración también es el doble.\n60 : 10 = 6\nAhora es de 6 m/s²."
+    },
+    {
+      "heading": "Para tomar una curva también hace falta una fuerza",
+      "body": "También hay aceleración cuando cambia la dirección del movimiento. Por eso, un objeto que toma una curva está acelerando, aunque vaya siempre igual de rápido. Para eso necesita una fuerza resultante que no sea de 0 N.\n\nEjemplo: Un coche toma una curva hacia la derecha, siempre igual de rápido. La carretera empuja las ruedas hacia la derecha. Esa fuerza es el rozamiento. Es la que hace girar el coche.\n\nSi la carretera está cubierta de hielo, hay muy poco rozamiento. El coche puede seguir recto, deslizándose, aunque quien conduce gire el volante. Aquí se cumple otra vez la primera ley.\n\nLas personas que van en el coche sienten como si algo las empujara hacia la izquierda. Pero nada las empuja hacia ese lado. Sus cuerpos tienden a seguir en línea recta mientras el coche gira hacia la derecha."
+    },
+    {
+      "heading": "Calcula la fuerza, la masa o la aceleración",
+      "body": "Si conoces dos de estos números, puedes calcular el tercero.\n\nPara calcular la fuerza resultante, multiplica la masa por la aceleración.\nPara calcular la aceleración, divide la fuerza resultante entre la masa.\nPara calcular la masa, divide la fuerza resultante entre la aceleración.\n\nSi la masa está en gramos, pásala primero a kilogramos. 500 g son 0,5 kg.\n\nEjemplo 1: ¿Qué fuerza resultante le da a un objeto de 4 kg una aceleración de 2,5 m/s²?\n4 · 2,5 = 10\nEs de 10 N.\n\nEjemplo 2: Una fuerza resultante de 45 N actúa sobre un objeto de 15 kg. ¿Cuál es su aceleración?\n45 : 15 = 3\nEs de 3 m/s².\n\nEjemplo 3: Una fuerza resultante de 60 N le da a un objeto una aceleración de 1,5 m/s². ¿Cuál es su masa?\n60 : 1,5 = 40\nSu masa es de 40 kg."
+    },
+    {
+      "heading": "Más masa significa menos aceleración",
+      "body": "Con la misma fuerza resultante, un objeto con más masa tiene menor aceleración.\n\nEjemplo: La fuerza resultante sobre un carrito es de 60 N.\n\nEl carrito vacío tiene una masa de 20 kg.\n60 : 20 = 3\nSu aceleración es de 3 m/s².\n\nEl carrito lleno tiene una masa de 60 kg.\n60 : 60 = 1\nSu aceleración es de 1 m/s².\n\nLa masa del carrito lleno es 3 veces la masa del carrito vacío. Por eso, su aceleración es la tercera parte de la aceleración del carrito vacío. Esta es la razón por la que cuesta más poner en marcha un carrito lleno."
+    },
+    {
+      "heading": "Si hay rozamiento, resuelve el problema en dos pasos",
+      "body": "La segunda ley de Newton usa la fuerza resultante. No usa solo la fuerza que ejerces tú.\n\nPaso 1. Calcula la fuerza resultante.\nPaso 2. Divídela entre la masa.\n\nEjemplo: Priya tira de una caja de 20 kg en línea recta hacia adelante, por un suelo horizontal. Tira con 90 N. El rozamiento es de 50 N.\n\nPaso 1. 90 − 50 = 40\nLa fuerza resultante es de 40 N.\n\nPaso 2. 40 : 20 = 2\nLa aceleración es de 2 m/s².\n\nUn error común es hacer 90 : 20 = 4,5. En ese cálculo falta el rozamiento."
+    },
+    {
+      "heading": "Cómo frenar un objeto",
+      "body": "Para frenar un objeto, la fuerza resultante debe tener el sentido contrario al de su movimiento.\n\nEjemplo: Chen y su bicicleta tienen una masa total de 80 kg. Chen va a 8 m/s y usa los frenos. La fuerza resultante es de 160 N hacia atrás.\n\n160 : 80 = 2\nSu velocidad disminuye 2 m/s cada segundo.\n\n8 : 2 = 4\nChen se detiene después de 4 segundos.\n\nCon una bolsa pesada, la masa total es de 100 kg. La fuerza resultante sigue siendo de 160 N hacia atrás.\n160 : 100 = 1,6\n8 : 1,6 = 5\nAhora necesita 5 segundos. Con la misma velocidad inicial y la misma fuerza, cuanto mayor es la masa, más se tarda en detenerse."
+    },
+    {
+      "heading": "La caída sin aire",
+      "body": "Si no hay aire, todos los objetos caen con la misma aceleración. En la Tierra es de unos 9,8 m/s². La masa no importa.\n\n¿Por qué? Un objeto pesado tiene un peso mayor, que tira de él hacia abajo. Pero también tiene más masa, así que necesita una fuerza mayor para tener la misma aceleración. Estos dos efectos se compensan, y por eso la aceleración es la misma.\n\nEjemplo: Compara dos piedras. Sin aire, el peso es la única fuerza que actúa sobre cada piedra. Por eso, el peso es la fuerza resultante.\n\nPiedra de 2 kg: el peso es 2 · 9,8 = 19,6, es decir, 19,6 N.\n19,6 : 2 = 9,8\n\nPiedra de 10 kg: el peso es 10 · 9,8 = 98, es decir, 98 N.\n98 : 10 = 9,8\n\nLas dos aceleran a 9,8 m/s². Si las sueltas a la vez desde la misma altura, llegan juntas al suelo."
+    },
+    {
+      "heading": "La caída en el aire",
+      "body": "Cuando un objeto cae, la resistencia del aire lo empuja hacia arriba. Cuanto más rápido va el objeto, mayor es la resistencia del aire.\n\nAl principio, el objeto va cada vez más rápido. La resistencia del aire crece. Con el tiempo, puede llegar a valer lo mismo que el peso. Entonces las fuerzas están equilibradas, y la velocidad ya no cambia. Esta velocidad constante se llama velocidad terminal. En física, la velocidad dice lo rápido que va algo y también en qué dirección y en qué sentido.\n\nEjemplo: Ana salta desde un avión. Su masa, con su equipo, es de 80 kg.\n80 · 9,8 = 784\nSu peso es de 784 N.\n\nCuando la resistencia del aire es de 300 N:\n784 − 300 = 484\nLa fuerza resultante es de 484 N hacia abajo, así que Ana todavía va cada vez más rápido. Pero su aceleración disminuye a medida que crece la resistencia del aire.\n\nCuando la resistencia del aire es de 784 N, la fuerza resultante es de 0 N. Ana cae a una velocidad constante.\n\nPrueba esto: Deja caer una hoja de papel extendida. Después, haz una bola con la misma hoja y déjala caer desde la misma altura. La bola tarda menos en llegar al suelo. A la misma velocidad, la bola tiene menos resistencia del aire que la hoja extendida."
+    },
+    {
+      "heading": "Las fuerzas van en parejas: la tercera ley de Newton",
+      "body": "Cuando empujas una cosa, esa cosa también te empuja a ti. Una fuerza nunca está sola: siempre forma pareja con otra. Muchos libros llaman a las dos fuerzas acción y reacción.\n\nLas dos fuerzas valen lo mismo.\nTienen la misma dirección y sentidos contrarios.\nActúan sobre dos objetos distintos.\nActúan al mismo tiempo.\nSon fuerzas del mismo tipo.\n\nPara nombrar la otra fuerza de la pareja, intercambia los dos objetos. «La mano empuja la pared» se convierte en «la pared empuja la mano».\n\nEjemplo: Jamal está de pie sobre hielo y empuja una pared con 40 N. La pared empuja a Jamal con 40 N en sentido contrario. La fuerza que recibe Jamal hace que se deslice y se aleje de la pared."
+    },
+    {
+      "heading": "Cómo las parejas de fuerzas mueven las cosas",
+      "body": "Para moverte hacia adelante, empuja algo hacia atrás. Al mismo tiempo, eso que empujas te empuja a ti hacia adelante. Las dos fuerzas son una pareja de la tercera ley.\n\nCuando caminas, tu pie empuja el suelo hacia atrás. El suelo te empuja hacia adelante. Para esto hace falta rozamiento. Sobre el hielo, el pie resbala.\n\nCuando nadas, tus manos empujan el agua hacia atrás. El agua te empuja hacia adelante.\n\nEn un cohete, el motor empuja gas caliente hacia afuera, por detrás. El gas empuja el cohete hacia adelante. Esto también funciona en el espacio. Un cohete no necesita apoyarse en el aire.\n\nEjemplo: Infla un globo y suéltalo sin hacerle un nudo. El aire sale rápido hacia un lado. El globo vuela hacia el lado contrario."
+    },
+    {
+      "heading": "Por qué un choque cambia más el movimiento del objeto con menos masa",
+      "body": "En un choque, los dos objetos se empujan con fuerzas que valen lo mismo. Pero estas fuerzas no tienen el mismo efecto en cada objeto. El objeto con menos masa tiene mayor aceleración.\n\nEjemplo: Un carrito pequeño de 10 kg y un carrito grande de 50 kg chocan. Cada uno empuja al otro con 100 N. No hay rozamiento, así que ese empujón es la fuerza resultante sobre cada carrito.\n\nPara el carrito pequeño, 100 : 10 = 10\nSu aceleración es de 10 m/s².\n\nPara el carrito grande, 100 : 50 = 2\nSu aceleración es de 2 m/s².\n\nLas fuerzas valen lo mismo. El movimiento del carrito pequeño cambia más, porque tiene menos masa."
+    },
+    {
+      "heading": "Una pareja no es lo mismo que fuerzas equilibradas",
+      "body": "Es fácil confundir estas dos ideas.\n\nLas fuerzas equilibradas actúan sobre un solo objeto. Se anulan, así que el movimiento de ese objeto no cambia.\nEn una pareja de la tercera ley, cada fuerza actúa sobre un objeto distinto. Por eso, las dos fuerzas no pueden anularse.\n\nEjemplo: Un libro está apoyado en una mesa.\n\nLa Tierra atrae el libro hacia abajo. La mesa empuja el libro hacia arriba. Las dos fuerzas actúan sobre el libro, y están equilibradas. No son una pareja de la tercera ley.\n\nEstas son las parejas de verdad:\nLa Tierra atrae el libro hacia abajo, y el libro atrae la Tierra hacia arriba.\nLa mesa empuja el libro hacia arriba, y el libro empuja la mesa hacia abajo.\n\nHazte una pregunta: ¿las dos fuerzas actúan sobre el mismo objeto? Si es así, no son una pareja de la tercera ley."
+    },
+    {
+      "heading": "Cómo resolver un problema de fuerzas",
+      "body": "1. Dibuja un diagrama de fuerzas.\n2. Estudia cada dirección por separado. Las fuerzas verticales suelen estar equilibradas.\n3. Calcula la fuerza resultante en la dirección del movimiento.\n4. Usa fuerza resultante = masa · aceleración.\n5. Escribe la unidad y hacia dónde apunta el resultado.\n6. Pregúntate si la respuesta es razonable.\n\nEjemplo: Carlos tira de una caja de madera de 25 kg hacia la derecha con 130 N. El rozamiento es de 55 N. El suelo es horizontal.\n\nEn vertical: el peso y la fuerza normal se equilibran.\nEn horizontal: 130 − 55 = 75\nLa fuerza resultante es de 75 N hacia la derecha.\n\n75 : 25 = 3\nLa caja acelera a 3 m/s² hacia la derecha.\n\n¿Es razonable la respuesta? La fuerza con la que tira Carlos es mayor que el rozamiento. Así que sí: la caja debe ir cada vez más rápido hacia la derecha."
+    },
+    {
+      "heading": "Qué debes recordar",
+      "body": "Una fuerza es un empujón o un tirón, y se mide en newtons.\nLa masa se mide en kg y no cambia. El peso se mide en N y depende de la gravedad.\nLa fuerza resultante es la fuerza que, ella sola, tendría el mismo efecto que todas las fuerzas juntas.\n\nPrimera ley: si la fuerza resultante es de 0 N, el movimiento no cambia.\nSegunda ley: fuerza resultante = masa · aceleración.\nTercera ley: las fuerzas van en parejas. Las dos valen lo mismo, tienen sentidos contrarios y actúan sobre dos objetos distintos.\n\nEjemplo: Una bicicleta que va a una velocidad constante por una carretera recta es un ejemplo de la primera ley. La misma bicicleta, cuando va cada vez más rápido, es un ejemplo de la segunda. La rueda empuja la carretera hacia atrás, y la carretera empuja la rueda hacia adelante. Ese es un ejemplo de la tercera."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "¿Cuál de estas fuerzas puede actuar sin contacto?",
+      "choices": ["La gravedad", "El rozamiento", "La tensión de una cuerda"],
+      "answer": 0,
+      "explanation": "La gravedad atrae las cosas hacia la Tierra aunque nada las toque. El rozamiento necesita dos superficies que se toquen. La tensión necesita una cuerda unida al objeto.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Rosa tiene una masa de 50 kg en la Tierra. Viaja a la Luna. ¿Qué cambia?",
+      "choices": ["Cambia su masa", "Cambia su peso", "Cambian su masa y su peso"],
+      "answer": 1,
+      "explanation": "La masa es la cantidad de materia que tiene su cuerpo, así que sigue siendo de 50 kg. El peso es la atracción de la gravedad. La gravedad de la Luna es más débil, así que allí su peso es menor.",
+      "reviewed": false
+    },
+    {
+      "prompt": "En la Tierra, la gravedad atrae cada kilogramo con una fuerza de 9,8 N. ¿Cuál es el peso de una bolsa de 4 kg?",
+      "choices": ["4 N", "13,8 N", "39,2 N"],
+      "answer": 2,
+      "explanation": "Peso = masa · 9,8, así que 4 · 9,8 = 39,2. Si elegiste 13,8 N, sumaste los números en vez de multiplicarlos.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una caja con un peso de 30 N está apoyada en un suelo horizontal. ¿Con cuánta fuerza la empuja el suelo hacia arriba?",
+      "choices": ["30 N", "15 N", "0 N, porque el suelo no se mueve"],
+      "answer": 0,
+      "explanation": "La caja está quieta, así que las fuerzas que actúan sobre ella están equilibradas. El suelo tiene que empujar hacia arriba con una fuerza que vale lo mismo que el peso. Una superficie puede empujar sin moverse.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una caja pesada no se mueve hasta que la empujas con más de 80 N. La empujas con 50 N. ¿Cuánto vale el rozamiento sobre ella?",
+      "choices": ["80 N", "50 N", "0 N"],
+      "answer": 1,
+      "explanation": "La caja está quieta, así que las fuerzas están equilibradas. El rozamiento iguala tu fuerza de 50 N. El valor de 80 N es solo el máximo que puede alcanzar el rozamiento antes de que la caja se mueva.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Alguien empuja una caja hacia la derecha con 80 N. El rozamiento empuja la caja hacia la izquierda con 30 N. ¿Cuál es la fuerza resultante?",
+      "choices": ["110 N hacia la derecha", "50 N hacia la izquierda", "50 N hacia la derecha"],
+      "answer": 2,
+      "explanation": "Las fuerzas tienen sentidos contrarios, así que a la fuerza mayor réstale la menor: 80 − 30 = 50. La fuerza mayor apunta hacia la derecha, así que la fuerza resultante apunta hacia la derecha.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Dos personas empujan un coche hacia la derecha con 200 N y 250 N. El rozamiento empuja el coche hacia la izquierda con 150 N. ¿Cuál es la fuerza resultante?",
+      "choices": ["600 N hacia la derecha", "300 N hacia la derecha", "100 N hacia la derecha"],
+      "answer": 1,
+      "explanation": "Suma las fuerzas que apuntan hacia la derecha: 200 + 250 = 450. Después, réstale el rozamiento a esa suma: 450 − 150 = 300. La fuerza resultante apunta hacia la derecha.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un autobús va por una carretera recta. Las fuerzas que actúan sobre él están equilibradas. ¿Qué le pasa al autobús?",
+      "choices": ["Mantiene la misma velocidad", "Va más despacio y se detiene", "Va cada vez más rápido"],
+      "answer": 0,
+      "explanation": "Las fuerzas equilibradas no cambian el movimiento de un objeto. El autobús ya se está moviendo, así que mantiene la misma velocidad en línea recta. Solo iría más despacio si las fuerzas no estuvieran equilibradas.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Alguien da una patada a una pelota. La pelota rueda por la hierba y se detiene. ¿Por qué se detiene?",
+      "choices": ["La fuerza de la patada se ha gastado", "Las cosas que se mueven se detienen si nada las empuja", "El rozamiento y la resistencia del aire la frenan"],
+      "answer": 2,
+      "explanation": "Las cosas no necesitan una fuerza para seguir moviéndose, y una pelota no lleva una fuerza dentro. Se detiene porque el rozamiento y la resistencia del aire actúan en contra de ella.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un autobús se detiene de golpe. Una persona que va de pie dentro se cae hacia adelante. ¿Por qué?",
+      "choices": ["El autobús empuja a la persona hacia adelante", "El cuerpo de la persona sigue hacia adelante", "El peso de la persona se hace mayor"],
+      "answer": 1,
+      "explanation": "La persona se movía a la misma velocidad que el autobús. El autobús se detiene, pero el cuerpo de la persona sigue moviéndose. Esto es la inercia. Nada empuja a la persona hacia adelante.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una bicicleta pasa de 2 m/s a 10 m/s en 4 segundos. ¿Cuál es su aceleración?",
+      "choices": ["2 m/s²", "2,5 m/s²", "3 m/s²"],
+      "answer": 0,
+      "explanation": "Primero, calcula el cambio de velocidad: 10 − 2 = 8. Después, divide ese cambio entre el tiempo. 8 : 4 = 2. Si elegiste 2,5 m/s², olvidaste restar la velocidad inicial.",
+      "reviewed": false
+    },
+    {
+      "prompt": "La fuerza resultante sobre un objeto de 6 kg es de 24 N. ¿Cuál es su aceleración?",
+      "choices": ["144 m/s²", "18 m/s²", "4 m/s²"],
+      "answer": 2,
+      "explanation": "Aceleración = fuerza resultante / masa, así que 24 : 6 = 4. Si elegiste 144 m/s², multiplicaste en vez de dividir.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un carrito tiene una masa de 5 kg. ¿Qué fuerza resultante le da una aceleración de 3 m/s²?",
+      "choices": ["8 N", "15 N", "2 N"],
+      "answer": 1,
+      "explanation": "Fuerza resultante = masa · aceleración, así que 5 · 3 = 15. Si elegiste 8 N, sumaste los números en vez de multiplicarlos.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una fuerza resultante de 90 N le da a un objeto una aceleración de 3 m/s². ¿Cuál es su masa?",
+      "choices": ["270 kg", "87 kg", "30 kg"],
+      "answer": 2,
+      "explanation": "Masa = fuerza resultante / aceleración, así que 90 : 3 = 30. Comprobación: 30 · 3 = 90. Si elegiste 270 kg, multiplicaste en vez de dividir.",
+      "reviewed": false
+    },
+    {
+      "prompt": "La misma fuerza resultante actúa sobre un carrito vacío y sobre un carrito lleno. ¿Cuál tiene mayor aceleración?",
+      "choices": ["El carrito vacío", "El carrito lleno", "Tienen la misma"],
+      "answer": 0,
+      "explanation": "El carrito vacío tiene menos masa. Con la misma fuerza resultante, un objeto con menos masa tiene mayor aceleración.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Priya tira de una caja de 20 kg en línea recta hacia adelante, por un suelo horizontal. Tira con 100 N. El rozamiento es de 40 N. ¿Cuál es la aceleración de la caja?",
+      "choices": ["5 m/s²", "3 m/s²", "7 m/s²"],
+      "answer": 1,
+      "explanation": "Primero, calcula la fuerza resultante: 100 − 40 = 60. Después, divide esa fuerza entre la masa. 60 : 20 = 3. Si elegiste 5 m/s², olvidaste el rozamiento. Si elegiste 7 m/s², sumaste el rozamiento en vez de restarlo.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un coche va hacia adelante y está frenando. ¿Hacia dónde apunta la fuerza resultante que actúa sobre él?",
+      "choices": ["Hacia adelante", "Hacia abajo", "Hacia atrás"],
+      "answer": 2,
+      "explanation": "Para frenar un objeto, la fuerza resultante debe tener el sentido contrario al de su movimiento. El coche va hacia adelante, así que la fuerza resultante apunta hacia atrás.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un tubo alto de vidrio no tiene aire dentro. Alguien suelta dentro una piedra y una pluma de ave, desde la misma altura y en el mismo momento. ¿Qué pasa?",
+      "choices": ["Llegan abajo a la vez", "La piedra llega primero", "La pluma llega primero"],
+      "answer": 0,
+      "explanation": "Sin aire, todos los objetos caen con la misma aceleración. En el aire, la pluma va más despacio porque la resistencia del aire tiene un gran efecto sobre ella.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Ana cae por el aire a una velocidad constante. ¿Cuánto vale la resistencia del aire que actúa sobre ella?",
+      "choices": ["Menos que su peso", "Lo mismo que su peso", "Más que su peso"],
+      "answer": 1,
+      "explanation": "Una velocidad constante en línea recta significa que las fuerzas están equilibradas. Por eso, la resistencia del aire vale lo mismo que su peso. Si la resistencia del aire fuera menor que su peso, Ana iría cada vez más rápido.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Empujas una pared con 40 N. ¿Qué hace la pared?",
+      "choices": ["No empuja, porque no puede moverse", "Te empuja a ti con menos de 40 N", "Te empuja a ti con 40 N"],
+      "answer": 2,
+      "explanation": "Las fuerzas van en parejas, y las dos fuerzas de una pareja valen lo mismo. La pared te empuja a ti con 40 N, aunque no se mueve.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Empiezas a caminar hacia adelante. ¿Qué fuerza te empuja hacia adelante?",
+      "choices": ["La del suelo, que empuja tu pie hacia adelante", "La de tu pie, que empuja el suelo hacia atrás", "La de tu peso, que tira de ti hacia adelante"],
+      "answer": 0,
+      "explanation": "Tu pie empuja el suelo hacia atrás, pero esa fuerza actúa sobre el suelo. La otra fuerza de la pareja es la del suelo sobre tu pie. Esa actúa sobre ti, así que te mueve hacia adelante.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un cohete está en el espacio, donde no hay aire. Su motor empuja gas caliente hacia afuera. ¿Cómo consigue así ir más rápido?",
+      "choices": ["El gas empuja el aire que hay detrás del cohete", "El gas empuja el cohete hacia adelante", "No lo consigue, porque no hay aire"],
+      "answer": 1,
+      "explanation": "El motor empuja el gas hacia atrás, y el gas empuja el cohete hacia adelante. Las dos fuerzas son una pareja de la tercera ley. Para esto no hace falta aire.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Jamal empuja una pared, y la pared empuja a Jamal. ¿Por qué no se anulan estas dos fuerzas?",
+      "choices": ["La fuerza de la pared es mayor", "Actúan en momentos distintos", "Actúan sobre objetos distintos"],
+      "answer": 2,
+      "explanation": "Las fuerzas solo pueden anularse si actúan sobre el mismo objeto. Una de estas fuerzas actúa sobre la pared, y la otra actúa sobre Jamal. Valen lo mismo y actúan al mismo tiempo.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un libro está apoyado en una mesa. Su peso tira de él hacia abajo, y la mesa lo empuja hacia arriba con una fuerza que vale lo mismo. ¿Por qué estas dos fuerzas no son una pareja de la tercera ley?",
+      "choices": ["Las dos actúan sobre el libro", "El libro no se está moviendo", "Una de ellas no es una fuerza de verdad"],
+      "answer": 0,
+      "explanation": "Las dos fuerzas de una pareja de la tercera ley actúan sobre dos objetos distintos. El peso y la fuerza normal actúan sobre el mismo objeto, el libro. Son fuerzas equilibradas.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Un camión grande choca con un coche pequeño. ¿Cuál recibe la fuerza mayor en el choque?",
+      "choices": ["El coche pequeño", "Los dos por igual", "El camión grande"],
+      "answer": 1,
+      "explanation": "El camión empuja el coche, y el coche empuja el camión. Estas dos fuerzas son una pareja de la tercera ley, así que valen lo mismo. El movimiento del coche cambia más porque el coche tiene menos masa.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "NASA Glenn Research Center, Beginner's Guide to Aeronautics: Newton's Laws of Motion; Weight Equation; Motion of Free Falling Object; Falling Object with Air Resistance. www1.grc.nasa.gov/beginners-guide-to-aeronautics",
+    "Siyavula, Physical Sciences Grade 11, chapter 2, Newton's laws, sections 2.2 to 2.4. siyavula.com",
+    "NASA Science, Moon Facts (the Moon's gravity). science.nasa.gov/moon/facts",
+    "Uses information from NASA pages. NASA has not checked this lesson.",
+    "England, Department for Education, National curriculum: science programmes of study, key stages 3 and 4, physics (used to choose what to teach). gov.uk"
+  ]
+}

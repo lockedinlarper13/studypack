@@ -1,0 +1,158 @@
+{
+  "formatVersion": 2,
+  "id": "motion-graphs",
+  "title": "Speed, acceleration and motion graphs",
+  "language": "en",
+  "subject": "Physics",
+  "level": "Ages 14 to 16",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "Average speed is total distance divided by total time",
+      "body": "Speed tells you how far something moves in each unit of time.\n\naverage speed = distance ÷ time\n\nWe measure distance in metres, m, and time in seconds, s. Then speed is in metres per second, m/s. \"Per\" means \"for each\".\n\nExample: Tariq rides a bicycle for 30 minutes and goes 5400 metres.\nFirst change the time to seconds: 30 × 60 = 1800 s.\nAverage speed: 5400 ÷ 1800 = 3 m/s.\n\nFor long trips, we often use kilometres per hour, km/h. One hour has 3600 seconds. So at 1 m/s you go 3600 metres in one hour. 1 kilometre is 1000 metres, so that is 3.6 kilometres. To change m/s to km/h, multiply by 3.6.\n3 × 3.6 = 10.8, so 3 m/s is the same speed as 10.8 km/h.\n\nThis is an average. Tariq may go faster on one road, and stop for a short time on another.\n\nIf a trip has several parts, add all the distances and all the times first. Then divide. Do not take the average of the speeds."
+    },
+    {
+      "heading": "Velocity is speed in a direction",
+      "body": "Distance is the length of the whole path. Displacement is measured in a straight line from the place where you started to the place where you finished. It has a size and a direction.\n\nVelocity is like speed, but it also has a direction. For example, 5 m/s to the north is a velocity.\n\naverage velocity = displacement ÷ time\n\nExample: Ana walks 80 m east to a shop. Then Ana walks 80 m west, back home. The whole walk takes 160 s.\nDistance: 80 + 80 = 160 m.\nDisplacement: 0 m, because Ana is back at the start.\nAverage speed: 160 ÷ 160 = 1 m/s.\nAverage velocity: 0 ÷ 160 = 0 m/s.\n\nAna was moving, but the average velocity is 0. This is not a mistake. 80 m east and 80 m west bring Ana back to the start.\n\nIn the next sections, everything moves in a straight line and does not turn back. Then speed is the size of the velocity."
+    },
+    {
+      "heading": "Acceleration tells you how quickly the velocity changes",
+      "body": "When velocity changes, there is an acceleration.\n\nacceleration = change in velocity ÷ time\nchange in velocity = velocity at the end − velocity at the start\n\nIf the velocity changes steadily, it changes by the same amount in each second. If the change is not steady, this rule gives the average acceleration.\n\nThe unit is metres per second squared, m/s². It tells you how many m/s the velocity changes in each second.\n\nExample: A scooter speeds up steadily from 2 m/s to 8 m/s in 3 s.\nChange in velocity: 8 − 2 = 6 m/s.\nAcceleration: 6 ÷ 3 = 2 m/s².\nSo each second adds 2 m/s: first 2, then 4, then 6, then 8.\n\nThen the scooter slows down steadily from 8 m/s to 0 in 4 s.\nChange in velocity: 0 − 8 = −8 m/s.\nAcceleration: −8 ÷ 4 = −2 m/s².\nThe minus sign tells you that the scooter, which moves forward, is slowing down.\n\nA high speed does not mean a high acceleration. A plane can fly straight at a steady 240 m/s. Its velocity does not change, so its acceleration is 0."
+    },
+    {
+      "heading": "On a distance-time graph, the slope shows the speed",
+      "body": "A distance-time graph has time along the bottom and distance up the side. It shows how far something has gone since the start, at each moment.\n\nHere is Li's walk. Imagine or draw the graph. It has three straight parts.\nFrom 0 to 40 s, the line goes up from 0 m to 60 m.\nFrom 40 to 60 s, the line is flat at 60 m.\nFrom 60 to 80 s, the line goes up from 60 m to 100 m.\n\nThe slope tells you how steep the line is.\nslope = change up the side ÷ change along the bottom\nOn this graph, that is change in distance ÷ change in time. So the slope is the speed.\n\nFirst part: 60 ÷ 40 = 1.5 m/s.\nFlat part: 0 ÷ 20 = 0 m/s. Time passes, but the distance does not change. Li has stopped.\nLast part: (100 − 60) ÷ (80 − 60) = 40 ÷ 20 = 2 m/s.\n\nOn the same graph, a steeper line means a higher speed. If the line is a curve that gets steeper, the speed is increasing.\n\nThe graph is not a picture of the road. A line that goes up does not mean that Li walks up a hill."
+    },
+    {
+      "heading": "On a speed-time graph, the slope shows the acceleration",
+      "body": "A speed-time graph has time along the bottom, but now speed is up the side. So the same shape means something else. Always read the words along the bottom and up the side first.\n\nHere is a bus between two stops. This graph has three straight parts too. A straight line that goes up means that something speeds up steadily.\nFrom 0 to 5 s, the line goes up from 0 to 10 m/s.\nFrom 5 to 15 s, the line is flat at 10 m/s.\nFrom 15 to 20 s, the line goes down from 10 m/s to 0.\n\nFirst part: 10 ÷ 5 = 2 m/s². The bus speeds up.\nFlat part: the speed stays at 10 m/s. The acceleration is 0, but the bus is still moving.\nLast part: the change is 0 − 10 = −10 m/s, and −10 ÷ 5 = −2 m/s². The bus slows down. It does not go backwards.\n\nCompare the two graphs.\nFlat line on a distance-time graph: not moving.\nFlat line on a speed-time graph: moving at a steady speed. It means \"not moving\" only if the line is at 0."
+    },
+    {
+      "heading": "The area under a speed-time graph is the distance",
+      "body": "At a steady speed, distance = speed × time. On a speed-time graph, this is the area between the line and the bottom of the graph. The bottom must be at speed 0. The area also gives the distance when the speed changes.\n\nUse the same bus.\n\nFlat part, from 5 to 15 s: the shape is a rectangle. It is 10 s wide and 10 m/s high.\nDistance: 10 × 10 = 100 m.\n\nFirst part, from 0 to 5 s: the shape is a triangle. It is 5 s wide and 10 m/s high. This triangle is half of a rectangle with the same width and height.\nDistance: 5 × 10 ÷ 2 = 25 m.\n\nLast part, from 15 to 20 s: this is a triangle of the same size.\nDistance: 25 m.\n\nTotal distance: 25 + 100 + 25 = 150 m.\nThe whole trip takes 20 s, so the average speed is 150 ÷ 20 = 7.5 m/s.\n\nThis answer makes sense. The highest speed is 10 m/s, and the bus is slower than that at the start and at the end."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "A runner goes 1200 m in 5 minutes. What is the average speed in metres per second?",
+      "choices": [
+        "4 m/s",
+        "240 m/s",
+        "0.25 m/s"
+      ],
+      "answer": 0,
+      "explanation": "First change the time: 5 × 60 = 300 s. Then divide: 1200 ÷ 300 = 4 m/s. You get 240 if you divide by 5, but that is metres per minute. You get 0.25 if you divide time by distance.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A bus goes 60 km in the first hour. Then it goes only 36 km in the next 2 hours. What is the average speed for the whole trip?",
+      "choices": [
+        "48 km/h",
+        "39 km/h",
+        "32 km/h"
+      ],
+      "answer": 2,
+      "explanation": "Add first, then divide. The distance is 60 + 36 = 96 km, and the time is 1 + 2 = 3 hours. 96 ÷ 3 = 32 km/h. The two speeds are 60 and 18 km/h, and their average is 39. That is wrong because the bus spends more time at the lower speed. 48 comes from 96 ÷ 2, but there are 3 hours.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Kofi runs once around a field. The path is 400 m long and takes 80 s. Kofi stops at the place where the run started. Which sentence is right?",
+      "choices": [
+        "The average speed and the average velocity are both 5 m/s",
+        "The average speed is 5 m/s, and the average velocity is 0",
+        "The average speed and the average velocity are both 0"
+      ],
+      "answer": 1,
+      "explanation": "The distance is 400 m, so the average speed is 400 ÷ 80 = 5 m/s. Kofi ends at the starting place, so the displacement is 0. Then the average velocity is 0 ÷ 80 = 0. Average speed uses the whole path. Average velocity uses the displacement, not the length of the path.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A train on a straight track speeds up steadily from 5 m/s to 20 m/s in 10 s. What is its acceleration?",
+      "choices": [
+        "1.5 m/s²",
+        "2 m/s²",
+        "15 m/s²"
+      ],
+      "answer": 0,
+      "explanation": "The change in velocity is 20 − 5 = 15 m/s. Divide by the time: 15 ÷ 10 = 1.5 m/s². You get 2 if you use 20 ÷ 10 and forget that the train was already moving. 15 is only the change in velocity, before you divide.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Each of these moves in a straight line, and any change in speed is steady. Which one has the largest acceleration?",
+      "choices": [
+        "A plane that flies at a steady 240 m/s",
+        "A car that goes from 20 m/s to 30 m/s in 10 s",
+        "A bicycle that goes from 0 to 6 m/s in 3 s"
+      ],
+      "answer": 2,
+      "explanation": "The bicycle changes by 6 m/s in 3 s: 6 ÷ 3 = 2 m/s². The car changes by 10 m/s in 10 s: 10 ÷ 10 = 1 m/s². The plane is the fastest, but its velocity does not change, so its acceleration is 0. Acceleration is about change, not about high speed.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A distance-time graph shows a walk. It has three straight parts. The line goes up, then it is flat, then it goes up more steeply. What did the walker do?",
+      "choices": [
+        "Walked up a hill, then on flat ground, then up a steeper hill",
+        "Walked, then stopped, then walked faster than before",
+        "Walked, then went at a steady speed, then got faster and faster"
+      ],
+      "answer": 1,
+      "explanation": "On this graph, the slope is the speed. A flat line means that the distance does not change, so the walker has stopped. The last part is steeper, so the speed is higher. The graph is not a picture of hills. In the last part, a straight line means one steady speed. Getting faster and faster gives a curve.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A distance-time graph has a straight line. At 10 s the distance is 20 m. At 30 s it is 80 m. What is the speed between these two times?",
+      "choices": [
+        "2 m/s",
+        "2.7 m/s",
+        "3 m/s"
+      ],
+      "answer": 2,
+      "explanation": "Use the changes. The distance changes by 80 − 20 = 60 m. The time changes by 30 − 10 = 20 s. 60 ÷ 20 = 3 m/s. You get about 2.7 from 80 ÷ 30, which forgets the first point. You get 2 from 60 ÷ 30, which forgets that the time starts at 10 s.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A speed-time graph shows a flat line at 12 m/s from 0 to 10 s. What does it tell you?",
+      "choices": [
+        "The object is not moving",
+        "The object moves at a steady 12 m/s",
+        "The object gains 12 m/s in each second"
+      ],
+      "answer": 1,
+      "explanation": "The side of this graph shows speed. A flat line means that the speed stays the same, at 12 m/s. A flat line means \"not moving\" on a distance-time graph, not here. If the object gained speed, the line would go up.",
+      "reviewed": false
+    },
+    {
+      "prompt": "A cyclist starts at 0 m/s and speeds up steadily to 8 m/s in 10 s. How far does the cyclist go in these 10 s?",
+      "choices": [
+        "0.8 m",
+        "40 m",
+        "80 m"
+      ],
+      "answer": 1,
+      "explanation": "The speed-time graph makes a triangle, 10 s wide and 8 m/s high. Its area is 10 × 8 ÷ 2 = 40 m. You get 80 if you use the full rectangle, but the cyclist is slower than 8 m/s until the end. 0.8 is 8 ÷ 10. That is the acceleration, not the distance.",
+      "reviewed": false
+    },
+    {
+      "prompt": "The speed-time graph of a car is a straight line that goes down to 0. What is the car doing?",
+      "choices": [
+        "Slowing down until it stops",
+        "Driving back to the place where it started",
+        "Going down a hill at a steady speed"
+      ],
+      "answer": 0,
+      "explanation": "The speed gets smaller until it is 0, so the car slows down and stops. The graph does not show that it turns back. The line goes down because the speed goes down. It does not show that the car goes back or drives down a hill. At a steady speed, the line would be flat.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "From siyavula.com: Physical Sciences Grade 10, section 21.2, Reference frame, part on displacement and distance. https://www.siyavula.com/read/za/physical-sciences/grade-10/motion-in-one-dimension/21-motion-in-one-dimension-02 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 21.3, Speed and velocity. https://www.siyavula.com/read/za/physical-sciences/grade-10/motion-in-one-dimension/21-motion-in-one-dimension-03 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 21.4, Acceleration. https://www.siyavula.com/read/za/physical-sciences/grade-10/motion-in-one-dimension/21-motion-in-one-dimension-04 (CC BY 3.0)",
+    "From siyavula.com: Physical Sciences Grade 10, section 21.6, Description of motion. https://www.siyavula.com/read/za/physical-sciences/grade-10/motion-in-one-dimension/21-motion-in-one-dimension-06 (CC BY 3.0)",
+    "NASA Glenn Research Center, Displacement, Velocity, Acceleration. https://www.grc.nasa.gov/WWW/K-12/airplane/disvelac.html",
+    "Department for Education, England, Biology, chemistry and physics GCSE subject content, Forces and motion. https://assets.publishing.service.gov.uk/media/5cd2b951ed915d50c208b4d5/GCSE_single_science_updated_May_2019.pdf",
+    "The Siyavula pages are under a Creative Commons Attribution License. We used their facts and wrote our own words.",
+    "Contains public sector information licensed under the Open Government Licence v3.0.",
+    "Uses information from NASA pages. NASA has not checked this lesson."
+  ]
+}

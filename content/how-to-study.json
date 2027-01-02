@@ -5,7 +5,7 @@
   "language": "en",
   "subject": "Study skills",
   "level": "Ages 13 and up",
-  "edition": 1,
+  "edition": 2,
   "lesson": [
     {
       "heading": "Reading again is not enough",
@@ -21,7 +21,7 @@
     },
     {
       "heading": "Spread your study over several days",
-      "body": "Studying everything in one long session is called cramming. Studying in shorter sessions on different days is called spacing.\n\nSpacing helps you remember for longer, even if the total time is the same.\n\nExample: Yara has 2 hours to study for an exam.\n\nCramming: 2 hours the night before.\nSpacing: 30 minutes on each of 4 days.\n\nBoth plans take 2 hours. Spacing will help her remember for longer."
+      "body": "Studying everything in one long session just before an exam is called cramming. Studying in shorter sessions on different days is called spacing.\n\nSpacing helps you remember for longer, even if the total time is the same.\n\nExample: Yara has 2 hours in total to study for an exam.\n\nCramming: 2 hours the night before.\nSpacing: 30 minutes on each of 4 days.\n\nEach plan adds up to 2 hours in total. Spacing will help her remember for longer."
     },
     {
       "heading": "Forgetting a little is normal",
@@ -76,7 +76,7 @@
       "reviewed": false
     },
     {
-      "prompt": "Why can cramming feel like it is working?",
+      "prompt": "Some students study everything in one long session the night before an exam. Why can this feel like it is working?",
       "choices": ["One long session makes memories last", "It shows you what you have forgotten", "Your notes soon start to feel familiar"],
       "answer": 2,
       "explanation": "In one long session, your notes soon feel familiar and easy. That feeling often does not last. Spacing can feel harder, but it helps you remember for longer.",

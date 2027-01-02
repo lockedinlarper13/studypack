@@ -9,15 +9,15 @@
   "lesson": [
     {
       "heading": "Clean-looking water can still make you sick",
-      "body": "Germs are too small to see, but some of them can make you sick.\n\nWater with harmful germs in it can cause diarrhoea, cholera and typhoid. You cannot tell if water is safe just by looking at it.\n\nExample: Lina fills a bottle from a river. The water looks clean. It may still have germs in it, so she needs to treat it before she drinks it.\n\nThis lesson gives general advice. If your local health office tells you something different, follow their advice."
+      "body": "Local health advice comes first. This lesson gives general advice. If a health worker or health office near you says something different, do what they say.\n\nGerms are too small to see, but some of them can make you sick.\n\nWater with harmful germs in it can cause diarrhoea, cholera and typhoid. You cannot tell if water is safe just by looking at it.\n\nExample: Lina fills a bottle from a river. The water looks clean. It may still have germs in it, so she needs to treat it before she drinks it."
     },
     {
       "heading": "Clear cloudy water first",
-      "body": "Cloudy water has small bits of dirt in it. Take out as much dirt as you can before you boil it.\n\n1. Let the water stand for about 1 hour, so the dirt sinks.\n2. Pour the clear part slowly through several layers of clean cloth. Catch it in a clean container.\n\nThis makes the water clearer. It does not make it safe. You still need to boil it.\n\nDo not use water that is dark, smells strange or has things floating in it. Find other water.\n\nExample: After heavy rain, Tomas collects cloudy water. He lets it stand, then pours it through clean cloth. Now it is ready to boil. It is not ready to drink."
+      "body": "Cloudy water has small bits of dirt in it. Take out as much dirt as you can first. Do this before you boil the water, and before you use tablets.\n\n1. Let the water stand for about 1 hour, so the dirt sinks.\n2. Pour the clear part slowly through several layers of clean cloth. Catch it in a clean container.\n\nThis makes the water clearer. It does not make it safe. You still need to boil it.\n\nDo not use water that is dark, smells strange or has things floating in it. Find other water.\n\nExample: Tomas collects cloudy water from a stream. He lets it stand, then pours it through clean cloth. Now it is ready to boil. It is not ready to drink."
     },
     {
       "heading": "Boil it to kill the germs",
-      "body": "Boiling is the best way to kill the germs that make people sick.\n\n1. Heat the water until big bubbles rise in the middle and do not stop when you stir. This is called a rolling boil.\n2. Now start counting. Keep the water at a rolling boil for at least 1 minute.\n\nAre you more than 1000 metres above sea level? Then boil it for 3 minutes. Water boils at a lower temperature in high places. If you do not know how high you are, boil it for 3 minutes.\n\nBe careful. Fire, steam and hot water can burn you. Keep small children away.\n\nExample: Amal lives near the sea. She sees small bubbles at the edge of her pot, so she waits. When big bubbles rise in the middle and do not stop, she counts 1 minute."
+      "body": "Boiling is the best way to kill the germs that make people sick.\n\n1. Heat the water until big bubbles rise in the middle and do not stop when you stir. This is called a rolling boil.\n2. Now start counting. Keep the water at a rolling boil for at least 1 minute.\n\nAre you more than 1000 metres above sea level? Then boil it for 3 minutes. Water boils at a lower temperature in high places. If you do not know how high you are, boil it for 3 minutes.\n\nBe careful. Fire, steam and hot water can burn you. Keep small children away.\n\nUse charcoal and camp stoves only outdoors, never in a room or a tent. Never burn wood or other fuel in a closed room. Burning fuel can make a gas that kills people. You cannot see or smell this gas.\n\nExample: Amal lives close to sea level. She sees small bubbles at the edge of her pot, so she waits. When big bubbles rise in the middle and do not stop, she counts 1 minute."
     },
     {
       "heading": "Cool it and store it with a lid",
@@ -29,7 +29,7 @@
     },
     {
       "heading": "If you cannot boil water",
-      "body": "Ask a health worker what is safe to use where you live.\n\nWater treatment tablets can kill many germs, but not all of them. Each product is different, so read the label and do exactly what it says.\n\nSome tablets contain iodine. Do not use those if you are pregnant, have a thyroid problem or are allergic to iodine. Nobody should use them for more than a few weeks.\n\nMost small water filters do not remove every kind of germ.\n\nExample: Nia has no fuel, so she gets tablets from a pharmacy. The label says how much water to use and how long to wait. She measures the water and waits for the full time."
+      "body": "Ask a health worker what is safe to use where you live.\n\nWater treatment tablets can kill many germs, but not all of them. Each product is different, so read the label and do exactly what it says.\n\nClear cloudy water first, as shown above. Tablets do not work as well in cloudy water.\n\nSome tablets contain iodine. Do not use those if you are pregnant, have a thyroid problem or are allergic to iodine. Iodine tablets are only for short use, a few weeks at most. After that, make your water safe in another way.\n\nMost small filters that you can carry do not remove bacteria or viruses, which are two kinds of germ. Filtered water can still make you sick.\n\nExample: Nia has no fuel, so she gets tablets from a pharmacy. The label says how much water to use and how long to wait. Her water is clear. She measures it, adds the tablets and waits for the full time."
     }
   ],
   "questions": [
@@ -55,10 +55,10 @@
       "reviewed": false
     },
     {
-      "prompt": "Amal lives near the sea. What is the shortest time she should keep her water at a rolling boil?",
+      "prompt": "Amal lives close to sea level. What is the shortest rolling boil that this lesson tells her to use?",
       "choices": ["10 seconds", "1 minute", "30 minutes"],
       "answer": 1,
-      "explanation": "Near the sea, keep the water at a rolling boil for at least 1 minute. Boiling it for 30 minutes is not needed, and it wastes fuel.",
+      "explanation": "Below 1000 metres, keep the water at a rolling boil for at least 1 minute. Boiling it for 30 minutes is not needed, and it wastes fuel.",
       "reviewed": false
     },
     {
@@ -77,7 +77,7 @@
     },
     {
       "prompt": "Weed killer has spilled into a pond. Can a family make the pond water safe by boiling it?",
-      "choices": ["Yes, because boiling makes all water safe", "No, because boiling does not remove chemicals", "Yes, if they boil it for more than 3 minutes"],
+      "choices": ["Yes, because boiling makes all water safe", "No, because boiling does not remove weed killer", "Yes, if they boil it for more than 3 minutes"],
       "answer": 1,
       "explanation": "Boiling kills germs, but it does not remove chemicals. Boiling for longer does not help and can make some chemicals stronger. The family needs water from another place.",
       "reviewed": false
@@ -96,6 +96,7 @@
     "World Health Organization, Guide to promotion of drinking-water disinfection in emergencies, 2004. applications.emro.who.int/dsaf/dsa605.pdf",
     "US Centers for Disease Control and Prevention, Avoid Contaminated Water During Travel. wwwnc.cdc.gov/travel/page/water-disinfection",
     "US Environmental Protection Agency, Emergency Disinfection of Drinking Water. epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water",
+    "US Department of Homeland Security, Ready, Power Outages (charcoal and carbon monoxide). ready.gov/power-outages",
     "Health Canada, Guidance for Issuing and Rescinding Boil Water Advisories in Canadian Drinking Water Supplies. canada.ca",
     "Dorris and others, Variance among Public Health Agencies' Boil Water Guidance, Emerging Infectious Diseases, August 2025. doi.org/10.3201/eid3108.250208"
   ]

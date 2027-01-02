@@ -1,0 +1,101 @@
+{
+  "formatVersion": 2,
+  "id": "moon-phases-es",
+  "translationOf": "moon-phases",
+  "title": "Por qué la Luna parece cambiar de forma",
+  "language": "es",
+  "subject": "Astronomía",
+  "level": "A partir de 10 años",
+  "edition": 2,
+  "lesson": [
+    {
+      "heading": "La Luna no produce luz",
+      "body": "La Luna se ve brillante, pero no produce su propia luz. La luz del Sol llega a la Luna y rebota en ella (se refleja). Una parte de esa luz llega a tus ojos.\n\nEjemplo: Ilumina una pelota con una linterna en una habitación oscura. Puedes ver la pelota porque la luz rebota en ella. Apaga la linterna y la pelota se queda a oscuras. La pelota es como la Luna, y la linterna es como el Sol."
+    },
+    {
+      "heading": "La parte que vemos de la mitad iluminada cambia",
+      "body": "El Sol ilumina una mitad de la Luna. La otra mitad está a oscuras.\n\nLa Luna da vueltas alrededor de la Tierra. Mientras la Luna se mueve, la parte que vemos de la mitad iluminada se hace más grande o más pequeña. Por eso la Luna parece cambiar de forma. Las formas que vemos se llaman fases.\n\nEn realidad, la Luna no cambia de forma.\n\nEjemplo: Ponte de pie en una habitación oscura. Coloca una sola lámpara encendida a unos pasos de ti, más o menos a la altura de tu cabeza. Ponte de frente a la lámpara. Sujeta una pelota delante de ti, con el brazo estirado. La pelota debe quedar un poco más alta que tu cabeza. Ves el lado oscuro de la pelota. Ahora gira el cuerpo despacio y mantén la pelota siempre delante de ti. Ves una parte cada vez más grande del lado iluminado, hasta que quedas de espaldas a la lámpara."
+    },
+    {
+      "heading": "Las fases, en orden",
+      "body": "Creciente significa que la parte que vemos de la mitad iluminada se hace más grande cada noche. Menguante significa que esa parte se hace más pequeña cada noche.\nUna luna delgada tiene una forma fina y curva. En una luna gibosa vemos más de la mitad del círculo, pero no el círculo entero.\n\n1. Luna nueva: la mitad iluminada queda en el lado de la Luna que no podemos ver.\n2. Luna creciente delgada\n3. Cuarto creciente: ya ha pasado un cuarto (la cuarta parte) del ciclo. La Luna parece medio círculo.\n4. Luna gibosa creciente\n5. Luna llena: vemos toda la mitad iluminada.\n6. Luna gibosa menguante\n7. Cuarto menguante: la Luna vuelve a parecer medio círculo.\n8. Luna menguante delgada\n\nDespués, el ciclo empieza otra vez. El ciclo completo dura unos 29 días y medio.\n\nA veces, las fases 2 y 8 se llaman solo «luna creciente» y «luna menguante».\n\nEjemplo: Esta noche hay luna llena. La próxima luna llena será dentro de 29 o 30 días."
+    },
+    {
+      "heading": "La sombra de la Tierra no causa las fases",
+      "body": "Mucha gente cree que la parte oscura de la Luna es la sombra de la Tierra. No lo es. La parte oscura está en la mitad que el Sol no ilumina. En esa parte de la Luna es de noche.\n\nA veces, la sombra de la Tierra sí cae sobre la Luna. Esto se llama eclipse de Luna. Solo puede ocurrir cuando hay luna llena, y dura unas horas. Las fases son otra cosa. El ciclo completo de las fases dura más o menos un mes.\n\nEjemplo: Sina ve una luna delgada. El resto del lado de la Luna que mira hacia Sina está oscuro, porque en esa parte es de noche."
+    },
+    {
+      "heading": "La Luna se ve diferente desde otros lugares",
+      "body": "En cada momento del mes, la fase es la misma para todas las personas de la Tierra. Pero no todas ven la Luna desde el mismo ángulo.\n\nLa línea del ecuador rodea la Tierra por el medio, entre el norte y el sur. Piensa en una persona que está muy al sur de esa línea y en otra que está muy al norte. Cuando la Luna está en lo más alto de su recorrido por el cielo, una la ve al revés de como la ve la otra. Lo que una ve arriba, la otra lo ve abajo. Lo que una ve a la izquierda, la otra lo ve a la derecha. A otras horas también la ven girada, pero menos.\n\nEjemplo: La Luna está en la fase de luna menguante delgada. Ingrid está en Noruega, al norte de la línea del ecuador. Ve la curva brillante en el lado izquierdo de la Luna. Thabo está en Sudáfrica, al sur de la línea del ecuador. Ve la curva brillante en el lado derecho de la Luna. En lugares más cercanos a la línea del ecuador, la curva puede verse inclinada de otra manera.\n\nEs la misma Luna y la misma fase."
+    },
+    {
+      "heading": "Cuándo buscar la Luna en el cielo",
+      "body": "La Luna sale cuando aparece en el horizonte, y se pone cuando desaparece en el horizonte. El horizonte es la línea donde el cielo parece tocar la tierra. Las horas en que sale y se pone cambian según la fase.\n\nLuna llena: sale más o menos a la puesta del Sol y se pone más o menos a la salida del Sol.\nCuarto creciente: sale cerca del mediodía y se pone cerca de la medianoche.\nCuarto menguante: sale cerca de la medianoche y se pone cerca del mediodía.\n\nPor eso, a menudo puedes ver la Luna de día.\n\nEstas horas son solo aproximadas. Cambian según la época del año y el lugar donde vives.\n\nEjemplo: Mateo quiere ver cómo sale la luna llena. A la puesta del Sol, va afuera y mira hacia el lado del cielo opuesto al Sol."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "¿Por qué la Luna se ve brillante?",
+      "choices": ["Porque produce su propia luz", "Porque la luz del Sol rebota en ella", "Porque está caliente y eso la hace brillar"],
+      "answer": 1,
+      "explanation": "La Luna no produce su propia luz. La vemos porque la luz del Sol rebota en ella y llega a nuestros ojos.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Esta noche la Luna parece una curva delgada. ¿Qué parte de toda la Luna está iluminada por el Sol?",
+      "choices": ["La mitad de la Luna", "Una parte delgada de la Luna", "Toda la Luna"],
+      "answer": 0,
+      "explanation": "El Sol ilumina la mitad de la Luna. Cuando vemos una luna delgada, la mayor parte de la mitad iluminada queda en el lado de la Luna que no vemos.",
+      "reviewed": false
+    },
+    {
+      "prompt": "La Luna está en la fase de luna creciente delgada. ¿Qué pasará en las próximas noches con la parte que ves de la mitad iluminada?",
+      "choices": ["Se hará más grande cada noche", "Se hará más pequeña cada noche", "Será igual de grande cada noche"],
+      "answer": 0,
+      "explanation": "Creciente significa que la parte que vemos se hace más grande cada noche, hasta la luna llena. Menguante significa que la parte que vemos se hace más pequeña cada noche, hasta la luna nueva.",
+      "reviewed": false
+    },
+    {
+      "prompt": "La Luna tiene ocho fases. ¿Cuál viene justo después del cuarto creciente?",
+      "choices": ["Luna llena", "Luna creciente delgada", "Luna gibosa creciente"],
+      "answer": 2,
+      "explanation": "Después del cuarto creciente vemos más de medio círculo, pero no el círculo entero. Esa fase es la luna gibosa creciente. La luna llena viene después de ella.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Esta noche hay luna nueva. ¿Cuánto falta, más o menos, para la próxima luna nueva?",
+      "choices": ["Unos 7 días", "Unos 15 días", "Unos 30 días"],
+      "answer": 2,
+      "explanation": "El ciclo completo dura unos 29 días y medio. Después de unos 15 días solo ha pasado la mitad del ciclo, y hay luna llena.",
+      "reviewed": false
+    },
+    {
+      "prompt": "¿Por qué tiene fases la Luna?",
+      "choices": ["Porque la sombra de la Tierra cae sobre distintas partes de la Luna", "Porque cambia la parte que vemos de la mitad iluminada de la Luna", "Porque algunas noches el Sol ilumina una parte más grande de la Luna"],
+      "answer": 1,
+      "explanation": "La Luna se mueve alrededor de la Tierra. Por eso, la parte que vemos de su mitad iluminada se hace más grande o más pequeña. La sombra de la Tierra solo cae sobre la Luna en un eclipse de Luna.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Desde Noruega, Ingrid ve una luna delgada con la curva brillante en el lado izquierdo. Ese mismo día, Thabo mira la Luna desde Sudáfrica. ¿Qué ve Thabo?",
+      "choices": ["Una luna delgada con la curva brillante en el lado derecho", "Una luna delgada con la curva brillante en el lado izquierdo", "Una luna llena, porque Thabo está en el sur"],
+      "answer": 0,
+      "explanation": "La fase es la misma para todas las personas, así que Thabo también ve una luna delgada. Thabo mira desde el sur, e Ingrid, desde el norte. Por eso, Thabo ve la luna delgada girada con respecto a como la ve Ingrid. La curva brillante está en el lado derecho.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Mateo quiere ver cómo sale la luna llena. ¿A qué hora debe mirar?",
+      "choices": ["Más o menos al mediodía", "Más o menos a la puesta del Sol", "Más o menos a la medianoche"],
+      "answer": 1,
+      "explanation": "La luna llena está en el lado del cielo opuesto al Sol. Por eso sale más o menos a la hora en que el Sol se pone.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "NASA Science, Moon Phases. science.nasa.gov/moon/moon-phases",
+    "NASA Science, Top Moon Questions. science.nasa.gov/moon/top-moon-questions",
+    "NASA Science, Eclipses and the Moon. science.nasa.gov/moon/eclipses",
+    "NASA Space Place, What Are the Moon's Phases? spaceplace.nasa.gov/moon-phases",
+    "Uses information from NASA pages. NASA has not checked this lesson."
+  ]
+}

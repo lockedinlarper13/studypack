@@ -1,0 +1,22 @@
+{
+  "place": "Bangladesh",
+  "country": "BD",
+  "name": "জাতীয় শিক্ষাক্রম ২০১২, মাধ্যমিক স্তর",
+  "language": "bn",
+  "source": "https://nctb.gov.bd/pages/files/6922db5b933eb65569e09a2c",
+  "checked": "2026-12-30",
+  "courses": [
+    { "id": "class-6-maths", "name": "গণিত, ষষ্ঠ শ্রেণি", "packs": ["percentages", "ratio", "simple-equations", "averages-and-charts"] },
+    { "id": "class-7-maths", "name": "গণিত, সপ্তম শ্রেণি", "packs": ["percentages", "ratio", "simple-equations"] },
+    { "id": "class-8-maths", "name": "গণিত, অষ্টম শ্রেণি", "packs": ["averages-and-charts"] },
+    { "id": "class-9-10-maths", "name": "গণিত, নবম-দশম শ্রেণি", "packs": ["quadratic-equations"] },
+    { "id": "class-9-10-higher-maths", "name": "উচ্চতর গণিত, নবম-দশম শ্রেণি", "packs": ["probability", "straight-line-graphs", "quadratic-equations"] },
+    { "id": "class-6-science", "name": "বিজ্ঞান, ষষ্ঠ শ্রেণি", "packs": ["photosynthesis", "plant-and-animal-cells"] },
+    { "id": "class-7-science", "name": "বিজ্ঞান, সপ্তম শ্রেণি", "packs": ["plant-and-animal-cells", "energy"] },
+    { "id": "class-8-science", "name": "বিজ্ঞান, অষ্টম শ্রেণি", "packs": ["electric-circuits", "atoms-and-periodic-table", "chemical-reactions"] },
+    { "id": "class-9-10-science", "name": "বিজ্ঞান, নবম-দশম শ্রেণি", "packs": ["forces-and-motion"] },
+    { "id": "class-9-10-physics", "name": "পদার্থবিজ্ঞান, নবম-দশম শ্রেণি", "packs": ["forces-and-motion", "electric-circuits", "energy", "motion-graphs", "work-and-power"] },
+    { "id": "class-9-10-chemistry", "name": "রসায়ন, নবম-দশম শ্রেণি", "packs": ["atoms-and-periodic-table", "chemical-reactions"] },
+    { "id": "class-9-10-biology", "name": "জীববিজ্ঞান, নবম-দশম শ্রেণি", "packs": ["plant-and-animal-cells"] }
+  ]
+}

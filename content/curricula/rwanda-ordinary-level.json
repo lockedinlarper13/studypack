@@ -1,0 +1,13 @@
+{
+  "place": "Rwanda",
+  "country": "RW",
+  "name": "Ordinary Level Syllabus",
+  "language": "en",
+  "source": "https://elearning.reb.rw/pluginfile.php/51688/mod_resource/content/1/Physics--OLevel.pdf",
+  "checked": "2026-12-30",
+  "courses": [
+    { "id": "s1-physics", "name": "S1 Physics", "packs": ["energy", "electric-circuits"] },
+    { "id": "s2-physics", "name": "S2 Physics", "packs": ["electric-circuits", "work-and-power"] },
+    { "id": "s3-physics", "name": "S3 Physics", "packs": ["energy", "motion-graphs"] }
+  ]
+}

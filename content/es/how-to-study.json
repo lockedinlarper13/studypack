@@ -1,0 +1,98 @@
+{
+  "formatVersion": 2,
+  "id": "how-to-study-es",
+  "translationOf": "how-to-study",
+  "title": "Cómo estudiar para recordar lo que aprendes",
+  "language": "es",
+  "subject": "Técnicas de estudio",
+  "level": "A partir de 13 años",
+  "edition": 2,
+  "lesson": [
+    {
+      "heading": "Volver a leer no es suficiente",
+      "body": "Muchos estudiantes estudian leyendo sus apuntes una y otra vez. Es fácil, y la página pronto les resulta familiar.\n\nPero que algo te resulte familiar no es lo mismo que recordarlo. Puede que lo que ganas al volver a leer no dure.\n\nSubrayar frases con un bolígrafo de color tiene el mismo problema. Puede ser un comienzo, pero necesitas hacer más.\n\nEjemplo: Kofi lee una página tres veces y se siente preparado. Después cierra el libro. No puede explicar la idea principal."
+    },
+    {
+      "heading": "Ponte a prueba sin mirar tus apuntes",
+      "body": "Cierra tus apuntes e intenta recordar lo que dicen. Esto se llama ponerse a prueba.\n\nRecordar una respuesta sin mirarla te ayuda a recordarla más adelante.\n\nPonerse a prueba funciona mejor cuando buscas tú la respuesta en tu memoria. Si las preguntas traen opciones, intenta responder antes de mirarlas.\n\nEjemplo: Mei está aprendiendo las partes de una flor. Tapa sus apuntes. Escribe todas las partes que puede recordar. Después destapa sus apuntes y compara."
+    },
+    {
+      "heading": "Comprueba tus respuestas",
+      "body": "Comprueba siempre tus respuestas después de ponerte a prueba. Si no lo haces, un error puede quedarse en tu memoria.\n\nUna respuesta incorrecta es útil. Te muestra qué debes estudiar después.\n\nEjemplo: Mei hace 10 tarjetas pequeñas. Cada tarjeta tiene una pregunta por delante y la respuesta por detrás.\n\n1. Lee la pregunta y dice la respuesta.\n2. Da la vuelta a la tarjeta para comprobar la respuesta.\n3. Si acierta, pone la tarjeta a un lado.\n4. Si falla, pone la tarjeta debajo de todas las demás.\n\nMei sigue así hasta que responde bien todas las tarjetas. Otro día, lo hace otra vez."
+    },
+    {
+      "heading": "Reparte el estudio en varios días",
+      "body": "Estudiar todo en una sola sesión larga, justo antes de un examen, se llama estudiar de golpe. Estudiar en sesiones más cortas, en días distintos, se llama espaciar el estudio.\n\nEspaciar el estudio te ayuda a recordar durante más tiempo, aunque el tiempo total sea el mismo.\n\nEjemplo: Yara tiene en total 2 horas de estudio para preparar un examen.\n\nDe golpe: 2 horas la noche antes.\nEspaciado: 30 minutos al día en 4 días distintos.\n\nCada plan suma en total 2 horas de estudio. Espaciar el estudio ayudará a Yara a recordar durante más tiempo."
+    },
+    {
+      "heading": "Olvidar un poco es normal",
+      "body": "Cuando vuelvas a un tema después de unos días, habrás olvidado una parte. Puede que te sientas mal, pero no significa que hayas fracasado.\n\nVolver a aprender algo es más fácil que aprenderlo la primera vez. Después, lo olvidas más despacio.\n\nEstudiar de golpe parece más fácil porque acabas de ver tus apuntes. Esa sensación muchas veces no dura.\n\nEjemplo: El lunes, Kofi aprende 10 palabras nuevas. El viernes, solo recuerda 6. Mira cuáles son las otras 4 y las aprende otra vez."
+    },
+    {
+      "heading": "Haz un plan sencillo",
+      "body": "Empieza muchos días antes del examen, y haz dos cosas cada vez que estudies. Ponte a prueba con los temas que ya estudiaste. Después, aprende algo nuevo.\n\nEjemplo: Yara tiene un examen el día 10. Este es un plan que podría usar.\n\nDía 1: Aprende el tema A.\nDía 3: Se pone a prueba con el tema A. Aprende el tema B.\nDía 6: Se pone a prueba con los temas A y B. Aprende el tema C.\nDía 9: Se pone a prueba con los temas A, B y C. Estudia las respuestas que falló.\n\n¿Necesitas seguir recordando algo después del examen? Ponte a prueba otra vez después de unas semanas, y otra vez después de unos meses."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Kofi ha leído sus apuntes tres veces, y le resultan familiares. ¿Cómo puede averiguar si de verdad los ha aprendido?",
+      "choices": ["Leer los apuntes una vez más", "Cerrar los apuntes y explicarlos", "Subrayar las frases más importantes"],
+      "answer": 1,
+      "explanation": "Los apuntes pueden resultarte familiares aunque no puedas recordarlos. Kofi solo lo sabrá si los cierra e intenta explicar las ideas sin mirar.",
+      "reviewed": false
+    },
+    {
+      "prompt": "¿En cuál de estos casos te pones a prueba?",
+      "choices": ["Copias tus apuntes en una hoja limpia", "Lees tus apuntes en voz alta a un amigo", "Escribes lo que recuerdas sin los apuntes"],
+      "answer": 2,
+      "explanation": "Ponerse a prueba es recordar las respuestas sin mirarlas. Cuando copias los apuntes o los lees en voz alta, tienes las respuestas delante. Por eso no necesitas recordarlas.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Te pones a prueba y fallas una respuesta. ¿Qué debes hacer después?",
+      "choices": ["Aprender la correcta y ponerte a prueba otra vez", "Saltarla y practicar las cosas que ya sabes bien", "Dejar de ponerte a prueba y solo leer los apuntes"],
+      "answer": 0,
+      "explanation": "Una respuesta incorrecta te muestra qué debes estudiar. Mira la respuesta correcta para que el error no se quede en tu memoria. Después, ponte a prueba otra vez con esa pregunta.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Hoy respondes bien todas tus tarjetas. ¿Qué te ayudará a recordarlas durante más tiempo?",
+      "choices": ["Volver a leer todas las tarjetas enseguida", "Ponerte a prueba otra vez otro día", "No mirar las tarjetas hasta la mañana del examen"],
+      "answer": 1,
+      "explanation": "Acertar una vez es un buen comienzo. Volver otro día y ponerte a prueba otra vez ayuda a que el recuerdo dure.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Yara tiene 2 horas en total para estudiar. ¿Con qué plan recordará durante más tiempo?",
+      "choices": ["2 horas la noche antes del examen", "2 horas en una sola sesión, una semana antes", "30 minutos al día en 4 días distintos"],
+      "answer": 2,
+      "explanation": "Los tres planes suman 2 horas de estudio. Repartir el tiempo en varios días te ayuda a recordar durante más tiempo que usarlo todo en una sola sesión.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Vuelves a un tema después de una semana y ves que has olvidado una parte. ¿Qué significa esto?",
+      "choices": ["La primera sesión fue una pérdida de tiempo", "Es normal, así que aprende otra vez esa parte", "Es mejor estudiar el tema entero en un solo día"],
+      "answer": 1,
+      "explanation": "Todo el mundo olvida una parte de lo que aprende. Aprenderla otra vez es más fácil que la primera vez, y después la olvidas más despacio.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Algunos estudiantes estudian todo en una sola sesión larga la noche antes de un examen. ¿Por qué puede parecer que funciona?",
+      "choices": ["Una sesión larga hace que los recuerdos duren", "Te muestra las cosas que has olvidado", "Los apuntes pronto te resultan familiares"],
+      "answer": 2,
+      "explanation": "En una sesión larga, los apuntes pronto te resultan familiares y fáciles. Esa sensación muchas veces no dura. Espaciar el estudio puede parecer más difícil, pero te ayuda a recordar durante más tiempo.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Tu examen es el día 10. Aprendiste el tema A el día 1. ¿Cuál es un buen plan para el día 3?",
+      "choices": ["Ponerte a prueba con A y luego aprender B", "Aprender el tema B y no volver al tema A", "Leer otra vez el tema A y no hacer nada más"],
+      "answer": 0,
+      "explanation": "Cada vez que estudies, ponte a prueba con los temas que ya estudiaste y después aprende algo nuevo. Así repartes la práctica en varios días y ves qué debes estudiar otra vez.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "John Dunlosky, Strengthening the Student Toolbox: Study Strategies to Boost Learning, American Educator, Fall 2013. aft.org/ae/fall2013/dunlosky",
+    "Pashler and others, Organizing Instruction and Study to Improve Student Learning, US Department of Education, 2007, recommendations 1, 5b and 6b. ies.ed.gov/ncee/wwc/Docs/PracticeGuide/20072004.pdf"
+  ]
+}

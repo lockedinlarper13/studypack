@@ -1,0 +1,119 @@
+{
+  "formatVersion": 2,
+  "id": "probability-es",
+  "translationOf": "probability",
+  "title": "Probabilidad: ¿muy probable o poco probable?",
+  "language": "es",
+  "subject": "Matemáticas",
+  "level": "De 14 a 16 años",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "La probabilidad es un número de 0 a 1",
+      "body": "La probabilidad indica lo probable que es algo. Es un número de 0 a 1.\n\n0 significa que no puede ocurrir.\n1 significa que ocurrirá con toda seguridad.\n1/2 significa que «ocurre» y «no ocurre» son igual de probables. «Igual de probables» significa que las dos cosas tienen la misma posibilidad de ocurrir.\n\nPuedes escribir la misma probabilidad de tres formas. El signo % significa «de cada 100». Así, 3/4 = 0,75 = 75 %. Aquí escribimos los decimales con coma. En algunos países se usa el punto, y se escribe 0.75 en lugar de 0,75.\n\nUna probabilidad nunca es mayor que 1, que es el 100 %. Si tu respuesta es 1,4, busca el error.\n\nSi una probabilidad no es 0 ni 1, no indica qué pasará la próxima vez. Supón que la probabilidad de que un autobús llegue tarde es 0,1. Probablemente, el autobús no llegará tarde mañana. Pero puede llegar tarde."
+    },
+    {
+      "heading": "Si los resultados son igual de probables, cuéntalos",
+      "body": "Cada cosa que puede salir se llama resultado. Un evento (o suceso) es algo cuya probabilidad quieres calcular. Puede incluir un solo resultado o más de uno.\n\nUna caja tiene 10 bolígrafos. Hay 3 rojos, 5 azules y 2 negros. Sacas un bolígrafo sin mirar. Cada uno de los 10 bolígrafos tiene la misma posibilidad de salir. Por eso hay 10 resultados igual de probables (o equiprobables). «El bolígrafo es azul» es un evento, y 5 de los resultados forman parte de él.\n\nEn esta lección usamos el signo · para multiplicar y el signo : para dividir. En algunos países se usan × y ÷.\n\nprobabilidad = número de resultados del evento : número total de resultados\n\nLa probabilidad de sacar un bolígrafo azul es 5/10 = 1/2.\nLa probabilidad de sacar un bolígrafo rojo es 3/10.\n\nEsta regla sirve solo cuando todos los resultados son igual de probables.\n\nAhora calcula la probabilidad de que el bolígrafo no sea rojo. El bolígrafo tiene que ser rojo o no ser rojo, así que las dos probabilidades suman 1.\n1 − 3/10 = 7/10\nCompruébalo. Si juntas 5 bolígrafos azules y 2 negros, tienes 7 bolígrafos.\n\n¿Y cuál es la probabilidad de que sea rojo o negro? Un solo bolígrafo no puede ser rojo y negro a la vez, así que puedes sumar.\n3/10 + 2/10 = 5/10 = 1/2\nSuma así solo cuando sea imposible que los dos eventos ocurran a la vez.\n\nTen cuidado. Cuando hay dos eventos posibles, la probabilidad de cada uno no siempre es 1/2. El bolígrafo es negro o no es negro. Pero solo 2 de los 10 bolígrafos son negros, así que la probabilidad de sacar uno negro es 2/10."
+    },
+    {
+      "heading": "Con un experimento puedes estimar una probabilidad",
+      "body": "A veces los resultados no son igual de probables, o no sabes si lo son. Entonces no basta con contarlos. ¿Brotará una semilla? Tienes que probarlo y ver qué pasa.\n\nMei siembra 50 semillas de haba, y brotan 42. Cada vez que pruebas algo, haces un ensayo. Aquí, cada semilla es un ensayo.\n\nfrecuencia relativa = número de veces que ocurrió : número de ensayos\n42 : 50 = 0,84\n\nEstimar significa encontrar un número que debería estar cerca del verdadero. Mei estima que la probabilidad es aproximadamente 0,84. Si Mei siembra otras 50 semillas como estas, puede obtener un número un poco diferente.\n\nCon un número mayor de ensayos, la estimación suele ser mejor. Piensa en una moneda. Llamamos cara a un lado y cruz al otro. Según el país, la cruz también se llama sello o ceca. En México, los dos lados se llaman águila y sol.\n\nSi la moneda es equilibrada, los dos lados son igual de probables. En 10 lanzamientos, puede salir cara 7 veces. En 1000 lanzamientos, la frecuencia relativa de cara suele estar cerca de 0,5. Pero no esperes que salga cara exactamente 500 veces.\n\nLos lanzamientos anteriores no cambian el siguiente. Supón que, con esta moneda equilibrada, sale cruz 3 veces seguidas. La probabilidad de que salga cara en el siguiente lanzamiento sigue siendo 1/2. Esa probabilidad no aumenta."
+    },
+    {
+      "heading": "Si hay dos pasos, haz una lista de todos los resultados",
+      "body": "Nia tiene dos cajones. En cada cajón hay un calcetín blanco y un calcetín negro. Nia saca un calcetín de cada cajón sin mirar.\n\nHaz una lista de los resultados. Escribe primero el calcetín del cajón 1.\nblanco, blanco\nblanco, negro\nnegro, blanco\nnegro, negro\nEn cada cajón, los dos calcetines tienen la misma posibilidad de salir. Por eso hay 4 resultados, y son igual de probables.\n\nLa probabilidad de sacar dos calcetines blancos es 1/4.\nLa probabilidad de sacar dos calcetines negros es 1/4.\nLa probabilidad de sacar uno blanco y uno negro es 2/4 = 1/2.\n\nMuchas personas piensan que hay tres eventos igual de probables: dos blancos, dos negros o uno de cada color. Por eso dicen que la probabilidad de cada evento es 1/3. Pero «uno de cada color» puede ocurrir de dos maneras, así que es más probable.\n\nTambién puedes contar los resultados sin hacer una lista. En el cajón 1 hay 2 opciones, y en el cajón 2 hay otras 2. Entonces, hay 2 · 2 = 4 resultados. Multiplica los números de opciones. No los sumes."
+    },
+    {
+      "heading": "Si dos eventos son independientes, multiplica para calcular la probabilidad de que ocurran los dos",
+      "body": "Dos eventos son independientes cuando uno no cambia la probabilidad del otro.\n\nUna habitación tiene dos lámparas viejas, y cada una tiene su propia batería. La probabilidad de que la lámpara roja funcione es 9/10. La probabilidad de que la lámpara azul funcione es 8/10. Una lámpara no afecta a la otra, así que son independientes.\n\n¿Cuál es la probabilidad de que funcionen las dos? Imagina 100 habitaciones como esta. La lámpara roja funciona en aproximadamente 90 de ellas. La lámpara azul funciona en aproximadamente 8/10 de esas 90 habitaciones. Son aproximadamente 72 habitaciones.\n9/10 · 8/10 = 72/100 = 0,72\n\nEntonces, si los eventos son independientes, multiplica para calcular la probabilidad de que ocurran los dos. Aquí, la respuesta es menor que 9/10 y menor que 8/10. Esto tiene sentido, porque tienen que funcionar dos lámparas, no una.\n\nSi sumas, obtienes 9/10 + 8/10 = 17/10. Eso es mayor que 1, así que no puede ser una probabilidad.\n\n¿Cuál es la probabilidad de que al menos una lámpara no funcione, es decir, una o las dos? Aquí entran todos los casos, excepto «funcionan las dos».\n1 − 0,72 = 0,28"
+    },
+    {
+      "heading": "Si te quedas con lo primero que sacas, el segundo paso cambia",
+      "body": "Una bolsa tiene 5 botones, 3 verdes y 2 amarillos. Sacas dos botones, uno después del otro, sin mirar. ¿Cuál es la probabilidad de que los dos sean verdes?\n\nPrimer caso. Devuelves el primer botón a la bolsa antes de sacar el segundo.\nEn el segundo paso, la bolsa está igual que al principio. Por eso, los dos pasos son independientes.\n3/5 · 3/5 = 9/25 = 0,36\n\nSegundo caso. Te quedas con el primer botón y no lo devuelves a la bolsa.\nSupón que el primer botón es verde. Ahora quedan solo 4 botones en la bolsa, y 2 de ellos son verdes. Entonces, la segunda probabilidad es 2/4. Aquí también puedes multiplicar, porque 2/4 ya tiene en cuenta el cambio en la bolsa.\n3/5 · 2/4 = 6/20 = 0,3\n\nEn el segundo caso, los pasos no son independientes. El primer paso cambia lo que hay en la bolsa. Pueden cambiar los dos números de la fracción, es decir, el número de botones verdes y el total.\n\nPor eso, antes del segundo paso, hazte siempre una pregunta. ¿Qué hay ahora en la bolsa?"
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "La probabilidad de que un tren llegue tarde es 0,2. ¿Qué frase es verdadera?",
+      "choices": ["El tren llegará tarde exactamente 2 de los próximos 10 días", "Probablemente, el tren llegará tarde mañana, porque 0,2 es mayor que 0", "Probablemente, el tren no llegará tarde mañana"],
+      "answer": 2,
+      "explanation": "0,2 está más cerca de 0 que de 1, así que no es probable que el tren llegue tarde. Puede ocurrir, porque 0,2 es mayor que 0. Pero «puede ocurrir» no es lo mismo que «probablemente ocurrirá». En 10 días, el tren puede llegar tarde 2 veces, o 0, o 4. Una probabilidad no promete un número exacto.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una caja tiene 3 botones verdes, 7 blancos y 2 negros. Sacas un botón sin mirar. ¿Cuál es la probabilidad de que sea verde?",
+      "choices": ["1/4", "1/3", "3/7"],
+      "answer": 0,
+      "explanation": "Hay 3 + 7 + 2 = 12 botones, y 3 son verdes. Entonces, la probabilidad es 3/12 = 1/4. Obtienes 1/3 si divides entre los otros 9 botones, o si cuentas los tres colores como igual de probables. 3/7 compara los botones verdes solo con los blancos. Divide entre el número total de resultados, que aquí es 12.",
+      "reviewed": false
+    },
+    {
+      "prompt": "En una caja hay bombillas (o focos). Una está rota y las otras 9 funcionan. Iván saca una bombilla sin mirar y dice: «Está rota o funciona. Entonces, la probabilidad de que esté rota es 1/2». ¿Cuál es la mejor respuesta a lo que dice Iván?",
+      "choices": ["Iván tiene razón, porque hay dos eventos posibles", "Iván se equivoca. Es 1/10, porque 1 de las 10 bombillas está rota", "Iván se equivoca. Es 1/9, porque 9 de las bombillas funcionan"],
+      "answer": 1,
+      "explanation": "Hay dos eventos posibles, pero no son igual de probables. Cada una de las 10 bombillas tiene la misma posibilidad de salir, y solo 1 está rota. Por eso, la probabilidad es 1/10. Si elegiste 1/9, no incluiste la bombilla rota al contar todas las bombillas.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Todas las bolitas de un frasco son rojas, azules o amarillas. Sacas una bolita sin mirar. La probabilidad de que sea roja es 0,3. La probabilidad de que sea azul es 0,45. ¿Cuál es la probabilidad de que sea amarilla?",
+      "choices": ["0,75", "0,33", "0,25"],
+      "answer": 2,
+      "explanation": "La bolita tiene que ser roja, azul o amarilla, así que las tres probabilidades suman 1. Primero, 0,3 + 0,45 = 0,75. Después, 1 − 0,75 = 0,25. Si elegiste 0,75, calculaste la probabilidad de que sea roja o azul. 0,33 es aproximadamente 1/3. Eso sería correcto si los tres colores fueran igual de probables.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Sara prueba 40 lámparas de una fábrica, y 34 de ellas funcionan. Después, Sara prueba una lámpara más de la misma fábrica. ¿Cuál es la mejor estimación de la probabilidad de que esta lámpara funcione?",
+      "choices": ["0,5", "0,85", "0,34"],
+      "answer": 1,
+      "explanation": "Usa la frecuencia relativa. Obtienes 34 : 40 = 0,85. Una lámpara funciona o no funciona, pero eso no significa que la probabilidad de cada cosa sea 0,5. Si elegiste 0,34, leíste 34 de 40 como si fuera 34 de 100.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Con una moneda equilibrada, sale cara 5 veces seguidas. ¿Qué frase es verdadera sobre el siguiente lanzamiento?",
+      "choices": ["Cara y cruz son igual de probables, como antes", "Es más probable que salga cruz, porque no ha salido en 5 lanzamientos", "Es más probable que salga cara, porque ha salido 5 veces"],
+      "answer": 0,
+      "explanation": "Los lanzamientos anteriores no cambian el siguiente. La probabilidad de que salga cara sigue siendo 1/2. No es más probable que salga cruz para compensar las caras anteriores. Con una moneda equilibrada, puede salir cara 5 veces seguidas.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Tomás lanza una moneda equilibrada 10 veces. Amina lanza una moneda equilibrada 1000 veces. ¿Quién obtendrá probablemente una frecuencia relativa de cara más cercana a 0,5?",
+      "choices": ["Tomás, porque con menos lanzamientos hay menos sorpresas", "Amina, porque con más ensayos la estimación suele ser mejor", "Ninguno de los dos, porque el número de lanzamientos no influye"],
+      "answer": 1,
+      "explanation": "Para los dos, la probabilidad de que salga cara es 1/2 en cada lanzamiento. Pero la frecuencia relativa muestra lo que ocurrió de verdad. En 10 lanzamientos, no es una sorpresa que salga cara 7 veces, y eso es 0,7. En 1000 lanzamientos, sería muy extraño que saliera cara 700 veces. Probablemente, Amina estará más cerca de 0,5, pero no es seguro.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Kim toma una de 2 bolsas, la roja o la verde. Después, Kim toma de una mesa uno de 3 bolígrafos, el azul, el negro o el morado. En cada paso, todas las opciones son igual de probables. ¿Cuál es la probabilidad de que Kim tome la bolsa roja y el bolígrafo azul?",
+      "choices": ["1/6", "1/5", "5/6"],
+      "answer": 0,
+      "explanation": "Hay 2 · 3 = 6 resultados igual de probables. Solo uno de ellos es la bolsa roja con el bolígrafo azul. Obtienes 1/5 si sumas 2 y 3. Obtienes 5/6 si sumas 1/2 y 1/3. La bolsa no cambia la probabilidad del bolígrafo, y tienen que ocurrir las dos cosas. Por eso debes multiplicar. La probabilidad es 1/2 · 1/3 = 1/6.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una escuela tiene dos aparatos de radio viejos. La probabilidad de que el primero funcione es 0,9. La probabilidad de que el segundo funcione es 0,7. Los dos aparatos son independientes. ¿Cuál es la probabilidad de que funcionen los dos?",
+      "choices": ["1,6", "0,8", "0,63"],
+      "answer": 2,
+      "explanation": "Los aparatos son independientes, así que debes multiplicar. Obtienes 0,9 · 0,7 = 0,63. Si elegiste 1,6, sumaste, y ninguna probabilidad es mayor que 1. Si elegiste 0,8, calculaste el promedio de los dos números. Pero tienen que funcionar los dos aparatos, así que la respuesta debe ser menor que 0,7.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una caja tiene 8 lápices, 5 con punta y 3 sin punta. Sacas un lápiz sin mirar. Tiene punta, y te quedas con él. Después, sacas otro lápiz sin mirar. ¿Cuál es la probabilidad de que el segundo lápiz tenga punta?",
+      "choices": ["5/8", "4/7", "4/8"],
+      "answer": 1,
+      "explanation": "Te quedaste con un lápiz con punta, así que quedan 7 lápices, y 4 de ellos tienen punta. Por eso, la respuesta es 4/7. 5/8 sería correcto solo si hubieras devuelto el primer lápiz a la caja. 4/8 cambia el número de lápices con punta, pero no tiene en cuenta que ahora el total es 7.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "From siyavula.com: Everything Maths Grade 10 Mathematics, chapter 14, Probability, sections 14.1 Theoretical probability, 14.2 Relative frequency, 14.6 Mutually exclusive events and 14.7 Complementary events. https://www.siyavula.com/downloads/books/maths/Gr10_Mathematics_Learner_Eng_CC-BY.epub (CC BY 4.0)",
+    "From siyavula.com: Everything Maths Grade 11 Mathematics, chapter 10, Probability, sections 10.1 Revision, 10.2 Dependent and independent events and 10.4 Tree diagrams. https://www.siyavula.com/downloads/books/maths/Gr11_Mathematics_Learner_Eng_CC-BY.epub (CC BY 4.0)",
+    "Illustrative Mathematics, Grade 7, Unit 8, Lesson 4, Estimating Probabilities Through Repeated Experiments. https://im.kendallhunt.com/MS/teachers/2/8/4/index.html (CC BY 4.0)",
+    "Illustrative Mathematics, Grade 7, Unit 8, Lesson 8, Keeping Track of All Possible Outcomes. https://im.kendallhunt.com/MS/teachers/2/8/8/index.html (CC BY 4.0)",
+    "NCETM, Mastery Professional Development, 5.3 Probability, Guidance document, Key Stage 3. https://www.ncetm.org.uk/media/epqebqkk/ncetm_ks3_cc_5_3.pdf (Open Government Licence)",
+    "NCETM, Mastery Professional Development, 10.3 Probability, Guidance document, Key Stage 4. https://www.ncetm.org.uk/media/scbayl1w/ncetm_ks4_cc_10_3.pdf (Open Government Licence)",
+    "The Everything Maths books are by Siyavula Education and are free to download at www.siyavula.com. They are under a Creative Commons Attribution License. We used their facts and wrote our own words.",
+    "The Illustrative Mathematics pages are under a Creative Commons Attribution License. We used their facts and wrote our own words.",
+    "Contains public sector information licensed under the Open Government Licence v3.0."
+  ]
+}

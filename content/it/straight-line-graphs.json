@@ -1,0 +1,114 @@
+{
+  "formatVersion": 2,
+  "id": "straight-line-graphs-it",
+  "translationOf": "straight-line-graphs",
+  "title": "Rette e grafici",
+  "language": "it",
+  "subject": "Matematica",
+  "level": "Dai 14 ai 16 anni",
+  "edition": 1,
+  "lesson": [
+    {
+      "heading": "Alcune regole danno punti che formano una retta",
+      "body": "Un grafico può mostrare il legame tra due numeri. Spesso chiamiamo questi numeri x e y.\n\nEcco una regola (equazione): y = 2x + 1. «2x» vuol dire 2 × x. Quindi prendi x, moltiplicalo per 2 e poi aggiungi 1.\n\nSe x = 0, allora y = 2 × 0 + 1 = 1\nSe x = 1, allora y = 2 × 1 + 1 = 3\nSe x = 2, allora y = 2 × 2 + 1 = 5\nSe x = 3, allora y = 2 × 3 + 1 = 7\n\nOgni coppia di numeri è un punto. Scriviamo prima x e poi y. Qui i punti sono (0; 1), (1; 3), (2; 5) e (3; 7). Tra i due numeri mettiamo un punto e virgola, perché la virgola serve già nei numeri decimali.\n\nPer disegnare il grafico ti servono due linee dei numeri, chiamate assi. L'asse x è orizzontale, cioè va da sinistra a destra. L'asse y è verticale, cioè va dal basso verso l'alto. I due assi si incontrano nel punto (0; 0), che si chiama origine. Per segnare il punto (2; 5), parti da 0, spostati di 2 verso destra e poi di 5 verso l'alto. Se x è negativo, spostati verso sinistra. Se y è negativo, spostati verso il basso. Per il punto (0; −2), parti da 0 e spostati di 2 verso il basso.\n\nSegna tutti e quattro i punti che hai trovato. Sono tutti sulla stessa linea dritta, cioè su una retta. Per disegnare la retta bastano due punti. Un terzo punto è un buon controllo."
+    },
+    {
+      "heading": "Il coefficiente angolare ti dice quanto è ripida la retta",
+      "body": "Su una retta, quando x aumenta di 1, di quanto cambia y? Te lo dice il coefficiente angolare (pendenza).\n\ncoefficiente angolare = variazione di y : variazione di x\n\nEsempio: una retta passa per i punti (2; 5) e (6; 17).\nLa variazione di y è 17 − 5 = 12.\nLa variazione di x è 6 − 2 = 4.\nIl coefficiente angolare è 12 : 4 = 3.\n\nQuindi y aumenta di 3 ogni volta che x aumenta di 1.\n\nComincia dallo stesso punto tutte e due le volte. Qui abbiamo calcolato «secondo punto meno primo punto» sia per y sia per x. Se non usi lo stesso ordine per y e per x, il segno (+ o −) è sbagliato.\n\nSu una retta, il coefficiente angolare è lo stesso tra due punti qualsiasi. È per questo che la linea è una retta. Se due rette salgono sullo stesso grafico, quella con il coefficiente angolare più grande è più ripida."
+    },
+    {
+      "heading": "In y = mx + q, m è il coefficiente angolare e q è l'ordinata all'origine",
+      "body": "Molti libri scrivono così l'equazione di una retta, cioè la sua regola:\ny = mx + q\n\nIl numero m, davanti a x, è il coefficiente angolare. Anche il suo segno (+ o −) ne fa parte. Per leggere m così, y deve essere da solo in un membro, cioè da una parte del segno =. Il numero q ti dice dove la retta taglia l'asse y. Questo numero si chiama ordinata all'origine (o termine noto). È il valore di y quando x è 0. Nel punto in cui la retta taglia l'asse y, x è 0, quindi y = m × 0 + q = q.\n\nEsempio: y = 3x − 2.\nIl coefficiente angolare è 3. L'ordinata all'origine è −2, quindi la retta taglia l'asse y nel punto (0; −2).\n\nCon questi due numeri puoi disegnare la retta. Parti dal punto (0; −2). Spostati di 1 verso destra e di 3 verso l'alto. Arrivi al punto (1; 1). Fai di nuovo lo stesso spostamento e arrivi al punto (2; 4). Unisci i punti.\n\nLeggi la regola con attenzione. L'ordine può essere diverso. In y = 4 + 2x il coefficiente angolare è 2, perché davanti a x c'è 2. L'ordinata all'origine è 4.\n\nIn y = x + 6, davanti a x non c'è né un numero né un segno meno. Il coefficiente angolare è 1. In y = 6 − x il coefficiente angolare è −1, perché davanti a x c'è un segno meno."
+    },
+    {
+      "heading": "Una retta può salire, scendere o essere orizzontale",
+      "body": "Guarda sempre una retta da sinistra verso destra.\n\nSe il coefficiente angolare è positivo, la retta sale.\nSe il coefficiente angolare è negativo, la retta scende.\nSe il coefficiente angolare è 0, la retta è orizzontale, cioè non sale e non scende.\n\nEsempio: una retta passa per i punti (1; 8) e (3; 4).\nLa variazione di y è 4 − 8 = −4.\nLa variazione di x è 3 − 1 = 2.\nIl coefficiente angolare è −4 : 2 = −2.\nQuindi y diminuisce di 2 ogni volta che x aumenta di 1. Una retta con coefficiente angolare −5 scende anche lei, ma sullo stesso grafico è più ripida.\n\nUna retta orizzontale ha una regola come y = 4. Qui y è 4 per ogni valore di x, quindi y non cambia.\n\nUna retta verticale va dritta verso l'alto, come l'asse y: non va né a destra né a sinistra. Non ha nessun coefficiente angolare, nemmeno 0. La variazione di x è 0, e non si può dividere per 0.\n\nDue rette sono parallele se restano sempre alla stessa distanza l'una dall'altra. Non si incontrano mai. Le rette parallele hanno lo stesso coefficiente angolare. (Anche due rette verticali diverse sono parallele. Però non hanno nessun coefficiente angolare.) Per esempio, y = 2x + 1 e y = 2x + 5 sono parallele. Tagliano l'asse y in punti diversi."
+    },
+    {
+      "heading": "Con due punti puoi trovare la regola",
+      "body": "Una retta passa per i punti (2; 11) e (5; 20). Qual è la sua regola?\n\nPassaggio 1: trova il coefficiente angolare, m.\n(20 − 11) : (5 − 2) = 9 : 3 = 3.\nQuindi la regola è y = 3x + q.\n\nPassaggio 2: trova q. Scrivi i numeri di uno dei due punti al posto di x e di y. Nel punto (2; 11), x è 2 e y è 11.\n11 = 3 × 2 + q\n11 = 6 + q\nq = 11 − 6 = 5.\n\nLa regola è y = 3x + 5.\n\nPassaggio 3: controlla con l'altro punto, (5; 20).\n3 × 5 + 5 = 20. Il risultato è corretto.\n\nAttenzione: q è il valore di y quando x è 0. Non usare come q il valore di y di un altro punto."
+    },
+    {
+      "heading": "Nella vita reale, il coefficiente angolare ti dice quanto velocemente cambia qualcosa",
+      "body": "In una cisterna ci sono 40 litri d'acqua. Dalla cisterna escono 5 litri ogni minuto, attraverso un tubo. Chiama x il tempo in minuti. Chiama y l'acqua nella cisterna, in litri.\n\ny = 40 − 5x\n\nL'ordinata all'origine è 40. È l'acqua che c'è all'inizio, quando x è 0.\nIl coefficiente angolare è −5. L'acqua diminuisce di 5 litri ogni minuto.\n\nQuanta acqua c'è dopo 3 minuti?\ny = 40 − 5 × 3 = 40 − 15 = 25 litri.\n\nDopo quanti minuti la cisterna è vuota? In quel momento y è 0.\n0 = 40 − 5x\nAggiungi 5x a entrambi i membri.\n5x = 40\nx = 40 : 5 = 8 minuti.\nSul grafico, questo è il punto in cui la retta taglia l'asse x.\n\nQuando x è maggiore di 8, la regola non vale più. Una cisterna vuota non può perdere altra acqua. Quindi chiediti sempre se una risposta ha senso."
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "La regola è y = 4x − 3. Quanto vale y quando x è 2?",
+      "choices": ["39", "3", "5"],
+      "answer": 2,
+      "explanation": "4x vuol dire 4 × x. Quindi y = 4 × 2 − 3 = 8 − 3 = 5. Ottieni 39 se leggi 4x come il numero 42 e poi sottrai 3. Ottieni 3 se fai un'addizione invece di una moltiplicazione, cioè 4 + 2 − 3.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Quale punto si trova sulla retta y = 2x + 3?",
+      "choices": ["(1; 5)", "(5; 1)", "(2; 5)"],
+      "answer": 0,
+      "explanation": "Scrivi il primo numero del punto al posto di x e controlla se y è uguale al secondo numero. Per x = 1, y = 2 × 1 + 3 = 5, quindi il punto (1; 5) è sulla retta. Il punto (5; 1) ha gli stessi numeri, ma nell'ordine sbagliato, perché x va scritto per primo. Per x = 2, y è 2 × 2 + 3 = 7, non 5. Con x = 2 ottieni 5 se dimentichi di moltiplicare.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una retta passa per i punti (1; 4) e (5; 12). Qual è il suo coefficiente angolare?",
+      "choices": ["0,5", "2", "8"],
+      "answer": 1,
+      "explanation": "La variazione di y è 12 − 4 = 8. La variazione di x è 5 − 1 = 4. Il coefficiente angolare è 8 : 4 = 2. Ottieni 0,5 se fai la divisione al contrario, cioè 4 : 8. Il numero 8 è soltanto la variazione di y. Devi ancora dividerlo per la variazione di x.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Guarda la regola y = 7 − 3x. Quale frase è vera?",
+      "choices": ["Il coefficiente angolare è 7 e la retta taglia l'asse y in −3", "Il coefficiente angolare è −3 e la retta taglia l'asse y in 7", "Il coefficiente angolare è 3 e la retta taglia l'asse y in 7"],
+      "answer": 1,
+      "explanation": "Il coefficiente angolare è il numero davanti a x, con il suo segno. Qui è −3, quindi la retta scende. Quando x è 0, y è 7, quindi la retta taglia l'asse y in 7. Il coefficiente angolare non è sempre il primo numero della regola.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una retta passa per i punti (0; 6) e (3; 0). Qual è il suo coefficiente angolare?",
+      "choices": ["2", "−0,5", "−2"],
+      "answer": 2,
+      "explanation": "La variazione di y è 0 − 6 = −6. La variazione di x è 3 − 0 = 3. Il coefficiente angolare è −6 : 3 = −2. Da sinistra verso destra, y scende da 6 a 0, quindi il coefficiente angolare deve essere negativo. Ottieni −0,5 se dividi 3 per −6.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Quale retta è parallela alla retta y = 3x + 1?",
+      "choices": ["y = 3x − 4", "y = 4x + 1", "y = 1 − 3x"],
+      "answer": 0,
+      "explanation": "Le rette parallele hanno lo stesso coefficiente angolare. Il coefficiente angolare di y = 3x + 1 è 3. Anche nella regola y = 3x − 4 davanti a x c'è 3. Le altre due rette tagliano l'asse y in 1, cioè nello stesso punto in cui lo taglia y = 3x + 1. Quindi la incontrano in quel punto e non sono parallele a quella retta.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una retta passa per i punti (2; 7) e (4; 13). Qual è la sua regola?",
+      "choices": ["y = 3x + 7", "y = 3x + 1", "y = 6x − 5"],
+      "answer": 1,
+      "explanation": "Il coefficiente angolare è (13 − 7) : (4 − 2) = 6 : 2 = 3. Poi 7 = 3 × 2 + q, quindi q = 1. Controlla con l'altro punto. Quando x è 4, y è 3 × 4 + 1 = 13. In y = 3x + 7, il 7 è il valore di y del primo punto. Non è il valore di y quando x è 0. In y = 6x − 5, il 6 è soltanto la variazione di y. Con questa regola, quando x è 4 ottieni 19.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Da una piscina esce acqua. Dopo x minuti nella piscina ci sono y litri, e y = 600 − 4x. Che cosa indica il numero 4?",
+      "choices": ["Ogni minuto escono dalla piscina 4 litri", "All'inizio nella piscina ci sono 4 litri", "Dopo 4 minuti la piscina è vuota"],
+      "answer": 0,
+      "explanation": "Il coefficiente angolare è −4. Quindi y diminuisce di 4 ogni volta che x aumenta di 1, cioè escono 4 litri ogni minuto. All'inizio x è 0 e y è 600 litri. Dopo 4 minuti ci sono 600 − 4 × 4 = 600 − 16 = 584 litri, quindi la piscina non è vuota.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Una candela brucia e si accorcia. Dopo x ore la sua altezza è y centimetri, e y = 24 − 3x. Dopo quanto tempo non resta più niente della candela?",
+      "choices": ["21 ore", "72 ore", "8 ore"],
+      "answer": 2,
+      "explanation": "Non resta più niente quando y è 0. Allora 3x deve essere 24, quindi x = 24 : 3 = 8 ore. Infatti 24 − 3 × 8 = 0. Ottieni 21 se calcoli 24 − 3. Questa è l'altezza dopo 1 ora. Ottieni 72 se moltiplichi 24 per 3.",
+      "reviewed": false
+    },
+    {
+      "prompt": "Due piante crescono. Dopo x settimane la prima pianta è alta 2x + 10 centimetri e la seconda è alta 3x + 4 centimetri. Quale pianta cresce più velocemente?",
+      "choices": ["La prima, perché all'inizio è più alta della seconda", "La seconda, perché la sua retta ha il coefficiente angolare più grande", "Nessuna delle due, perché entrambe le rette salgono"],
+      "answer": 1,
+      "explanation": "Il coefficiente angolare ti dice quanto velocemente cresce ciascuna pianta. La prima cresce di 2 centimetri ogni settimana e la seconda cresce di 3. All'inizio la prima è più alta, 10 centimetri contro 4, ma questo non ti dice quanto velocemente cresce. Entrambe le rette salgono, ma la seconda è più ripida.",
+      "reviewed": false
+    }
+  ],
+  "sources": [
+    "From siyavula.com: Mathematics Grade 9, chapter 7, Functions and relationships. https://www.siyavula.com/read/za/mathematics/grade-9/functions-and-relationships/07-functions-and-relationships",
+    "From siyavula.com: Mathematics Grade 10, section 6.2, Linear functions. https://www.siyavula.com/read/za/mathematics/grade-10/functions/06-functions-01",
+    "From siyavula.com: Mathematics Grade 10, section 8.3, Gradient of a line. https://www.siyavula.com/read/za/mathematics/grade-10/analytical-geometry/08-analytical-geometry-02",
+    "The Siyavula pages are under a Creative Commons Attribution License. We used their facts and wrote our own words."
+  ]
+}
