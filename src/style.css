@@ -136,6 +136,8 @@ dl div { justify-content: space-between; padding: 12px 0 }
 dl div + div { border-top: 1px solid var(--line) }
 dd { margin: 0; font-weight: 700 }
 dl:not(.compare) dd { white-space: nowrap; flex-shrink: 0 } /* a size on the data meter. What a student wrote can be long */
+dl:not(.compare) div { flex-wrap: wrap; gap: 4px 12px } /* in very large text the size goes under its words, which were squeezed beside it */
+dl:not(.compare) dt { flex: 1 1 6em }
 .warn, .ok, .bad { margin: 0 0 18px; border-radius: 12px; padding: 15px 18px }
 .warn { background: #fff5e2; color: #70450b }
 .ok { color: var(--green); background: #e5f8ee }
